@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0224",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0127",
+      "bbox": [
+        57,
+        247,
+        181,
+        261
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/1964",
+      "bbox": [
+        57,
+        328,
+        152,
+        343
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-806460",
+      "bbox": [
+        57,
+        413,
+        192,
+        428
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        57,
+        492,
+        189,
+        508
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed40@example.com",
+      "bbox": [
+        57,
+        583,
+        340,
+        599
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0018",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-842635",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        310,
+        253,
+        420,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28201795",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/1994",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4865",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@sample.org",
+      "bbox": [
+        310,
+        425,
+        490,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "426 Maple Drive, Riverton, ZZ 25707",
+      "bbox": [
+        310,
+        468,
+        589,
+        482
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-124917",
+      "bbox": [
+        310,
+        574,
+        424,
+        585
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Reed",
+      "bbox": [
+        309,
+        617,
+        394,
+        631
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/20/1986",
+      "bbox": [
+        310,
+        660,
+        396,
+        672
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-25903950",
+      "bbox": [
+        310,
+        703,
+        431,
+        714
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@sample.org",
+      "bbox": [
+        310,
+        746,
+        489,
+        760
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "70 Willow Court, Fairview, ZZ 58103",
+      "bbox": [
+        310,
+        789,
+        582,
+        802
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1358",
+      "bbox": [
+        310,
+        832,
+        416,
+        843
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "363 Pine Road, Lakewood, ZZ 59560",
+      "bbox": [
+        310,
+        968,
+        585,
+        981
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-899116",
+      "bbox": [
+        310,
+        1011,
+        424,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

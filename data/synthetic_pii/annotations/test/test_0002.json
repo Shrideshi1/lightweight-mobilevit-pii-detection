@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        91,
+        158,
+        216,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14340298",
+      "bbox": [
+        91,
+        249,
+        294,
+        263
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/02/1972",
+      "bbox": [
+        91,
+        330,
+        190,
+        344
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-719465",
+      "bbox": [
+        91,
+        493,
+        239,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        91,
+        658,
+        204,
+        673
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera50@example.com",
+      "bbox": [
+        91,
+        739,
+        351,
+        759
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "663 Oak Street, Fairview, ZZ 84692",
+      "bbox": [
+        91,
+        818,
+        409,
+        837
+      ]
+    }
+  ],
+  "synthetic": true
+}

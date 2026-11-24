@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0015",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@sample.org",
+      "bbox": [
+        60,
+        237,
+        254,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1372",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/03/1990",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "885 Oak Avenue, Lakewood, ZZ 43467",
+      "bbox": [
+        60,
+        465,
+        351,
+        478
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "222 Oak Avenue, Brookfield, ZZ 66638",
+      "bbox": [
+        60,
+        634,
+        351,
+        647
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-509094",
+      "bbox": [
+        60,
+        710,
+        174,
+        721
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4053",
+      "bbox": [
+        60,
+        786,
+        166,
+        797
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        60,
+        862,
+        167,
+        876
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84255611",
+      "bbox": [
+        60,
+        938,
+        181,
+        949
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/21/1995",
+      "bbox": [
+        60,
+        1014,
+        146,
+        1026
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera65@example.com",
+      "bbox": [
+        73,
+        155,
+        376,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-442275",
+      "bbox": [
+        73,
+        242,
+        222,
+        258
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/25/1966",
+      "bbox": [
+        73,
+        322,
+        182,
+        339
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        73,
+        412,
+        206,
+        428
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        73,
+        582,
+        210,
+        600
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46292890",
+      "bbox": [
+        73,
+        666,
+        278,
+        683
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,50 @@
+{
+  "image_id": "train_customer_contact_0025",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        260,
+        210,
+        353,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-314082",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.hayes@sample.org",
+      "bbox": [
+        259,
+        306,
+        450,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/02/1986",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

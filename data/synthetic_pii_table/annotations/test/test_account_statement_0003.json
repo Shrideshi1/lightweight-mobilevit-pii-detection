@@ -1,0 +1,50 @@
+{
+  "image_id": "test_account_statement_0003",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        259,
+        210,
+        372,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5663",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/01/1986",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-148215",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

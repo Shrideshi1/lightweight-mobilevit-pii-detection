@@ -1,0 +1,4 @@
+Model,TP,FP,FN,Exact_Document_Level_Match
+MobileViT Primary,1302,360,153,True
+MobileViT Privacy,1344,529,111,True
+OCR+NER Optimized,1256,384,199,True

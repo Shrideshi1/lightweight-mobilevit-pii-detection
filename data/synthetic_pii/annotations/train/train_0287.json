@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0287",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "265 Willow Street, Riverton, ZZ 99199",
+      "bbox": [
+        90,
+        156,
+        392,
+        171
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Carter",
+      "bbox": [
+        91,
+        333,
+        188,
+        349
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/1999",
+      "bbox": [
+        91,
+        418,
+        177,
+        430
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92557306",
+      "bbox": [
+        91,
+        507,
+        260,
+        519
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.carter21@example.com",
+      "bbox": [
+        91,
+        594,
+        320,
+        610
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-616350",
+      "bbox": [
+        91,
+        682,
+        212,
+        694
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        90,
+        763,
+        198,
+        775
+      ]
+    }
+  ],
+  "synthetic": true
+}

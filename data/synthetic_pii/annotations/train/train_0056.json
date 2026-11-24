@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        90,
+        331,
+        235,
+        351
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins37@example.com",
+      "bbox": [
+        91,
+        412,
+        387,
+        432
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/19/2001",
+      "bbox": [
+        91,
+        494,
+        191,
+        508
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-89959054",
+      "bbox": [
+        91,
+        580,
+        291,
+        594
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-985122",
+      "bbox": [
+        91,
+        757,
+        238,
+        772
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        90,
+        840,
+        217,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

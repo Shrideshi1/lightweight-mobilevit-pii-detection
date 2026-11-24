@@ -1,0 +1,130 @@
+{
+  "image_id": "train_account_statement_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-72319345",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/08/1986",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@demo.net",
+      "bbox": [
+        260,
+        306,
+        426,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "107 Cedar Lane, Brookfield, ZZ 43683",
+      "bbox": [
+        260,
+        354,
+        547,
+        367
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9223",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-214990",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/10/1972",
+      "bbox": [
+        260,
+        591,
+        346,
+        603
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes@example.com",
+      "bbox": [
+        260,
+        639,
+        467,
+        653
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4536",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-527907",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        259,
+        783,
+        359,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-86210098",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

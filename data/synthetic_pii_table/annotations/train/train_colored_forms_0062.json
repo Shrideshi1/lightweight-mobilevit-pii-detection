@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0062",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38911600",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan@example.com",
+      "bbox": [
+        60,
+        313,
+        281,
+        327
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        389,
+        164,
+        403
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "734 Cedar Lane, Brookfield, ZZ 79072",
+      "bbox": [
+        60,
+        465,
+        347,
+        478
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

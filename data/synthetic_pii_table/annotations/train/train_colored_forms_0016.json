@@ -1,0 +1,100 @@
+{
+  "image_id": "train_colored_forms_0016",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5004",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "968 Cedar Lane, Riverton, ZZ 66457",
+      "bbox": [
+        60,
+        313,
+        335,
+        326
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-446638",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes@demo.net",
+      "bbox": [
+        59,
+        465,
+        244,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68185883",
+      "bbox": [
+        60,
+        634,
+        181,
+        645
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-396944",
+      "bbox": [
+        60,
+        710,
+        174,
+        721
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1528",
+      "bbox": [
+        60,
+        786,
+        166,
+        797
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        59,
+        862,
+        157,
+        876
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/19/1999",
+      "bbox": [
+        60,
+        938,
+        146,
+        950
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

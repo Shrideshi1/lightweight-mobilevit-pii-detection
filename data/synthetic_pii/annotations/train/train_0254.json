@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0254",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-811355",
+      "bbox": [
+        59,
+        157,
+        231,
+        171
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        59,
+        239,
+        231,
+        258
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan23@example.com",
+      "bbox": [
+        59,
+        320,
+        415,
+        341
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        59,
+        492,
+        217,
+        506
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/1983",
+      "bbox": [
+        59,
+        580,
+        191,
+        596
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13498419",
+      "bbox": [
+        59,
+        664,
+        283,
+        678
+      ]
+    }
+  ],
+  "synthetic": true
+}

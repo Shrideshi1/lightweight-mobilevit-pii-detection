@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0255",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett78@example.com",
+      "bbox": [
+        300,
+        181,
+        657,
+        206
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-832940",
+      "bbox": [
+        300,
+        282,
+        488,
+        300
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "737 Willow Street, Brookfield, ZZ 90747",
+      "bbox": [
+        300,
+        381,
+        764,
+        404
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39010650",
+      "bbox": [
+        300,
+        482,
+        559,
+        500
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0198",
+      "bbox": [
+        300,
+        582,
+        459,
+        600
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        300,
+        681,
+        464,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/27/1981",
+      "bbox": [
+        300,
+        782,
+        427,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

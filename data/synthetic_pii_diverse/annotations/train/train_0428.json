@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0428",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/13/1983",
+      "bbox": [
+        103,
+        182,
+        188,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0113",
+      "bbox": [
+        81,
+        305,
+        186,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        71,
+        431,
+        184,
+        447
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-160240",
+      "bbox": [
+        105,
+        550,
+        225,
+        562
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "532 Elm Street, Riverton, ZZ 35439",
+      "bbox": [
+        85,
+        676,
+        352,
+        690
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11234349",
+      "bbox": [
+        99,
+        803,
+        265,
+        815
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker50@example.com",
+      "bbox": [
+        82,
+        930,
+        330,
+        946
+      ]
+    }
+  ],
+  "synthetic": true
+}

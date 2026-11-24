@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0119",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/10/2003",
+      "bbox": [
+        92,
+        185,
+        196,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "632 Cedar Street, Riverton, ZZ 19875",
+      "bbox": [
+        71,
+        295,
+        420,
+        315
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        89,
+        431,
+        215,
+        452
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        109,
+        541,
+        239,
+        556
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-16608342",
+      "bbox": [
+        110,
+        666,
+        323,
+        681
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-813513",
+      "bbox": [
+        111,
+        794,
+        266,
+        809
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed16@example.com",
+      "bbox": [
+        83,
+        924,
+        366,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

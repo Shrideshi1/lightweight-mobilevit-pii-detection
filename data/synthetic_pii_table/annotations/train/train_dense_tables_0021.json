@@ -1,0 +1,130 @@
+{
+  "image_id": "train_dense_tables_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        310,
+        210,
+        400,
+        224
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.mitchell@sample.org",
+      "bbox": [
+        310,
+        253,
+        509,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-253028",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "338 Cedar Lane, Fairview, ZZ 63940",
+      "bbox": [
+        310,
+        339,
+        582,
+        352
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68613485",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8443",
+      "bbox": [
+        310,
+        518,
+        416,
+        529
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "210 Maple Drive, Fairview, ZZ 95605",
+      "bbox": [
+        310,
+        561,
+        587,
+        575
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks@sample.org",
+      "bbox": [
+        310,
+        604,
+        494,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94340417",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-315922",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/1980",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

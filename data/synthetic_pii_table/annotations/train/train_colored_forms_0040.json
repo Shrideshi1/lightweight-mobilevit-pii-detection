@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0040",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26287164",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1998",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4116",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-130970",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        59,
+        541,
+        253,
+        555
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Collins",
+      "bbox": [
+        60,
+        617,
+        182,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

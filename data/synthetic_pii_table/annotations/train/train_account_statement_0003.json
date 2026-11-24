@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0003",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/26/1992",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66976954",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1512",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-916016",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.mitchell@demo.net",
+      "bbox": [
+        260,
+        402,
+        447,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        259,
+        450,
+        359,
+        464
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

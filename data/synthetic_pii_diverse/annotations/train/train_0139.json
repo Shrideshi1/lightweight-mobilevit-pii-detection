@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0139",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/27/1961",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66779229",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        60,
+        391,
+        208,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "642 Cedar Street, Riverton, ZZ 28652",
+      "bbox": [
+        450,
+        389,
+        785,
+        407
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan53@example.com",
+      "bbox": [
+        450,
+        565,
+        768,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-528505",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

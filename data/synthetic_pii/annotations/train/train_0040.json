@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0040",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/10/1978",
+      "bbox": [
+        71,
+        158,
+        170,
+        172
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        70,
+        410,
+        215,
+        430
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0104",
+      "bbox": [
+        70,
+        496,
+        196,
+        510
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-413382",
+      "bbox": [
+        71,
+        578,
+        218,
+        593
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "219 Elm Street, Oakridge, ZZ 44184",
+      "bbox": [
+        70,
+        657,
+        399,
+        677
+      ]
+    }
+  ],
+  "synthetic": true
+}

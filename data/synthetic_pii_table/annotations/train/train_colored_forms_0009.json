@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0009",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@example.com",
+      "bbox": [
+        60,
+        237,
+        257,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        60,
+        313,
+        171,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-44548729",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "952 Birch Street, Brookfield, ZZ 38811",
+      "bbox": [
+        60,
+        465,
+        349,
+        478
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

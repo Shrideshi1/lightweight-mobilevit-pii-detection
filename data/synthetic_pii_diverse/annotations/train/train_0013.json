@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0013",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97035006",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        450,
+        216,
+        579,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera72@example.com",
+      "bbox": [
+        60,
+        390,
+        342,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/1968",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "934 Birch Street, Brookfield, ZZ 26689",
+      "bbox": [
+        60,
+        564,
+        400,
+        582
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-919394",
+      "bbox": [
+        450,
+        566,
+        599,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Rivera",
+      "bbox": [
+        60,
+        740,
+        185,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

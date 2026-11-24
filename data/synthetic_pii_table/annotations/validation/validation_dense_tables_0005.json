@@ -1,0 +1,170 @@
+{
+  "image_id": "validation_dense_tables_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/18/1968",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Mitchell",
+      "bbox": [
+        310,
+        253,
+        441,
+        264
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6059",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71871923",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@example.com",
+      "bbox": [
+        310,
+        382,
+        523,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "306 Pine Road, Franklin, ZZ 17596",
+      "bbox": [
+        310,
+        425,
+        568,
+        438
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-928810",
+      "bbox": [
+        310,
+        468,
+        424,
+        479
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        310,
+        574,
+        421,
+        588
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-835403",
+      "bbox": [
+        310,
+        617,
+        424,
+        628
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "157 Maple Drive, Franklin, ZZ 27845",
+      "bbox": [
+        310,
+        660,
+        584,
+        674
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@demo.net",
+      "bbox": [
+        310,
+        703,
+        527,
+        716
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61864419",
+      "bbox": [
+        310,
+        746,
+        431,
+        757
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        309,
+        882,
+        407,
+        896
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-17930776",
+      "bbox": [
+        310,
+        925,
+        431,
+        936
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.mitchell@example.com",
+      "bbox": [
+        310,
+        968,
+        522,
+        982
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2199",
+      "bbox": [
+        310,
+        1011,
+        416,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

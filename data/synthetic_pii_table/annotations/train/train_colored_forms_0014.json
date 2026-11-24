@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0014",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/27/1998",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5586",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@example.com",
+      "bbox": [
+        60,
+        389,
+        271,
+        403
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        60,
+        465,
+        157,
+        479
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-511471",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "673 Cedar Lane, Greenville, ZZ 39443",
+      "bbox": [
+        60,
+        617,
+        347,
+        630
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

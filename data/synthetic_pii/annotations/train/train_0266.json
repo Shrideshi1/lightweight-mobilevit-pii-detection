@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0266",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        70,
+        333,
+        169,
+        349
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-751630",
+      "bbox": [
+        70,
+        425,
+        184,
+        437
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "194 Lake Street, Brookfield, ZZ 33169",
+      "bbox": [
+        70,
+        514,
+        339,
+        530
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        69,
+        602,
+        166,
+        613
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36173610",
+      "bbox": [
+        70,
+        692,
+        225,
+        703
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/13/1985",
+      "bbox": [
+        70,
+        771,
+        148,
+        782
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks66@example.com",
+      "bbox": [
+        70,
+        853,
+        284,
+        869
+      ]
+    }
+  ],
+  "synthetic": true
+}

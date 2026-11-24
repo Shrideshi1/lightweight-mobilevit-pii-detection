@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0055",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-98126621",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/04/1998",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        60,
+        389,
+        155,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-751075",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

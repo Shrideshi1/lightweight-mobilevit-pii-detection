@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0069",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/05/1985",
+      "bbox": [
+        300,
+        181,
+        440,
+        201
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-491030",
+      "bbox": [
+        300,
+        282,
+        498,
+        301
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62079082",
+      "bbox": [
+        300,
+        382,
+        576,
+        401
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "139 Pine Street, Brookfield, ZZ 82874",
+      "bbox": [
+        300,
+        481,
+        769,
+        505
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        300,
+        582,
+        453,
+        601
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        300,
+        682,
+        474,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster57@example.com",
+      "bbox": [
+        300,
+        781,
+        663,
+        807
+      ]
+    }
+  ],
+  "synthetic": true
+}

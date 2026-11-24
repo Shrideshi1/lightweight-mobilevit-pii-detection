@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0003",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-56714115",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "625 Maple Drive, Greenville, ZZ 54223",
+      "bbox": [
+        310,
+        253,
+        601,
+        267
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        310,
+        296,
+        427,
+        310
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1975",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-192831",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        310,
+        425,
+        477,
+        439
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/26/1963",
+      "bbox": [
+        310,
+        531,
+        396,
+        543
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-10036848",
+      "bbox": [
+        310,
+        574,
+        431,
+        585
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Turner",
+      "bbox": [
+        309,
+        617,
+        404,
+        631
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "958 Oak Avenue, Riverton, ZZ 29771",
+      "bbox": [
+        310,
+        660,
+        589,
+        673
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@sample.org",
+      "bbox": [
+        310,
+        703,
+        528,
+        717
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8287",
+      "bbox": [
+        310,
+        746,
+        416,
+        757
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-402752",
+      "bbox": [
+        310,
+        789,
+        424,
+        800
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

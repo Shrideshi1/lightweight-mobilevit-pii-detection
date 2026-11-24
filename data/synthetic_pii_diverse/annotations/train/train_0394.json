@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0394",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.reed21@example.com",
+      "bbox": [
+        60,
+        215,
+        327,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-75558025",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        60,
+        390,
+        169,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-945567",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        60,
+        566,
+        189,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "885 Elm Street, Riverton, ZZ 88499",
+      "bbox": [
+        450,
+        565,
+        780,
+        583
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/07/1997",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

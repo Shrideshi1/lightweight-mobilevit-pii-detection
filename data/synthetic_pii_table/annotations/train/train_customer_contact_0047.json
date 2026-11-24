@@ -1,0 +1,150 @@
+{
+  "image_id": "train_customer_contact_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-1287",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@demo.net",
+      "bbox": [
+        260,
+        258,
+        462,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1980",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35475083",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        260,
+        402,
+        345,
+        416
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "450 Willow Court, Greenville, ZZ 36417",
+      "bbox": [
+        260,
+        450,
+        556,
+        463
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-311403",
+      "bbox": [
+        260,
+        498,
+        374,
+        509
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9255",
+      "bbox": [
+        260,
+        609,
+        366,
+        620
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-655173",
+      "bbox": [
+        260,
+        657,
+        374,
+        668
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/25/1984",
+      "bbox": [
+        260,
+        705,
+        346,
+        717
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        260,
+        753,
+        371,
+        767
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett@demo.net",
+      "bbox": [
+        259,
+        801,
+        458,
+        815
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-34523542",
+      "bbox": [
+        260,
+        849,
+        381,
+        860
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "360 Willow Court, Franklin, ZZ 30690",
+      "bbox": [
+        260,
+        897,
+        539,
+        910
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

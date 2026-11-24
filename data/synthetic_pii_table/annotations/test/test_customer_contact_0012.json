@@ -1,0 +1,70 @@
+{
+  "image_id": "test_customer_contact_0012",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/14/1980",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Morgan",
+      "bbox": [
+        259,
+        258,
+        363,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        260,
+        306,
+        499,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-581958",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "889 Pine Road, Brookfield, ZZ 24869",
+      "bbox": [
+        260,
+        402,
+        535,
+        415
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13359737",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0045",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        77,
+        154,
+        233,
+        173
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker67@example.com",
+      "bbox": [
+        77,
+        328,
+        401,
+        347
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "546 Maple Street, Riverton, ZZ 55039",
+      "bbox": [
+        77,
+        499,
+        509,
+        518
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        77,
+        758,
+        221,
+        771
+      ]
+    }
+  ],
+  "synthetic": true
+}

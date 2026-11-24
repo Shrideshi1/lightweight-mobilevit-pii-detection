@@ -1,0 +1,120 @@
+{
+  "image_id": "test_customer_contact_0006",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/17/2002",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@example.com",
+      "bbox": [
+        260,
+        258,
+        495,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-292516",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5229",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "131 Pine Road, Franklin, ZZ 73580",
+      "bbox": [
+        260,
+        402,
+        518,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        259,
+        450,
+        359,
+        464
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9444",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        260,
+        639,
+        362,
+        653
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65977066",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-795463",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins@sample.org",
+      "bbox": [
+        260,
+        783,
+        452,
+        797
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

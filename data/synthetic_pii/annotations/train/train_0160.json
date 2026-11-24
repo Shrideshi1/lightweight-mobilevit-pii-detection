@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0160",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/25/1987",
+      "bbox": [
+        65,
+        156,
+        175,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett71@example.com",
+      "bbox": [
+        65,
+        247,
+        417,
+        268
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        65,
+        329,
+        233,
+        349
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-666596",
+      "bbox": [
+        65,
+        586,
+        220,
+        601
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "686 Lake Street, Oakridge, ZZ 19914",
+      "bbox": [
+        65,
+        672,
+        441,
+        693
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        65,
+        754,
+        202,
+        769
+      ]
+    }
+  ],
+  "synthetic": true
+}

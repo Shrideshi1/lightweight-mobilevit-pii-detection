@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0170",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99132570",
+      "bbox": [
+        92,
+        241,
+        279,
+        254
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/20/1976",
+      "bbox": [
+        92,
+        324,
+        188,
+        338
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        91,
+        488,
+        211,
+        501
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed73@example.com",
+      "bbox": [
+        92,
+        649,
+        334,
+        667
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-804150",
+      "bbox": [
+        92,
+        740,
+        227,
+        753
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "110 Lake Street, Fairview, ZZ 14911",
+      "bbox": [
+        92,
+        821,
+        395,
+        837
+      ]
+    }
+  ],
+  "synthetic": true
+}

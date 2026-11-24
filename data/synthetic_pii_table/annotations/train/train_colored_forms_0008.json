@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0008",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@sample.org",
+      "bbox": [
+        60,
+        237,
+        256,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/18/2003",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        59,
+        389,
+        169,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-70268396",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "404 Birch Street, Brookfield, ZZ 15124",
+      "bbox": [
+        60,
+        541,
+        349,
+        554
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9081",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-594176",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91537352",
+      "bbox": [
+        60,
+        832,
+        181,
+        843
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-511948",
+      "bbox": [
+        60,
+        908,
+        174,
+        919
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "290 Oak Avenue, Greenville, ZZ 66877",
+      "bbox": [
+        60,
+        984,
+        352,
+        997
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

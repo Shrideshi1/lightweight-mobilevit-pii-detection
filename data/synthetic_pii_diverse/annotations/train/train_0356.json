@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0356",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0164",
+      "bbox": [
+        91,
+        183,
+        238,
+        200
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan97@example.com",
+      "bbox": [
+        114,
+        305,
+        442,
+        329
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        104,
+        428,
+        254,
+        451
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-229892",
+      "bbox": [
+        91,
+        547,
+        266,
+        564
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27039253",
+      "bbox": [
+        88,
+        678,
+        328,
+        695
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/12/2000",
+      "bbox": [
+        97,
+        791,
+        214,
+        808
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "983 Pine Street, Fairview, ZZ 31680",
+      "bbox": [
+        99,
+        921,
+        478,
+        943
+      ]
+    }
+  ],
+  "synthetic": true
+}

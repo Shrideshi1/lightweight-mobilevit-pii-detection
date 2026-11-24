@@ -1,0 +1,90 @@
+{
+  "image_id": "train_account_statement_0016",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/15/1973",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3290",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        306,
+        351,
+        320
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.parker@sample.org",
+      "bbox": [
+        259,
+        354,
+        453,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/24/1986",
+      "bbox": [
+        260,
+        495,
+        346,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        260,
+        543,
+        355,
+        557
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "600 Willow Court, Brookfield, ZZ 37352",
+      "bbox": [
+        260,
+        591,
+        555,
+        604
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6124",
+      "bbox": [
+        260,
+        639,
+        366,
+        650
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

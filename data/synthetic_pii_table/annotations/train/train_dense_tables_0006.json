@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69691197",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6527",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/18/1986",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-734429",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "103 Oak Avenue, Fairview, ZZ 26232",
+      "bbox": [
+        310,
+        382,
+        587,
+        395
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/03/2001",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.mitchell@sample.org",
+      "bbox": [
+        309,
+        561,
+        521,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "145 Oak Avenue, Riverton, ZZ 47198",
+      "bbox": [
+        310,
+        604,
+        589,
+        617
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7867",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-821166",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33063112",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        310,
+        776,
+        395,
+        790
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8653",
+      "bbox": [
+        310,
+        912,
+        416,
+        923
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@sample.org",
+      "bbox": [
+        310,
+        955,
+        503,
+        969
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        309,
+        998,
+        406,
+        1012
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

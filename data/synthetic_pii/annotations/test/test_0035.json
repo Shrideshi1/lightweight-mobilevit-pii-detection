@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0035",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        85,
+        326,
+        215,
+        344
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46105382",
+      "bbox": [
+        85,
+        408,
+        281,
+        422
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        84,
+        494,
+        210,
+        508
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/11/1998",
+      "bbox": [
+        85,
+        573,
+        184,
+        588
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "512 Willow Street, Brookfield, ZZ 13720",
+      "bbox": [
+        85,
+        653,
+        437,
+        671
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes14@example.com",
+      "bbox": [
+        85,
+        829,
+        373,
+        848
+      ]
+    }
+  ],
+  "synthetic": true
+}

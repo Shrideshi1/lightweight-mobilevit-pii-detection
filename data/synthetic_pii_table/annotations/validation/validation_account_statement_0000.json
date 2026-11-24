@@ -1,0 +1,50 @@
+{
+  "image_id": "validation_account_statement_0000",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-392539",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "572 Pine Road, Fairview, ZZ 61142",
+      "bbox": [
+        260,
+        258,
+        521,
+        271
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/18/1967",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-53983920",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

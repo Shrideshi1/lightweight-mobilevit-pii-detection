@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0424",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-516810",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        450,
+        215,
+        564,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "518 Oak Street, Fairview, ZZ 37734",
+      "bbox": [
+        60,
+        390,
+        392,
+        408
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/2000",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93351352",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker35@example.com",
+      "bbox": [
+        450,
+        565,
+        722,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0130",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

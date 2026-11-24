@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0083",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/20/1987",
+      "bbox": [
+        88,
+        154,
+        203,
+        168
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-813063",
+      "bbox": [
+        88,
+        237,
+        237,
+        250
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78636587",
+      "bbox": [
+        88,
+        326,
+        283,
+        339
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        88,
+        405,
+        237,
+        419
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        88,
+        489,
+        225,
+        502
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "124 Oak Street, Fairview, ZZ 73652",
+      "bbox": [
+        88,
+        831,
+        476,
+        848
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0040",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-21541797",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@example.com",
+      "bbox": [
+        260,
+        258,
+        457,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-937772",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8568",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        260,
+        495,
+        372,
+        509
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6438",
+      "bbox": [
+        260,
+        543,
+        366,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "847 Maple Drive, Lakewood, ZZ 61775",
+      "bbox": [
+        260,
+        591,
+        550,
+        605
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-418006",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes@demo.net",
+      "bbox": [
+        259,
+        687,
+        444,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-57793405",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

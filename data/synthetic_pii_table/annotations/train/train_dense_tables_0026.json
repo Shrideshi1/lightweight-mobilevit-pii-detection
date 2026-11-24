@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0026",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/14/1994",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-373777",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24961929",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        310,
+        339,
+        410,
+        353
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@demo.net",
+      "bbox": [
+        309,
+        382,
+        489,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3255",
+      "bbox": [
+        310,
+        518,
+        416,
+        529
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-610935",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker@demo.net",
+      "bbox": [
+        310,
+        604,
+        485,
+        618
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/16/1985",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "317 Birch Street, Fairview, ZZ 74294",
+      "bbox": [
+        310,
+        690,
+        585,
+        703
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        309,
+        733,
+        411,
+        747
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6440",
+      "bbox": [
+        310,
+        839,
+        416,
+        850
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        310,
+        882,
+        408,
+        896
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker@example.com",
+      "bbox": [
+        310,
+        925,
+        537,
+        939
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-732897",
+      "bbox": [
+        310,
+        968,
+        424,
+        979
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

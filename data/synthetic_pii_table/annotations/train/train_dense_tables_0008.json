@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0008",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5477",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94084205",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "73 Cedar Lane, Franklin, ZZ 50192",
+      "bbox": [
+        310,
+        296,
+        571,
+        309
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@example.com",
+      "bbox": [
+        309,
+        339,
+        530,
+        353
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/05/1961",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        310,
+        518,
+        410,
+        532
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "187 Pine Road, Fairview, ZZ 29379",
+      "bbox": [
+        310,
+        561,
+        571,
+        574
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7237",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@demo.net",
+      "bbox": [
+        310,
+        647,
+        516,
+        661
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-49620801",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/10/1995",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8921",
+      "bbox": [
+        310,
+        839,
+        416,
+        850
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/28/1963",
+      "bbox": [
+        310,
+        882,
+        396,
+        894
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        310,
+        925,
+        408,
+        939
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "476 Maple Drive, Lakewood, ZZ 96201",
+      "bbox": [
+        310,
+        968,
+        600,
+        982
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-642988",
+      "bbox": [
+        310,
+        1011,
+        424,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

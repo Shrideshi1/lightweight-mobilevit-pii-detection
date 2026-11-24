@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0143",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/11/1971",
+      "bbox": [
+        62,
+        337,
+        165,
+        352
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        62,
+        427,
+        195,
+        447
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-695569",
+      "bbox": [
+        62,
+        511,
+        211,
+        525
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "730 Maple Street, Fairview, ZZ 44840",
+      "bbox": [
+        62,
+        591,
+        424,
+        610
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34370415",
+      "bbox": [
+        62,
+        678,
+        270,
+        692
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        61,
+        758,
+        194,
+        772
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter96@example.com",
+      "bbox": [
+        62,
+        929,
+        363,
+        949
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0078",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-291526",
+      "bbox": [
+        80,
+        242,
+        244,
+        256
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        80,
+        331,
+        244,
+        346
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37325872",
+      "bbox": [
+        80,
+        420,
+        294,
+        434
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "343 Cedar Street, Fairview, ZZ 81396",
+      "bbox": [
+        80,
+        577,
+        534,
+        596
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0168",
+      "bbox": [
+        80,
+        658,
+        231,
+        672
+      ]
+    }
+  ],
+  "synthetic": true
+}

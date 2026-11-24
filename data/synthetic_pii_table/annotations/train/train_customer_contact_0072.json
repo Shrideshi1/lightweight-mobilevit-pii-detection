@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0072",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-1682",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-645010",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/03/1983",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@example.com",
+      "bbox": [
+        260,
+        354,
+        475,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        260,
+        402,
+        358,
+        416
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "172 Birch Street, Brookfield, ZZ 23779",
+      "bbox": [
+        260,
+        450,
+        549,
+        463
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68465255",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54610417",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/03/1978",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@example.com",
+      "bbox": [
+        260,
+        735,
+        457,
+        749
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        259,
+        783,
+        356,
+        797
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6017",
+      "bbox": [
+        260,
+        924,
+        366,
+        935
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes@example.com",
+      "bbox": [
+        260,
+        972,
+        467,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

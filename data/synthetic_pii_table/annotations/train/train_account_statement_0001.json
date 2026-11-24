@@ -1,0 +1,140 @@
+{
+  "image_id": "train_account_statement_0001",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673475",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins@demo.net",
+      "bbox": [
+        260,
+        258,
+        457,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "947 Birch Street, Brookfield, ZZ 90133",
+      "bbox": [
+        260,
+        306,
+        549,
+        319
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        260,
+        354,
+        360,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/07/1990",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-43961559",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "464 Cedar Lane, Brookfield, ZZ 25423",
+      "bbox": [
+        260,
+        591,
+        547,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-49745804",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9635",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-205511",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        260,
+        783,
+        360,
+        797
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett@sample.org",
+      "bbox": [
+        260,
+        831,
+        464,
+        845
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1975",
+      "bbox": [
+        260,
+        879,
+        346,
+        891
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

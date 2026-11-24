@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0026",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        84,
+        156,
+        238,
+        175
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "671 Elm Street, Oakridge, ZZ 72735",
+      "bbox": [
+        86,
+        237,
+        515,
+        257
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/19/1978",
+      "bbox": [
+        86,
+        405,
+        212,
+        420
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-42689206",
+      "bbox": [
+        86,
+        583,
+        301,
+        597
+      ]
+    }
+  ],
+  "synthetic": true
+}

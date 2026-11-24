@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0082",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "118 Birch Street, Fairview, ZZ 74167",
+      "bbox": [
+        75,
+        156,
+        381,
+        173
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/1995",
+      "bbox": [
+        75,
+        246,
+        165,
+        259
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45863726",
+      "bbox": [
+        75,
+        329,
+        257,
+        342
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-312011",
+      "bbox": [
+        75,
+        594,
+        207,
+        608
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        74,
+        772,
+        188,
+        785
+      ]
+    }
+  ],
+  "synthetic": true
+}

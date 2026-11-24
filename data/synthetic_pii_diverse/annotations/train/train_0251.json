@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0251",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/14/1968",
+      "bbox": [
+        79,
+        185,
+        184,
+        200
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41450493",
+      "bbox": [
+        73,
+        297,
+        286,
+        312
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-577261",
+      "bbox": [
+        111,
+        421,
+        266,
+        436
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "156 Oak Street, Oakridge, ZZ 90878",
+      "bbox": [
+        101,
+        547,
+        439,
+        568
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan35@example.com",
+      "bbox": [
+        76,
+        663,
+        366,
+        684
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        111,
+        778,
+        245,
+        798
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        115,
+        903,
+        245,
+        918
+      ]
+    }
+  ],
+  "synthetic": true
+}

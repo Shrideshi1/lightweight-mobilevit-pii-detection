@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0137",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        102,
+        186,
+        257,
+        204
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92468802",
+      "bbox": [
+        109,
+        296,
+        365,
+        314
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "850 Willow Street, Fairview, ZZ 10990",
+      "bbox": [
+        75,
+        412,
+        513,
+        434
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter51@example.com",
+      "bbox": [
+        115,
+        536,
+        464,
+        560
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-917857",
+      "bbox": [
+        89,
+        661,
+        273,
+        679
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/19/1985",
+      "bbox": [
+        69,
+        779,
+        199,
+        798
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        87,
+        906,
+        249,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

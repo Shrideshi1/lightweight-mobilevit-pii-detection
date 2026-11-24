@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0031",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        57,
+        157,
+        187,
+        175
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-842233",
+      "bbox": [
+        57,
+        238,
+        198,
+        252
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/28/1981",
+      "bbox": [
+        57,
+        413,
+        157,
+        428
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        56,
+        496,
+        182,
+        510
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "424 Elm Street, Oakridge, ZZ 65321",
+      "bbox": [
+        57,
+        582,
+        378,
+        601
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes64@example.com",
+      "bbox": [
+        57,
+        667,
+        345,
+        686
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67873670",
+      "bbox": [
+        57,
+        758,
+        253,
+        772
+      ]
+    }
+  ],
+  "synthetic": true
+}

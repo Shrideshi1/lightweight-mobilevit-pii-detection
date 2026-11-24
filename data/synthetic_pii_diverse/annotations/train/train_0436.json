@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0436",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99105374",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "290 Oak Street, Brookfield, ZZ 40517",
+      "bbox": [
+        450,
+        214,
+        781,
+        232
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera82@example.com",
+      "bbox": [
+        450,
+        390,
+        728,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-588149",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Rivera",
+      "bbox": [
+        450,
+        565,
+        573,
+        584
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/28/1978",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0048",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        92,
+        156,
+        199,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter38@example.com",
+      "bbox": [
+        92,
+        329,
+        335,
+        345
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "230 Pine Street, Riverton, ZZ 37478",
+      "bbox": [
+        91,
+        411,
+        375,
+        426
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        91,
+        580,
+        198,
+        592
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56819873",
+      "bbox": [
+        92,
+        670,
+        261,
+        682
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/22/1970",
+      "bbox": [
+        92,
+        757,
+        178,
+        769
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-263922",
+      "bbox": [
+        92,
+        845,
+        213,
+        857
+      ]
+    }
+  ],
+  "synthetic": true
+}

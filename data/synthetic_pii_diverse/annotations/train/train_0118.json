@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0118",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37655977",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett78@example.com",
+      "bbox": [
+        450,
+        215,
+        746,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "147 Willow Street, Brookfield, ZZ 81153",
+      "bbox": [
+        60,
+        389,
+        393,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/16/1992",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-551688",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        60,
+        740,
+        194,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

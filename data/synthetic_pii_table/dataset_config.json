@@ -1,0 +1,39 @@
+{
+  "name": "MobileViT Table Layout Dataset",
+  "total_documents": 420,
+  "image_size": [
+    850,
+    1100
+  ],
+  "layout_families": [
+    "customer_contact",
+    "account_statement",
+    "colored_forms",
+    "dense_tables"
+  ],
+  "splits": {
+    "train": {
+      "documents_per_layout": 75,
+      "total_documents": 300
+    },
+    "validation": {
+      "documents_per_layout": 15,
+      "total_documents": 60
+    },
+    "test": {
+      "documents_per_layout": 15,
+      "total_documents": 60
+    }
+  },
+  "pii_classes": [
+    "PERSON",
+    "EMAIL",
+    "PHONE",
+    "ADDRESS",
+    "DOB",
+    "ID_NUMBER",
+    "ACCOUNT_NUMBER"
+  ],
+  "annotation_format": "Existing PIIDocumentDataset JSON format",
+  "synthetic": true
+}

@@ -1,0 +1,140 @@
+{
+  "image_id": "validation_dense_tables_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Mitchell",
+      "bbox": [
+        309,
+        210,
+        417,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "322 Birch Street, Fairview, ZZ 22678",
+      "bbox": [
+        310,
+        253,
+        585,
+        266
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed@sample.org",
+      "bbox": [
+        310,
+        296,
+        478,
+        310
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/12/2000",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9836",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-78585500",
+      "bbox": [
+        310,
+        425,
+        431,
+        436
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-401407",
+      "bbox": [
+        310,
+        468,
+        424,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61997069",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2343",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "827 Birch Street, Lakewood, ZZ 18672",
+      "bbox": [
+        310,
+        690,
+        599,
+        703
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        310,
+        733,
+        403,
+        747
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/16/1978",
+      "bbox": [
+        310,
+        776,
+        396,
+        788
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins@example.com",
+      "bbox": [
+        310,
+        819,
+        520,
+        833
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

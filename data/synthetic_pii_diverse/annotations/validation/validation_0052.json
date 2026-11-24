@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0052",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50905195",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter29@example.com",
+      "bbox": [
+        60,
+        390,
+        342,
+        409
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        450,
+        391,
+        575,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-422124",
+      "bbox": [
+        60,
+        566,
+        209,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/19/1994",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "926 Cedar Street, Brookfield, ZZ 63595",
+      "bbox": [
+        60,
+        739,
+        392,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

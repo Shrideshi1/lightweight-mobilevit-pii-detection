@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0128",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88919230",
+      "bbox": [
+        90,
+        237,
+        275,
+        252
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-637838",
+      "bbox": [
+        90,
+        317,
+        230,
+        332
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "800 Birch Street, Brookfield, ZZ 96864",
+      "bbox": [
+        90,
+        493,
+        500,
+        509
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        90,
+        577,
+        235,
+        593
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan59@example.com",
+      "bbox": [
+        90,
+        661,
+        380,
+        677
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        90,
+        741,
+        210,
+        756
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/01/1962",
+      "bbox": [
+        90,
+        827,
+        186,
+        842
+      ]
+    }
+  ],
+  "synthetic": true
+}

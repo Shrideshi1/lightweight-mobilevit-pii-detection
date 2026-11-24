@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0011",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49926443",
+      "bbox": [
+        87,
+        185,
+        343,
+        203
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-472167",
+      "bbox": [
+        83,
+        302,
+        267,
+        320
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        112,
+        427,
+        247,
+        451
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed76@example.com",
+      "bbox": [
+        80,
+        552,
+        411,
+        576
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1962",
+      "bbox": [
+        109,
+        666,
+        237,
+        685
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "360 Maple Street, Oakridge, ZZ 43628",
+      "bbox": [
+        82,
+        787,
+        526,
+        811
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        82,
+        910,
+        244,
+        928
+      ]
+    }
+  ],
+  "synthetic": true
+}

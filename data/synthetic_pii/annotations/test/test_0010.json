@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0010",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        88,
+        157,
+        225,
+        172
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-490439",
+      "bbox": [
+        88,
+        248,
+        243,
+        263
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera44@example.com",
+      "bbox": [
+        88,
+        500,
+        395,
+        521
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/20/1986",
+      "bbox": [
+        88,
+        583,
+        197,
+        599
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18145693",
+      "bbox": [
+        88,
+        757,
+        306,
+        772
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        88,
+        837,
+        222,
+        858
+      ]
+    }
+  ],
+  "synthetic": true
+}

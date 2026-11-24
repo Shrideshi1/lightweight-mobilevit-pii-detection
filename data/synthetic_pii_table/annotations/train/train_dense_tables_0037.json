@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0037",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9879",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "26 Maple Drive, Riverton, ZZ 68552",
+      "bbox": [
+        310,
+        253,
+        579,
+        267
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        310,
+        296,
+        395,
+        310
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1971",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/16/2000",
+      "bbox": [
+        310,
+        475,
+        396,
+        487
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-207691",
+      "bbox": [
+        310,
+        518,
+        424,
+        529
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "225 Oak Avenue, Lakewood, ZZ 62111",
+      "bbox": [
+        310,
+        561,
+        601,
+        574
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        310,
+        604,
+        407,
+        618
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1382",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker@demo.net",
+      "bbox": [
+        310,
+        690,
+        491,
+        704
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-72768766",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        310,
+        839,
+        416,
+        853
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96746607",
+      "bbox": [
+        310,
+        882,
+        431,
+        893
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "386 Pine Road, Greenville, ZZ 62079",
+      "bbox": [
+        310,
+        925,
+        586,
+        938
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3313",
+      "bbox": [
+        310,
+        968,
+        416,
+        979
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/25/1977",
+      "bbox": [
+        310,
+        1011,
+        396,
+        1023
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

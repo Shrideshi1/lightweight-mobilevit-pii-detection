@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/22/1989",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker@example.com",
+      "bbox": [
+        260,
+        258,
+        471,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13682319",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1804",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-601627",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Bennett",
+      "bbox": [
+        260,
+        450,
+        357,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "561 Maple Drive, Fairview, ZZ 19932",
+      "bbox": [
+        260,
+        591,
+        537,
+        605
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-915406",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1976",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3751",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-34724782",
+      "bbox": [
+        260,
+        783,
+        381,
+        794
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Brooks",
+      "bbox": [
+        260,
+        831,
+        384,
+        842
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@sample.org",
+      "bbox": [
+        259,
+        879,
+        465,
+        893
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

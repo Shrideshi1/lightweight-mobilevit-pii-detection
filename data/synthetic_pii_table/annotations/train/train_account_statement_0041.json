@@ -1,0 +1,90 @@
+{
+  "image_id": "train_account_statement_0041",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8873",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        260,
+        258,
+        499,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "805 Pine Road, Brookfield, ZZ 99250",
+      "bbox": [
+        260,
+        306,
+        535,
+        319
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Turner",
+      "bbox": [
+        259,
+        354,
+        360,
+        368
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@demo.net",
+      "bbox": [
+        260,
+        495,
+        439,
+        509
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Mitchell",
+      "bbox": [
+        259,
+        543,
+        365,
+        557
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91278277",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-964555",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

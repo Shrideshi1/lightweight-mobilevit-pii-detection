@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0064",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-623251",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88592745",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3162",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "31 Cedar Lane, Franklin, ZZ 76987",
+      "bbox": [
+        60,
+        465,
+        321,
+        478
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@example.com",
+      "bbox": [
+        60,
+        541,
+        307,
+        555
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

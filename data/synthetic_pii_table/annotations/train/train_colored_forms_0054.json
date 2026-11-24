@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0054",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96300476",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@sample.org",
+      "bbox": [
+        60,
+        313,
+        280,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "131 Willow Court, Brookfield, ZZ 35502",
+      "bbox": [
+        60,
+        389,
+        355,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1638",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        60,
+        541,
+        154,
+        555
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1998",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-860501",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3239",
+      "bbox": [
+        60,
+        832,
+        166,
+        843
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-11596196",
+      "bbox": [
+        60,
+        908,
+        181,
+        919
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "993 Oak Avenue, Fairview, ZZ 29907",
+      "bbox": [
+        60,
+        984,
+        337,
+        997
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

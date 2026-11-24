@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0251",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.parker56@example.com",
+      "bbox": [
+        58,
+        157,
+        327,
+        177
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78889848",
+      "bbox": [
+        58,
+        242,
+        252,
+        256
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "244 Cedar Street, Oakridge, ZZ 53543",
+      "bbox": [
+        58,
+        479,
+        398,
+        499
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0158",
+      "bbox": [
+        58,
+        563,
+        183,
+        577
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        56,
+        643,
+        175,
+        663
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/27/1966",
+      "bbox": [
+        58,
+        727,
+        158,
+        741
+      ]
+    }
+  ],
+  "synthetic": true
+}

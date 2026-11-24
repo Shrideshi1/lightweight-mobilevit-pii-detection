@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0075",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25696140",
+      "bbox": [
+        300,
+        180,
+        537,
+        197
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "568 Elm Street, Brookfield, ZZ 20562",
+      "bbox": [
+        300,
+        280,
+        714,
+        301
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-234567",
+      "bbox": [
+        300,
+        380,
+        469,
+        397
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        300,
+        480,
+        439,
+        497
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        300,
+        580,
+        449,
+        597
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera55@example.com",
+      "bbox": [
+        300,
+        680,
+        629,
+        702
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/09/1963",
+      "bbox": [
+        300,
+        780,
+        420,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

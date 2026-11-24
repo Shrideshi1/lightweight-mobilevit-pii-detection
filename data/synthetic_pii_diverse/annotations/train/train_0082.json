@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0082",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-805569",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88594229",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0100",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/12/1969",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett68@example.com",
+      "bbox": [
+        60,
+        565,
+        359,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "900 Willow Street, Fairview, ZZ 41483",
+      "bbox": [
+        450,
+        564,
+        787,
+        582
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        60,
+        740,
+        197,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

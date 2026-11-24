@@ -1,0 +1,140 @@
+{
+  "image_id": "validation_customer_contact_0004",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-2349",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        260,
+        258,
+        355,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.parker@example.com",
+      "bbox": [
+        260,
+        306,
+        461,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/08/1964",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-890427",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/19/2002",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8423",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-680773",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        687,
+        377,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "497 Willow Court, Greenville, ZZ 69614",
+      "bbox": [
+        260,
+        735,
+        556,
+        748
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.mitchell@example.com",
+      "bbox": [
+        260,
+        783,
+        482,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-77032627",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        972,
+        377,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

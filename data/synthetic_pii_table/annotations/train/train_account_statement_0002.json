@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0002",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "686 Willow Court, Fairview, ZZ 13198",
+      "bbox": [
+        260,
+        210,
+        541,
+        223
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42319181",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9418",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        259,
+        354,
+        357,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-906819",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

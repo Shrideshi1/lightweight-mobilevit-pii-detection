@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0260",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        80,
+        245,
+        202,
+        265
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/17/2002",
+      "bbox": [
+        80,
+        507,
+        180,
+        521
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker69@example.com",
+      "bbox": [
+        80,
+        667,
+        352,
+        687
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        80,
+        747,
+        204,
+        761
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0213",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.carter81@example.com",
+      "bbox": [
+        87,
+        157,
+        367,
+        176
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Carter",
+      "bbox": [
+        87,
+        333,
+        209,
+        352
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47592964",
+      "bbox": [
+        87,
+        503,
+        293,
+        517
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/01/1998",
+      "bbox": [
+        87,
+        584,
+        192,
+        599
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-472384",
+      "bbox": [
+        87,
+        747,
+        235,
+        761
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "784 Lake Street, Brookfield, ZZ 98103",
+      "bbox": [
+        87,
+        836,
+        442,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

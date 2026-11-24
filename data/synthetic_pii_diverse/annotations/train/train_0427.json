@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0427",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-396696",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes97@example.com",
+      "bbox": [
+        450,
+        215,
+        733,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55863940",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        450,
+        390,
+        571,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "320 Maple Street, Riverton, ZZ 30454",
+      "bbox": [
+        60,
+        564,
+        395,
+        583
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/07/1991",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0002",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        84,
+        244,
+        219,
+        265
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "861 Lake Street, Brookfield, ZZ 97177",
+      "bbox": [
+        84,
+        409,
+        457,
+        428
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins21@example.com",
+      "bbox": [
+        84,
+        500,
+        385,
+        521
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13434734",
+      "bbox": [
+        84,
+        587,
+        300,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-106167",
+      "bbox": [
+        84,
+        765,
+        240,
+        780
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/14/1997",
+      "bbox": [
+        84,
+        846,
+        195,
+        862
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        83,
+        930,
+        221,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

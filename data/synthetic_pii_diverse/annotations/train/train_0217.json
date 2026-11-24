@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0217",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "106 Elm Street, Fairview, ZZ 52770",
+      "bbox": [
+        60,
+        215,
+        389,
+        233
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/12/1963",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        450,
+        390,
+        583,
+        409
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan89@example.com",
+      "bbox": [
+        60,
+        565,
+        357,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-725968",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49416524",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0271",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.foster88@example.com",
+      "bbox": [
+        76,
+        237,
+        435,
+        259
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/1997",
+      "bbox": [
+        76,
+        401,
+        215,
+        418
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "717 Pine Street, Fairview, ZZ 96208",
+      "bbox": [
+        76,
+        480,
+        559,
+        501
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-849474",
+      "bbox": [
+        76,
+        563,
+        256,
+        578
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Foster",
+      "bbox": [
+        76,
+        645,
+        242,
+        666
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39389873",
+      "bbox": [
+        76,
+        893,
+        311,
+        908
+      ]
+    }
+  ],
+  "synthetic": true
+}

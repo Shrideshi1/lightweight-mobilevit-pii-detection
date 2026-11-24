@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0408",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        300,
+        180,
+        425,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "107 Pine Street, Riverton, ZZ 53867",
+      "bbox": [
+        300,
+        279,
+        632,
+        297
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56663499",
+      "bbox": [
+        300,
+        380,
+        498,
+        394
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-364429",
+      "bbox": [
+        300,
+        480,
+        441,
+        494
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan39@example.com",
+      "bbox": [
+        300,
+        579,
+        587,
+        598
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        300,
+        679,
+        426,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/06/1988",
+      "bbox": [
+        300,
+        779,
+        400,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

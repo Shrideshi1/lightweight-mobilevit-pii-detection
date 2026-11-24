@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0014",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.foster19@example.com",
+      "bbox": [
+        71,
+        178,
+        415,
+        202
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/25/1970",
+      "bbox": [
+        85,
+        307,
+        215,
+        326
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "685 Willow Street, Brookfield, ZZ 24981",
+      "bbox": [
+        111,
+        432,
+        569,
+        454
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33493969",
+      "bbox": [
+        95,
+        554,
+        351,
+        572
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-417225",
+      "bbox": [
+        108,
+        684,
+        292,
+        702
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        85,
+        809,
+        232,
+        832
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0108",
+      "bbox": [
+        95,
+        934,
+        257,
+        952
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_customer_contact_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24137636",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-746802",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Turner",
+      "bbox": [
+        259,
+        306,
+        354,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "439 Maple Drive, Riverton, ZZ 34460",
+      "bbox": [
+        260,
+        354,
+        539,
+        368
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7729",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0158",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13450684",
+      "bbox": [
+        87,
+        181,
+        284,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        68,
+        306,
+        191,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-520255",
+      "bbox": [
+        80,
+        423,
+        221,
+        437
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "351 Cedar Street, Riverton, ZZ 20627",
+      "bbox": [
+        112,
+        541,
+        447,
+        559
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/1967",
+      "bbox": [
+        103,
+        664,
+        203,
+        679
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster80@example.com",
+      "bbox": [
+        92,
+        785,
+        351,
+        804
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        90,
+        915,
+        199,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

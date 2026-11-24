@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0058",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        81,
+        248,
+        189,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan55@example.com",
+      "bbox": [
+        81,
+        595,
+        313,
+        611
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/15/1989",
+      "bbox": [
+        81,
+        679,
+        163,
+        691
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65041021",
+      "bbox": [
+        81,
+        762,
+        244,
+        774
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "117 Lake Street, Brookfield, ZZ 44752",
+      "bbox": [
+        81,
+        848,
+        364,
+        864
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-616628",
+      "bbox": [
+        81,
+        927,
+        201,
+        940
+      ]
+    }
+  ],
+  "synthetic": true
+}

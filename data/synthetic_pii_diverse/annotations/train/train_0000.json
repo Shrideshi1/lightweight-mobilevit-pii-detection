@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Collins",
+      "bbox": [
+        300,
+        179,
+        430,
+        198
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.collins47@example.com",
+      "bbox": [
+        300,
+        279,
+        592,
+        298
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-22349892",
+      "bbox": [
+        300,
+        380,
+        498,
+        394
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "733 Birch Street, Brookfield, ZZ 66082",
+      "bbox": [
+        300,
+        479,
+        659,
+        497
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/26/1992",
+      "bbox": [
+        300,
+        579,
+        400,
+        594
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-590395",
+      "bbox": [
+        300,
+        680,
+        441,
+        694
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0169",
+      "bbox": [
+        300,
+        780,
+        425,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

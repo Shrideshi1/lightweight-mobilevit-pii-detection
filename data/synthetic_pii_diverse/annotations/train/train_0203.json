@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0203",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett71@example.com",
+      "bbox": [
+        84,
+        181,
+        418,
+        203
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55841374",
+      "bbox": [
+        90,
+        308,
+        317,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/2003",
+      "bbox": [
+        66,
+        429,
+        181,
+        446
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        113,
+        552,
+        270,
+        569
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-979833",
+      "bbox": [
+        92,
+        681,
+        254,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "604 Lake Street, Riverton, ZZ 57394",
+      "bbox": [
+        85,
+        800,
+        457,
+        820
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0192",
+      "bbox": [
+        77,
+        921,
+        220,
+        937
+      ]
+    }
+  ],
+  "synthetic": true
+}

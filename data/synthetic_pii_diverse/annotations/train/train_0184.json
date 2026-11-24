@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0184",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        60,
+        215,
+        180,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33086679",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera71@example.com",
+      "bbox": [
+        450,
+        390,
+        728,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-908890",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "482 Lake Street, Fairview, ZZ 48770",
+      "bbox": [
+        450,
+        565,
+        788,
+        583
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/14/1983",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

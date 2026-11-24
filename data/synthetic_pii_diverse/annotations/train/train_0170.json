@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0170",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        87,
+        181,
+        216,
+        196
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-411779",
+      "bbox": [
+        115,
+        295,
+        269,
+        310
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "265 Maple Street, Brookfield, ZZ 96100",
+      "bbox": [
+        101,
+        427,
+        473,
+        448
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/23/2000",
+      "bbox": [
+        84,
+        553,
+        189,
+        568
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        89,
+        672,
+        212,
+        688
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31815660",
+      "bbox": [
+        75,
+        797,
+        288,
+        812
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins30@example.com",
+      "bbox": [
+        91,
+        923,
+        370,
+        944
+      ]
+    }
+  ],
+  "synthetic": true
+}

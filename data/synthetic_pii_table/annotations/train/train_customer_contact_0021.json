@@ -1,0 +1,110 @@
+{
+  "image_id": "train_customer_contact_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9421",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60928787",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "224 Pine Road, Lakewood, ZZ 64487",
+      "bbox": [
+        260,
+        306,
+        535,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-812933",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett@demo.net",
+      "bbox": [
+        259,
+        402,
+        458,
+        416
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/25/1962",
+      "bbox": [
+        260,
+        513,
+        346,
+        525
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "689 Cedar Lane, Brookfield, ZZ 65796",
+      "bbox": [
+        260,
+        561,
+        547,
+        574
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-208833",
+      "bbox": [
+        260,
+        609,
+        374,
+        620
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2002",
+      "bbox": [
+        260,
+        657,
+        366,
+        668
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        705,
+        377,
+        719
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

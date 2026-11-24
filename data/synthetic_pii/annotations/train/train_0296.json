@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0296",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        85,
+        239,
+        193,
+        252
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter72@example.com",
+      "bbox": [
+        85,
+        328,
+        311,
+        345
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67495210",
+      "bbox": [
+        85,
+        578,
+        261,
+        591
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-749104",
+      "bbox": [
+        85,
+        666,
+        213,
+        679
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "440 Elm Street, Brookfield, ZZ 32289",
+      "bbox": [
+        85,
+        841,
+        376,
+        858
+      ]
+    }
+  ],
+  "synthetic": true
+}

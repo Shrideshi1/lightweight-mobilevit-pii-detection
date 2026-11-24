@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0055",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker32@example.com",
+      "bbox": [
+        67,
+        242,
+        320,
+        260
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        67,
+        409,
+        181,
+        422
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/14/1971",
+      "bbox": [
+        68,
+        493,
+        159,
+        506
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        68,
+        573,
+        182,
+        591
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "310 Cedar Street, Fairview, ZZ 26503",
+      "bbox": [
+        67,
+        653,
+        378,
+        670
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-418418",
+      "bbox": [
+        68,
+        743,
+        201,
+        757
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51211498",
+      "bbox": [
+        68,
+        831,
+        248,
+        844
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0107",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        68,
+        156,
+        176,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41141516",
+      "bbox": [
+        68,
+        244,
+        243,
+        257
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "343 Oak Street, Oakridge, ZZ 95086",
+      "bbox": [
+        68,
+        329,
+        347,
+        347
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-628065",
+      "bbox": [
+        68,
+        494,
+        196,
+        507
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/23/1995",
+      "bbox": [
+        68,
+        747,
+        155,
+        760
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Carter",
+      "bbox": [
+        68,
+        834,
+        168,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

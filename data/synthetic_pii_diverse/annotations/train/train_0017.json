@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0017",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        79,
+        183,
+        198,
+        198
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "666 Willow Street, Fairview, ZZ 60334",
+      "bbox": [
+        90,
+        294,
+        452,
+        314
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67230665",
+      "bbox": [
+        107,
+        427,
+        320,
+        442
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0195",
+      "bbox": [
+        114,
+        539,
+        244,
+        554
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/17/1974",
+      "bbox": [
+        68,
+        673,
+        173,
+        688
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster66@example.com",
+      "bbox": [
+        73,
+        793,
+        346,
+        814
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-365651",
+      "bbox": [
+        92,
+        920,
+        247,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0042",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        53,
+        157,
+        167,
+        170
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "839 Lake Street, Oakridge, ZZ 47368",
+      "bbox": [
+        54,
+        236,
+        359,
+        254
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81895038",
+      "bbox": [
+        54,
+        325,
+        236,
+        338
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster17@example.com",
+      "bbox": [
+        54,
+        412,
+        315,
+        430
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        53,
+        498,
+        179,
+        515
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-887496",
+      "bbox": [
+        54,
+        933,
+        187,
+        947
+      ]
+    }
+  ],
+  "synthetic": true
+}

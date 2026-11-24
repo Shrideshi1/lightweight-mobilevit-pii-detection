@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0435",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/16/2004",
+      "bbox": [
+        300,
+        181,
+        441,
+        202
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31789425",
+      "bbox": [
+        300,
+        282,
+        577,
+        301
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed21@example.com",
+      "bbox": [
+        300,
+        381,
+        676,
+        407
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "720 Maple Street, Riverton, ZZ 98525",
+      "bbox": [
+        300,
+        481,
+        786,
+        507
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        300,
+        582,
+        474,
+        601
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-361538",
+      "bbox": [
+        300,
+        682,
+        498,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        300,
+        781,
+        459,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

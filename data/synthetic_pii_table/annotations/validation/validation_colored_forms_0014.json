@@ -1,0 +1,70 @@
+{
+  "image_id": "validation_colored_forms_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15532803",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9138",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-470624",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/11/2001",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "736 Cedar Lane, Brookfield, ZZ 58069",
+      "bbox": [
+        60,
+        541,
+        347,
+        554
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        60,
+        617,
+        160,
+        631
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

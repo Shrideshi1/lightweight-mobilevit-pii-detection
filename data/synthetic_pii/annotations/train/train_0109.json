@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0109",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-329755",
+      "bbox": [
+        76,
+        157,
+        211,
+        170
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed54@example.com",
+      "bbox": [
+        76,
+        244,
+        318,
+        262
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52135806",
+      "bbox": [
+        76,
+        500,
+        263,
+        513
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "136 Cedar Street, Oakridge, ZZ 59590",
+      "bbox": [
+        76,
+        578,
+        401,
+        596
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/1973",
+      "bbox": [
+        76,
+        658,
+        172,
+        672
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        75,
+        827,
+        195,
+        840
+      ]
+    }
+  ],
+  "synthetic": true
+}

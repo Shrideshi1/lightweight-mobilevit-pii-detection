@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0148",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/05/1999",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker86@example.com",
+      "bbox": [
+        60,
+        390,
+        339,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66405997",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        60,
+        565,
+        177,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-319557",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "625 Oak Street, Riverton, ZZ 48218",
+      "bbox": [
+        60,
+        740,
+        393,
+        758
+      ]
+    }
+  ],
+  "synthetic": true
+}

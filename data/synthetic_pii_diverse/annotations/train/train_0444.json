@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0444",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "710 Cedar Street, Fairview, ZZ 65967",
+      "bbox": [
+        300,
+        179,
+        645,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        300,
+        279,
+        438,
+        298
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-655550",
+      "bbox": [
+        300,
+        380,
+        441,
+        394
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84795382",
+      "bbox": [
+        300,
+        480,
+        498,
+        494
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/26/2001",
+      "bbox": [
+        300,
+        579,
+        400,
+        594
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        300,
+        680,
+        425,
+        694
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett57@example.com",
+      "bbox": [
+        300,
+        779,
+        601,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

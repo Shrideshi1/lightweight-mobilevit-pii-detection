@@ -1,0 +1,140 @@
+{
+  "image_id": "test_dense_tables_0004",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "216 Willow Court, Franklin, ZZ 19090",
+      "bbox": [
+        310,
+        210,
+        589,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Parker",
+      "bbox": [
+        309,
+        253,
+        405,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-55976494",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4302",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "621 Pine Road, Riverton, ZZ 44558",
+      "bbox": [
+        310,
+        475,
+        573,
+        488
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-388015",
+      "bbox": [
+        310,
+        518,
+        424,
+        529
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9325",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        310,
+        604,
+        401,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94410656",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1356",
+      "bbox": [
+        310,
+        783,
+        416,
+        794
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-930517",
+      "bbox": [
+        310,
+        826,
+        424,
+        837
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "762 Oak Avenue, Fairview, ZZ 55122",
+      "bbox": [
+        310,
+        869,
+        587,
+        882
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Turner",
+      "bbox": [
+        310,
+        912,
+        395,
+        923
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0099",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "429 Oak Street, Brookfield, ZZ 15333",
+      "bbox": [
+        300,
+        179,
+        646,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        300,
+        279,
+        416,
+        298
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker68@example.com",
+      "bbox": [
+        300,
+        379,
+        575,
+        398
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96803794",
+      "bbox": [
+        300,
+        480,
+        499,
+        494
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-959428",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1999",
+      "bbox": [
+        300,
+        679,
+        400,
+        694
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0190",
+      "bbox": [
+        300,
+        780,
+        425,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

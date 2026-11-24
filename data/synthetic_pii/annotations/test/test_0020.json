@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0020",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/16/1992",
+      "bbox": [
+        88,
+        157,
+        193,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins69@example.com",
+      "bbox": [
+        87,
+        414,
+        380,
+        433
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0147",
+      "bbox": [
+        88,
+        495,
+        219,
+        509
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-801363",
+      "bbox": [
+        88,
+        583,
+        236,
+        597
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        88,
+        741,
+        221,
+        756
+      ]
+    }
+  ],
+  "synthetic": true
+}

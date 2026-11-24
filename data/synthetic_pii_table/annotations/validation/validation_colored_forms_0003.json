@@ -1,0 +1,50 @@
+{
+  "image_id": "validation_colored_forms_0003",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-866185",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "80 Cedar Lane, Franklin, ZZ 84477",
+      "bbox": [
+        60,
+        313,
+        321,
+        326
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-20845377",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@example.com",
+      "bbox": [
+        60,
+        465,
+        275,
+        479
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

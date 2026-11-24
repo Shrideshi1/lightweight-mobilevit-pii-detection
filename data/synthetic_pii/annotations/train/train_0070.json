@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0070",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "742 Lake Street, Brookfield, ZZ 31268",
+      "bbox": [
+        88,
+        326,
+        487,
+        343
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/27/1982",
+      "bbox": [
+        88,
+        412,
+        196,
+        425
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-40114889",
+      "bbox": [
+        88,
+        502,
+        272,
+        514
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        88,
+        591,
+        218,
+        603
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        88,
+        673,
+        228,
+        686
+      ]
+    }
+  ],
+  "synthetic": true
+}

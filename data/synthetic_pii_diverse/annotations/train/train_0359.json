@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0359",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/10/1982",
+      "bbox": [
+        104,
+        182,
+        204,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera56@example.com",
+      "bbox": [
+        67,
+        300,
+        335,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97195238",
+      "bbox": [
+        78,
+        422,
+        275,
+        436
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Rivera",
+      "bbox": [
+        81,
+        557,
+        201,
+        576
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0110",
+      "bbox": [
+        89,
+        683,
+        212,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "470 Oak Street, Riverton, ZZ 75776",
+      "bbox": [
+        93,
+        808,
+        410,
+        826
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-822241",
+      "bbox": [
+        112,
+        926,
+        253,
+        940
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0003",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        60,
+        237,
+        153,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-575252",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/04/1989",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@demo.net",
+      "bbox": [
+        59,
+        465,
+        246,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "183 Birch Street, Brookfield, ZZ 49605",
+      "bbox": [
+        60,
+        541,
+        349,
+        554
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40442377",
+      "bbox": [
+        60,
+        617,
+        181,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9540",
+      "bbox": [
+        60,
+        693,
+        166,
+        704
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        60,
+        832,
+        167,
+        846
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/26/1991",
+      "bbox": [
+        60,
+        908,
+        146,
+        920
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2300",
+      "bbox": [
+        60,
+        984,
+        166,
+        995
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

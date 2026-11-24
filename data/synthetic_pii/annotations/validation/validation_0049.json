@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0049",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        55,
+        154,
+        177,
+        171
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-904868",
+      "bbox": [
+        55,
+        241,
+        188,
+        253
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "800 Pine Street, Brookfield, ZZ 35543",
+      "bbox": [
+        55,
+        580,
+        433,
+        597
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan12@example.com",
+      "bbox": [
+        55,
+        659,
+        320,
+        676
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/04/1990",
+      "bbox": [
+        55,
+        742,
+        157,
+        754
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21136776",
+      "bbox": [
+        55,
+        825,
+        228,
+        836
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0147",
+      "bbox": [
+        55,
+        911,
+        177,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

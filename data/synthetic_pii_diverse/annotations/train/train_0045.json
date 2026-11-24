@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0045",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "361 Pine Street, Brookfield, ZZ 13819",
+      "bbox": [
+        300,
+        179,
+        601,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        300,
+        280,
+        412,
+        292
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/22/2005",
+      "bbox": [
+        300,
+        379,
+        390,
+        392
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett53@example.com",
+      "bbox": [
+        300,
+        479,
+        553,
+        496
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84188412",
+      "bbox": [
+        300,
+        580,
+        477,
+        592
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        300,
+        679,
+        415,
+        696
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-524237",
+      "bbox": [
+        300,
+        780,
+        427,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0039",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        88,
+        154,
+        231,
+        167
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/06/1992",
+      "bbox": [
+        88,
+        509,
+        190,
+        521
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-447364",
+      "bbox": [
+        88,
+        592,
+        221,
+        603
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "770 Birch Street, Brookfield, ZZ 84966",
+      "bbox": [
+        88,
+        677,
+        476,
+        694
+      ]
+    }
+  ],
+  "synthetic": true
+}

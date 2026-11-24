@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0039",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-424840",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42782799",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@demo.net",
+      "bbox": [
+        59,
+        465,
+        239,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/23/1965",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "320 Maple Drive, Riverton, ZZ 72654",
+      "bbox": [
+        60,
+        710,
+        339,
+        724
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-165730",
+      "bbox": [
+        60,
+        786,
+        174,
+        797
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/16/1999",
+      "bbox": [
+        60,
+        862,
+        146,
+        874
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94064047",
+      "bbox": [
+        60,
+        938,
+        181,
+        949
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan@sample.org",
+      "bbox": [
+        60,
+        1014,
+        264,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

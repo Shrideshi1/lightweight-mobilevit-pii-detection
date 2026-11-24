@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0013",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-7975",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed@sample.org",
+      "bbox": [
+        260,
+        258,
+        433,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/25/1994",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        260,
+        354,
+        350,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-77140514",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-840968",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

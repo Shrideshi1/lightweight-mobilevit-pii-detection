@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0124",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "391 Elm Street, Fairview, ZZ 25962",
+      "bbox": [
+        60,
+        215,
+        389,
+        233
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        450,
+        215,
+        587,
+        234
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett88@example.com",
+      "bbox": [
+        60,
+        390,
+        359,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/2004",
+      "bbox": [
+        450,
+        390,
+        554,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-492939",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15991946",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

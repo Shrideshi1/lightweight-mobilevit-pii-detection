@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0087",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        300,
+        181,
+        425,
+        195
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-356809",
+      "bbox": [
+        300,
+        281,
+        448,
+        295
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/17/1965",
+      "bbox": [
+        300,
+        381,
+        400,
+        395
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan85@example.com",
+      "bbox": [
+        300,
+        480,
+        580,
+        500
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "118 Lake Street, Brookfield, ZZ 72120",
+      "bbox": [
+        300,
+        580,
+        643,
+        599
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-42200744",
+      "bbox": [
+        300,
+        681,
+        503,
+        695
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        300,
+        781,
+        428,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

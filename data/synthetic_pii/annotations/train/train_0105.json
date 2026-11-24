@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0105",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/25/1998",
+      "bbox": [
+        70,
+        243,
+        184,
+        257
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        70,
+        329,
+        207,
+        342
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-811370",
+      "bbox": [
+        70,
+        580,
+        218,
+        593
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "696 Lake Street, Fairview, ZZ 77703",
+      "bbox": [
+        70,
+        670,
+        469,
+        687
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        70,
+        759,
+        207,
+        777
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker50@example.com",
+      "bbox": [
+        70,
+        843,
+        367,
+        861
+      ]
+    }
+  ],
+  "synthetic": true
+}

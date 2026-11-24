@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0007",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5720",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85100034",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/20/1998",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "122 Cedar Lane, Greenville, ZZ 85307",
+      "bbox": [
+        260,
+        354,
+        547,
+        367
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.turner@sample.org",
+      "bbox": [
+        260,
+        402,
+        441,
+        416
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-846742",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

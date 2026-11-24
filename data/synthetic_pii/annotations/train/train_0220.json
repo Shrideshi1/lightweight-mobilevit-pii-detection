@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0220",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        87,
+        242,
+        198,
+        256
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37810938",
+      "bbox": [
+        87,
+        504,
+        272,
+        517
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1983",
+      "bbox": [
+        87,
+        589,
+        177,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-946447",
+      "bbox": [
+        87,
+        673,
+        221,
+        686
+      ]
+    }
+  ],
+  "synthetic": true
+}

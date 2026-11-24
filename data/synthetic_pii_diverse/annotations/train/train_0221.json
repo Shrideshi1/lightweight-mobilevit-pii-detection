@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0221",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        100,
+        182,
+        251,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "719 Lake Street, Brookfield, ZZ 97930",
+      "bbox": [
+        98,
+        297,
+        505,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/02/1987",
+      "bbox": [
+        100,
+        427,
+        218,
+        444
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0110",
+      "bbox": [
+        67,
+        562,
+        213,
+        579
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-215828",
+      "bbox": [
+        74,
+        685,
+        249,
+        702
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks91@example.com",
+      "bbox": [
+        67,
+        802,
+        401,
+        826
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50249457",
+      "bbox": [
+        92,
+        930,
+        332,
+        947
+      ]
+    }
+  ],
+  "synthetic": true
+}

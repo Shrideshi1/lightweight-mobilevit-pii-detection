@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0246",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-606770",
+      "bbox": [
+        55,
+        334,
+        175,
+        346
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera57@example.com",
+      "bbox": [
+        55,
+        500,
+        283,
+        516
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        55,
+        584,
+        158,
+        600
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34888518",
+      "bbox": [
+        55,
+        675,
+        222,
+        687
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0069",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "146 Birch Street, Brookfield, ZZ 10400",
+      "bbox": [
+        85,
+        247,
+        480,
+        266
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/09/1992",
+      "bbox": [
+        85,
+        334,
+        195,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18385970",
+      "bbox": [
+        85,
+        420,
+        303,
+        435
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        85,
+        500,
+        222,
+        515
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        85,
+        665,
+        210,
+        681
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-747446",
+      "bbox": [
+        85,
+        838,
+        240,
+        853
+      ]
+    }
+  ],
+  "synthetic": true
+}

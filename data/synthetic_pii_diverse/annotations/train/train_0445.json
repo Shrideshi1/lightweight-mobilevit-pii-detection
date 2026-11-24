@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0445",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-365902",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52208456",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/10/1973",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Rivera",
+      "bbox": [
+        60,
+        565,
+        185,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "687 Willow Street, Oakridge, ZZ 97689",
+      "bbox": [
+        450,
+        564,
+        777,
+        582
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera91@example.com",
+      "bbox": [
+        60,
+        740,
+        342,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

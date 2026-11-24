@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_account_statement_0011",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "115 Willow Court, Lakewood, ZZ 78410",
+      "bbox": [
+        260,
+        210,
+        555,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/1965",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Collins",
+      "bbox": [
+        259,
+        306,
+        356,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-72684376",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-863466",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9794",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@demo.net",
+      "bbox": [
+        259,
+        498,
+        452,
+        512
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

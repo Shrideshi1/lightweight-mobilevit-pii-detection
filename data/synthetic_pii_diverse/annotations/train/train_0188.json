@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0188",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed18@example.com",
+      "bbox": [
+        109,
+        185,
+        428,
+        209
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-520947",
+      "bbox": [
+        81,
+        302,
+        256,
+        319
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        105,
+        420,
+        247,
+        444
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "677 Willow Street, Brookfield, ZZ 57949",
+      "bbox": [
+        81,
+        544,
+        512,
+        566
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        98,
+        659,
+        245,
+        676
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/01/1997",
+      "bbox": [
+        81,
+        779,
+        199,
+        796
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46174200",
+      "bbox": [
+        73,
+        888,
+        313,
+        905
+      ]
+    }
+  ],
+  "synthetic": true
+}

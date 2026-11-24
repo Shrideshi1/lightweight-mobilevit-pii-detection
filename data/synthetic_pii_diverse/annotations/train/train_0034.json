@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0034",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-118583",
+      "bbox": [
+        60,
+        216,
+        207,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "317 Willow Street, Brookfield, ZZ 57376",
+      "bbox": [
+        450,
+        214,
+        785,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed24@example.com",
+      "bbox": [
+        59,
+        390,
+        336,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        60,
+        565,
+        180,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18940776",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/1995",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

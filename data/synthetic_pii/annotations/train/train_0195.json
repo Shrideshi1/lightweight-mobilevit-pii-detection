@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0195",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0195",
+      "bbox": [
+        66,
+        155,
+        196,
+        167
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-948879",
+      "bbox": [
+        66,
+        238,
+        206,
+        250
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29610582",
+      "bbox": [
+        66,
+        490,
+        250,
+        502
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/23/1972",
+      "bbox": [
+        66,
+        575,
+        174,
+        588
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan46@example.com",
+      "bbox": [
+        66,
+        653,
+        347,
+        671
+      ]
+    }
+  ],
+  "synthetic": true
+}

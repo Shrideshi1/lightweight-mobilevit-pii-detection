@@ -1,0 +1,140 @@
+{
+  "image_id": "validation_customer_contact_0003",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "685 Pine Road, Brookfield, ZZ 51023",
+      "bbox": [
+        260,
+        210,
+        535,
+        223
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-571262",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/1968",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5397",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Parker",
+      "bbox": [
+        259,
+        495,
+        355,
+        509
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "899 Maple Drive, Riverton, ZZ 76439",
+      "bbox": [
+        260,
+        543,
+        539,
+        557
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.mitchell@sample.org",
+      "bbox": [
+        259,
+        591,
+        471,
+        605
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-926160",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50661078",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-493923",
+      "bbox": [
+        260,
+        828,
+        374,
+        839
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/1994",
+      "bbox": [
+        260,
+        876,
+        346,
+        888
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "907 Birch Street, Franklin, ZZ 83652",
+      "bbox": [
+        260,
+        924,
+        533,
+        937
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        260,
+        972,
+        369,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

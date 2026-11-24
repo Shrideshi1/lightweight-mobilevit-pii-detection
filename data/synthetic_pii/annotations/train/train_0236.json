@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0236",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-370025",
+      "bbox": [
+        89,
+        157,
+        216,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/26/1989",
+      "bbox": [
+        89,
+        242,
+        179,
+        255
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed62@example.com",
+      "bbox": [
+        89,
+        329,
+        307,
+        346
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34126439",
+      "bbox": [
+        89,
+        421,
+        266,
+        433
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        89,
+        755,
+        201,
+        767
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "540 Pine Street, Oakridge, ZZ 24102",
+      "bbox": [
+        89,
+        920,
+        383,
+        937
+      ]
+    }
+  ],
+  "synthetic": true
+}

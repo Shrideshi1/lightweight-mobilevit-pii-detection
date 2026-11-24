@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0027",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        309,
+        210,
+        419,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-98052967",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed@sample.org",
+      "bbox": [
+        310,
+        296,
+        483,
+        310
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-124625",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "290 Maple Drive, Franklin, ZZ 31658",
+      "bbox": [
+        310,
+        382,
+        584,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6128",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/01/1984",
+      "bbox": [
+        310,
+        468,
+        396,
+        480
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9480",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/1965",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        310,
+        690,
+        402,
+        701
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-864230",
+      "bbox": [
+        310,
+        733,
+        424,
+        744
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46095108",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "111 Oak Avenue, Fairview, ZZ 95154",
+      "bbox": [
+        310,
+        819,
+        587,
+        832
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@demo.net",
+      "bbox": [
+        309,
+        862,
+        502,
+        876
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79738926",
+      "bbox": [
+        310,
+        968,
+        431,
+        979
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/17/1985",
+      "bbox": [
+        310,
+        1011,
+        396,
+        1023
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

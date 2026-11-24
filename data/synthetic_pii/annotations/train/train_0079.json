@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0079",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-733995",
+      "bbox": [
+        75,
+        156,
+        196,
+        168
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/06/1965",
+      "bbox": [
+        75,
+        244,
+        161,
+        256
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        75,
+        415,
+        177,
+        431
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47825761",
+      "bbox": [
+        75,
+        497,
+        242,
+        509
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker10@example.com",
+      "bbox": [
+        75,
+        587,
+        306,
+        603
+      ]
+    }
+  ],
+  "synthetic": true
+}

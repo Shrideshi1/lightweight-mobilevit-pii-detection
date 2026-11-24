@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0030",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        83,
+        238,
+        192,
+        256
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes48@example.com",
+      "bbox": [
+        83,
+        317,
+        326,
+        335
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66447961",
+      "bbox": [
+        83,
+        487,
+        265,
+        500
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-788730",
+      "bbox": [
+        83,
+        570,
+        216,
+        584
+      ]
+    }
+  ],
+  "synthetic": true
+}

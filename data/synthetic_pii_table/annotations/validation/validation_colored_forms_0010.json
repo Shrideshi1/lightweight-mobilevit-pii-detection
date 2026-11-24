@@ -1,0 +1,100 @@
+{
+  "image_id": "validation_colored_forms_0010",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-576100",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "697 Maple Drive, Franklin, ZZ 24280",
+      "bbox": [
+        60,
+        313,
+        334,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-12146686",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1408",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        60,
+        541,
+        150,
+        555
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68693096",
+      "bbox": [
+        60,
+        710,
+        181,
+        721
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/24/1968",
+      "bbox": [
+        60,
+        786,
+        146,
+        798
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-347753",
+      "bbox": [
+        60,
+        862,
+        174,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@demo.net",
+      "bbox": [
+        60,
+        938,
+        251,
+        952
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

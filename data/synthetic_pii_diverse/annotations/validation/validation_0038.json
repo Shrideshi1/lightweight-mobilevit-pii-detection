@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0038",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "548 Maple Street, Fairview, ZZ 27057",
+      "bbox": [
+        105,
+        184,
+        538,
+        208
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-902435",
+      "bbox": [
+        80,
+        305,
+        264,
+        323
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-20647321",
+      "bbox": [
+        81,
+        425,
+        337,
+        443
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        80,
+        559,
+        219,
+        583
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed29@example.com",
+      "bbox": [
+        66,
+        674,
+        397,
+        698
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        73,
+        804,
+        235,
+        822
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/28/2004",
+      "bbox": [
+        79,
+        922,
+        209,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

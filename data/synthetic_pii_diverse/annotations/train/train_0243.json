@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0243",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-75200251",
+      "bbox": [
+        300,
+        180,
+        497,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        300,
+        280,
+        425,
+        294
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/18/1979",
+      "bbox": [
+        300,
+        379,
+        400,
+        394
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        300,
+        479,
+        428,
+        498
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett38@example.com",
+      "bbox": [
+        300,
+        579,
+        582,
+        598
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-909268",
+      "bbox": [
+        300,
+        680,
+        441,
+        694
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "869 Birch Street, Fairview, ZZ 84833",
+      "bbox": [
+        300,
+        779,
+        625,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

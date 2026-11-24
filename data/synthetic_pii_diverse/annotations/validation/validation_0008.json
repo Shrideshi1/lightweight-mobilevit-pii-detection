@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0008",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan39@example.com",
+      "bbox": [
+        71,
+        181,
+        355,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "288 Elm Street, Fairview, ZZ 50871",
+      "bbox": [
+        84,
+        301,
+        398,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-86492024",
+      "bbox": [
+        103,
+        427,
+        300,
+        441
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/15/1993",
+      "bbox": [
+        79,
+        553,
+        179,
+        568
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-715008",
+      "bbox": [
+        109,
+        669,
+        250,
+        683
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        106,
+        797,
+        231,
+        811
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        113,
+        920,
+        240,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

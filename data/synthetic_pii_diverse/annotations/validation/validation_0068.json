@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0068",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/11/1977",
+      "bbox": [
+        106,
+        184,
+        183,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        101,
+        306,
+        208,
+        322
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks75@example.com",
+      "bbox": [
+        91,
+        440,
+        317,
+        456
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0104",
+      "bbox": [
+        106,
+        560,
+        203,
+        571
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57975579",
+      "bbox": [
+        113,
+        673,
+        270,
+        684
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-179474",
+      "bbox": [
+        115,
+        787,
+        230,
+        798
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "937 Willow Street, Fairview, ZZ 44536",
+      "bbox": [
+        111,
+        906,
+        378,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

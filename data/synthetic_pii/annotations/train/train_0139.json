@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0139",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/22/2005",
+      "bbox": [
+        82,
+        409,
+        169,
+        422
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34999136",
+      "bbox": [
+        82,
+        499,
+        258,
+        512
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "145 Elm Street, Brookfield, ZZ 52467",
+      "bbox": [
+        82,
+        581,
+        373,
+        598
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-204814",
+      "bbox": [
+        82,
+        662,
+        210,
+        675
+      ]
+    }
+  ],
+  "synthetic": true
+}

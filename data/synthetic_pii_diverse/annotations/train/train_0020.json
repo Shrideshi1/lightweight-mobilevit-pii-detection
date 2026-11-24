@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0020",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "485 Willow Street, Riverton, ZZ 95864",
+      "bbox": [
+        114,
+        176,
+        553,
+        198
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-225660",
+      "bbox": [
+        88,
+        311,
+        272,
+        329
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/25/1993",
+      "bbox": [
+        82,
+        427,
+        212,
+        446
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        71,
+        553,
+        233,
+        571
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.carter11@example.com",
+      "bbox": [
+        66,
+        680,
+        411,
+        704
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92688066",
+      "bbox": [
+        78,
+        807,
+        334,
+        825
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Carter",
+      "bbox": [
+        83,
+        923,
+        232,
+        947
+      ]
+    }
+  ],
+  "synthetic": true
+}

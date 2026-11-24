@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0037",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-978951",
+      "bbox": [
+        60,
+        332,
+        175,
+        344
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62006227",
+      "bbox": [
+        60,
+        412,
+        220,
+        423
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        60,
+        496,
+        139,
+        512
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/1986",
+      "bbox": [
+        60,
+        586,
+        137,
+        597
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0056",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "100 Elm Street, Oakridge, ZZ 83471",
+      "bbox": [
+        68,
+        244,
+        400,
+        263
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-301205",
+      "bbox": [
+        68,
+        427,
+        210,
+        441
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99191325",
+      "bbox": [
+        68,
+        510,
+        267,
+        524
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        68,
+        598,
+        194,
+        613
+      ]
+    }
+  ],
+  "synthetic": true
+}

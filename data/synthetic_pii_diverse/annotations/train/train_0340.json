@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0340",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes40@example.com",
+      "bbox": [
+        60,
+        215,
+        343,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/04/1990",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "914 Oak Street, Riverton, ZZ 17536",
+      "bbox": [
+        450,
+        390,
+        783,
+        408
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        60,
+        565,
+        181,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32552068",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-402594",
+      "bbox": [
+        60,
+        741,
+        209,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

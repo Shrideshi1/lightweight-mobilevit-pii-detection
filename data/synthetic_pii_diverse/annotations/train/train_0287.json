@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0287",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0109",
+      "bbox": [
+        83,
+        176,
+        196,
+        189
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        112,
+        305,
+        223,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/06/1963",
+      "bbox": [
+        99,
+        425,
+        190,
+        438
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48335279",
+      "bbox": [
+        93,
+        552,
+        278,
+        565
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "451 Oak Street, Riverton, ZZ 51717",
+      "bbox": [
+        89,
+        662,
+        378,
+        679
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-127873",
+      "bbox": [
+        71,
+        777,
+        205,
+        790
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks38@example.com",
+      "bbox": [
+        91,
+        906,
+        338,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

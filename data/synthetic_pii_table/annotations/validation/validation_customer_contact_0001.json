@@ -1,0 +1,150 @@
+{
+  "image_id": "validation_customer_contact_0001",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-193632",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "191 Oak Avenue, Riverton, ZZ 38080",
+      "bbox": [
+        260,
+        258,
+        539,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan@demo.net",
+      "bbox": [
+        260,
+        306,
+        467,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/19/1978",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        260,
+        402,
+        379,
+        416
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-57853727",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4116",
+      "bbox": [
+        260,
+        498,
+        366,
+        509
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@demo.net",
+      "bbox": [
+        260,
+        639,
+        477,
+        652
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        260,
+        687,
+        379,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/23/1965",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-74338376",
+      "bbox": [
+        260,
+        783,
+        381,
+        794
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-436163",
+      "bbox": [
+        260,
+        831,
+        374,
+        842
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2778",
+      "bbox": [
+        260,
+        879,
+        366,
+        890
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "458 Pine Road, Fairview, ZZ 80885",
+      "bbox": [
+        260,
+        927,
+        521,
+        940
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

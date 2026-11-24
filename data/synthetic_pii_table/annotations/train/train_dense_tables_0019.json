@@ -1,0 +1,150 @@
+{
+  "image_id": "train_dense_tables_0019",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-737003",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/1969",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8606",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes@sample.org",
+      "bbox": [
+        310,
+        339,
+        516,
+        353
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@demo.net",
+      "bbox": [
+        310,
+        475,
+        494,
+        489
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "177 Willow Court, Brookfield, ZZ 73057",
+      "bbox": [
+        310,
+        518,
+        605,
+        531
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5559",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/05/1997",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-565704",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        310,
+        690,
+        410,
+        704
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "26 Willow Court, Lakewood, ZZ 33798",
+      "bbox": [
+        310,
+        826,
+        595,
+        839
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        310,
+        869,
+        407,
+        883
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/11/2004",
+      "bbox": [
+        310,
+        912,
+        396,
+        924
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-83977038",
+      "bbox": [
+        310,
+        955,
+        431,
+        966
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

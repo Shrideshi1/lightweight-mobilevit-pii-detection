@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0107",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        74,
+        184,
+        180,
+        196
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster83@example.com",
+      "bbox": [
+        79,
+        294,
+        305,
+        310
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99823485",
+      "bbox": [
+        72,
+        423,
+        239,
+        435
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        99,
+        544,
+        198,
+        559
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/20/1973",
+      "bbox": [
+        94,
+        666,
+        179,
+        678
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "909 Birch Street, Brookfield, ZZ 46237",
+      "bbox": [
+        102,
+        790,
+        391,
+        804
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-542550",
+      "bbox": [
+        65,
+        905,
+        185,
+        917
+      ]
+    }
+  ],
+  "synthetic": true
+}

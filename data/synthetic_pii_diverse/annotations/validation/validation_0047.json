@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0047",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/23/1975",
+      "bbox": [
+        92,
+        180,
+        183,
+        193
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks32@example.com",
+      "bbox": [
+        73,
+        291,
+        331,
+        309
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        81,
+        423,
+        194,
+        436
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95149686",
+      "bbox": [
+        100,
+        537,
+        285,
+        550
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-786862",
+      "bbox": [
+        109,
+        673,
+        243,
+        686
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "140 Willow Street, Brookfield, ZZ 27095",
+      "bbox": [
+        70,
+        790,
+        402,
+        807
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        72,
+        918,
+        188,
+        932
+      ]
+    }
+  ],
+  "synthetic": true
+}

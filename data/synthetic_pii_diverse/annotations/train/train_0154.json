@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0154",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.carter58@example.com",
+      "bbox": [
+        60,
+        215,
+        339,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-350174",
+      "bbox": [
+        450,
+        216,
+        599,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/12/1983",
+      "bbox": [
+        60,
+        390,
+        163,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "724 Cedar Street, Riverton, ZZ 90429",
+      "bbox": [
+        450,
+        389,
+        785,
+        407
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        60,
+        566,
+        177,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55450640",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        60,
+        741,
+        189,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

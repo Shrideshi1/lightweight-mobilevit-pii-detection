@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0070",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21790268",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/19/1991",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker45@example.com",
+      "bbox": [
+        60,
+        390,
+        345,
+        409
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        450,
+        390,
+        571,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673923",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "717 Oak Street, Oakridge, ZZ 58862",
+      "bbox": [
+        450,
+        565,
+        790,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

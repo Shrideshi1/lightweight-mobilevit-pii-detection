@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0168",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81395532",
+      "bbox": [
+        300,
+        181,
+        503,
+        195
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/11/1984",
+      "bbox": [
+        300,
+        281,
+        399,
+        295
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "232 Birch Street, Fairview, ZZ 82087",
+      "bbox": [
+        300,
+        380,
+        630,
+        399
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan41@example.com",
+      "bbox": [
+        300,
+        480,
+        580,
+        500
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-615501",
+      "bbox": [
+        300,
+        581,
+        448,
+        595
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        300,
+        681,
+        425,
+        695
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        300,
+        781,
+        428,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

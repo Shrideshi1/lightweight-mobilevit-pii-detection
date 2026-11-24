@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0061",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@sample.org",
+      "bbox": [
+        60,
+        237,
+        274,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Mitchell",
+      "bbox": [
+        59,
+        313,
+        167,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "664 Willow Court, Greenville, ZZ 93668",
+      "bbox": [
+        60,
+        389,
+        356,
+        402
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-770615",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6655",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/15/1970",
+      "bbox": [
+        68,
+        175,
+        183,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-784393",
+      "bbox": [
+        114,
+        307,
+        276,
+        323
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.morgan43@example.com",
+      "bbox": [
+        97,
+        430,
+        426,
+        452
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "491 Oak Street, Oakridge, ZZ 52865",
+      "bbox": [
+        102,
+        554,
+        474,
+        576
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Morgan",
+      "bbox": [
+        112,
+        677,
+        260,
+        699
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14451790",
+      "bbox": [
+        82,
+        801,
+        308,
+        817
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        79,
+        918,
+        222,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

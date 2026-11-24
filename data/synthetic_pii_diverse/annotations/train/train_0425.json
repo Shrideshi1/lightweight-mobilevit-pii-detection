@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0425",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-576915",
+      "bbox": [
+        70,
+        175,
+        232,
+        191
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        79,
+        298,
+        221,
+        315
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        73,
+        426,
+        216,
+        442
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34499447",
+      "bbox": [
+        75,
+        557,
+        301,
+        573
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/23/1988",
+      "bbox": [
+        83,
+        676,
+        198,
+        693
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster32@example.com",
+      "bbox": [
+        110,
+        797,
+        425,
+        819
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "690 Lake Street, Riverton, ZZ 78460",
+      "bbox": [
+        92,
+        921,
+        464,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

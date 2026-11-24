@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0011",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-82165537",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4891",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "544 Willow Court, Brookfield, ZZ 15793",
+      "bbox": [
+        260,
+        306,
+        555,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-700179",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-44308080",
+      "bbox": [
+        260,
+        495,
+        381,
+        506
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-601743",
+      "bbox": [
+        260,
+        543,
+        374,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "653 Cedar Lane, Riverton, ZZ 14437",
+      "bbox": [
+        260,
+        591,
+        535,
+        604
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/09/1966",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9370",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@example.com",
+      "bbox": [
+        260,
+        735,
+        495,
+        749
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Morgan",
+      "bbox": [
+        259,
+        783,
+        363,
+        797
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

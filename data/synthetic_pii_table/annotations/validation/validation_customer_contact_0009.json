@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_customer_contact_0009",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        260,
+        210,
+        358,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6088",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "600 Birch Street, Lakewood, ZZ 86206",
+      "bbox": [
+        260,
+        306,
+        549,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91063013",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.turner@demo.net",
+      "bbox": [
+        260,
+        402,
+        464,
+        415
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/03/1968",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-605749",
+      "bbox": [
+        260,
+        498,
+        374,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

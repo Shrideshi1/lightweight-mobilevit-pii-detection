@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0060",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        300,
+        181,
+        424,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker47@example.com",
+      "bbox": [
+        300,
+        280,
+        564,
+        300
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/09/1991",
+      "bbox": [
+        300,
+        381,
+        400,
+        395
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        300,
+        480,
+        412,
+        495
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-539022",
+      "bbox": [
+        300,
+        581,
+        448,
+        595
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21092754",
+      "bbox": [
+        300,
+        681,
+        503,
+        695
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "632 Pine Street, Riverton, ZZ 57390",
+      "bbox": [
+        300,
+        780,
+        621,
+        799
+      ]
+    }
+  ],
+  "synthetic": true
+}

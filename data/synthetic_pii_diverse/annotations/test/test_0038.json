@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0038",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        91,
+        186,
+        222,
+        201
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        104,
+        305,
+        217,
+        326
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-935583",
+      "bbox": [
+        78,
+        431,
+        233,
+        446
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/01/1993",
+      "bbox": [
+        96,
+        550,
+        201,
+        565
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed84@example.com",
+      "bbox": [
+        93,
+        664,
+        358,
+        685
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "921 Elm Street, Fairview, ZZ 60709",
+      "bbox": [
+        115,
+        789,
+        448,
+        809
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73163415",
+      "bbox": [
+        111,
+        913,
+        324,
+        928
+      ]
+    }
+  ],
+  "synthetic": true
+}

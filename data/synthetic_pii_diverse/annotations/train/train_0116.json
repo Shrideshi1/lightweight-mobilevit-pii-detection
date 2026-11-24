@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0116",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "564 Lake Street, Brookfield, ZZ 67479",
+      "bbox": [
+        79,
+        177,
+        366,
+        191
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        114,
+        305,
+        220,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        85,
+        438,
+        191,
+        450
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/19/1969",
+      "bbox": [
+        99,
+        565,
+        184,
+        577
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29297296",
+      "bbox": [
+        66,
+        695,
+        233,
+        707
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-483876",
+      "bbox": [
+        72,
+        819,
+        192,
+        831
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera72@example.com",
+      "bbox": [
+        68,
+        937,
+        301,
+        953
+      ]
+    }
+  ],
+  "synthetic": true
+}

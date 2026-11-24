@@ -1,0 +1,90 @@
+{
+  "image_id": "test_colored_forms_0000",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@demo.net",
+      "bbox": [
+        60,
+        237,
+        240,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2541",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-122211",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-12687351",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3315",
+      "bbox": [
+        60,
+        634,
+        166,
+        645
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-386470",
+      "bbox": [
+        60,
+        710,
+        174,
+        721
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "31 Maple Drive, Greenville, ZZ 53738",
+      "bbox": [
+        60,
+        786,
+        342,
+        800
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan@example.com",
+      "bbox": [
+        59,
+        862,
+        286,
+        876
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0381",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        300,
+        179,
+        401,
+        196
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks67@example.com",
+      "bbox": [
+        300,
+        279,
+        536,
+        296
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        300,
+        380,
+        412,
+        392
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "492 Oak Street, Oakridge, ZZ 56661",
+      "bbox": [
+        300,
+        479,
+        591,
+        496
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71401921",
+      "bbox": [
+        300,
+        580,
+        477,
+        592
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-628590",
+      "bbox": [
+        300,
+        680,
+        427,
+        692
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/23/2000",
+      "bbox": [
+        300,
+        779,
+        390,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0045",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24101315",
+      "bbox": [
+        73,
+        325,
+        252,
+        338
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/25/1968",
+      "bbox": [
+        73,
+        576,
+        160,
+        589
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks80@example.com",
+      "bbox": [
+        73,
+        667,
+        317,
+        684
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-413171",
+      "bbox": [
+        73,
+        757,
+        202,
+        771
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        73,
+        836,
+        182,
+        850
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "768 Oak Street, Fairview, ZZ 72764",
+      "bbox": [
+        73,
+        922,
+        362,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

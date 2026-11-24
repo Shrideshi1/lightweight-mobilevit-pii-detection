@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0403",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-38422279",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-952617",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "783 Pine Street, Fairview, ZZ 43767",
+      "bbox": [
+        60,
+        390,
+        395,
+        408
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/25/2003",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        60,
+        565,
+        183,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera49@example.com",
+      "bbox": [
+        450,
+        565,
+        729,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

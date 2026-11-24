@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0167",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/06/1993",
+      "bbox": [
+        91,
+        175,
+        191,
+        190
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52914594",
+      "bbox": [
+        99,
+        301,
+        296,
+        315
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan27@example.com",
+      "bbox": [
+        70,
+        428,
+        353,
+        447
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "833 Birch Street, Oakridge, ZZ 18954",
+      "bbox": [
+        113,
+        556,
+        445,
+        575
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-666534",
+      "bbox": [
+        66,
+        685,
+        207,
+        699
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        115,
+        803,
+        242,
+        822
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        68,
+        928,
+        193,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0413",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/05/1974",
+      "bbox": [
+        110,
+        177,
+        215,
+        192
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        107,
+        302,
+        243,
+        322
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        101,
+        412,
+        231,
+        427
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-979381",
+      "bbox": [
+        78,
+        535,
+        233,
+        550
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter50@example.com",
+      "bbox": [
+        67,
+        656,
+        362,
+        677
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "203 Pine Street, Brookfield, ZZ 12667",
+      "bbox": [
+        70,
+        778,
+        425,
+        798
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-64639247",
+      "bbox": [
+        112,
+        892,
+        325,
+        907
+      ]
+    }
+  ],
+  "synthetic": true
+}

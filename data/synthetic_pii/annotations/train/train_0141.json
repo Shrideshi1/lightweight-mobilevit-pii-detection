@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0141",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        92,
+        236,
+        258,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/06/1975",
+      "bbox": [
+        92,
+        317,
+        230,
+        334
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-216748",
+      "bbox": [
+        92,
+        406,
+        272,
+        421
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-38677526",
+      "bbox": [
+        92,
+        487,
+        327,
+        502
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins12@example.com",
+      "bbox": [
+        92,
+        746,
+        479,
+        768
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        92,
+        832,
+        285,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

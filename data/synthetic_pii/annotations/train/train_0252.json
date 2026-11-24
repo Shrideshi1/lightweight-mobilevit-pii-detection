@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0252",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/17/1969",
+      "bbox": [
+        84,
+        156,
+        194,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0185",
+      "bbox": [
+        83,
+        238,
+        222,
+        253
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        82,
+        489,
+        210,
+        510
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "392 Maple Street, Brookfield, ZZ 87903",
+      "bbox": [
+        84,
+        659,
+        469,
+        680
+      ]
+    }
+  ],
+  "synthetic": true
+}

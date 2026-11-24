@@ -1,0 +1,170 @@
+{
+  "image_id": "validation_dense_tables_0002",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "614 Oak Avenue, Lakewood, ZZ 67624",
+      "bbox": [
+        310,
+        210,
+        601,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        310,
+        253,
+        395,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15033495",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/22/1963",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4123",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@sample.org",
+      "bbox": [
+        310,
+        425,
+        489,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        310,
+        561,
+        409,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "129 Pine Road, Brookfield, ZZ 83300",
+      "bbox": [
+        310,
+        604,
+        585,
+        617
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-524693",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9324",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.collins@demo.net",
+      "bbox": [
+        310,
+        733,
+        515,
+        746
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/1979",
+      "bbox": [
+        310,
+        776,
+        396,
+        788
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22925491",
+      "bbox": [
+        310,
+        819,
+        431,
+        830
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-625757",
+      "bbox": [
+        310,
+        925,
+        424,
+        936
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-44276893",
+      "bbox": [
+        310,
+        968,
+        431,
+        979
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/11/1982",
+      "bbox": [
+        310,
+        1011,
+        396,
+        1023
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

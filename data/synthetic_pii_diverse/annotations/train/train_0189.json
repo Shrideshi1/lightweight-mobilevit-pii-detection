@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0189",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        300,
+        180,
+        402,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/16/2005",
+      "bbox": [
+        300,
+        280,
+        382,
+        292
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        300,
+        380,
+        404,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33366353",
+      "bbox": [
+        300,
+        480,
+        466,
+        492
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett28@example.com",
+      "bbox": [
+        300,
+        580,
+        527,
+        596
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-457498",
+      "bbox": [
+        300,
+        680,
+        421,
+        692
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "403 Elm Street, Fairview, ZZ 56118",
+      "bbox": [
+        300,
+        780,
+        560,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

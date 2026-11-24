@@ -1,0 +1,5 @@
+Condition,Best_F1_Model,Best_F1,Best_Recall_Model,Best_Recall,Lowest_FN_Model,Lowest_FN
+original,MobileViT Primary,0.8354186717998076,MobileViT Privacy,0.9237113402061856,MobileViT Privacy,111
+blur,MobileViT Primary,0.7494526118235846,MobileViT Privacy,0.8652920962199313,MobileViT Privacy,196
+noise,OCR+NER Optimized,0.7697659709044908,OCR+NER Optimized,0.836426116838488,OCR+NER Optimized,238
+low_contrast,OCR+NER Optimized,0.8104617371649984,OCR+NER Optimized,0.8625429553264605,OCR+NER Optimized,200

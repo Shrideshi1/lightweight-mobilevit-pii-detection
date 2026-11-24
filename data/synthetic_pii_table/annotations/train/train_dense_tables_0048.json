@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26368988",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "248 Cedar Lane, Lakewood, ZZ 23219",
+      "bbox": [
+        310,
+        253,
+        596,
+        266
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-179543",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        310,
+        339,
+        504,
+        353
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        309,
+        382,
+        397,
+        396
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/28/1964",
+      "bbox": [
+        310,
+        425,
+        396,
+        437
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        310,
+        561,
+        477,
+        575
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6438",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "505 Cedar Lane, Greenville, ZZ 40639",
+      "bbox": [
+        310,
+        647,
+        597,
+        660
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-805986",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-18362757",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

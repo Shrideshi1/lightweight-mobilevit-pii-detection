@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0068",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        260,
+        210,
+        427,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "489 Maple Drive, Greenville, ZZ 48997",
+      "bbox": [
+        260,
+        258,
+        551,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3628",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-51772416",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/06/1979",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-811256",
+      "bbox": [
+        260,
+        543,
+        374,
+        554
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/19/1996",
+      "bbox": [
+        260,
+        591,
+        346,
+        603
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        260,
+        639,
+        355,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1788",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/16/1998",
+      "bbox": [
+        260,
+        828,
+        346,
+        840
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5560",
+      "bbox": [
+        260,
+        876,
+        366,
+        887
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "729 Birch Street, Brookfield, ZZ 16757",
+      "bbox": [
+        260,
+        924,
+        549,
+        937
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        260,
+        972,
+        353,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0233",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79586264",
+      "bbox": [
+        112,
+        186,
+        325,
+        201
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins13@example.com",
+      "bbox": [
+        88,
+        303,
+        372,
+        324
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        68,
+        418,
+        196,
+        439
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        70,
+        535,
+        200,
+        550
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-413244",
+      "bbox": [
+        103,
+        662,
+        258,
+        677
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "828 Maple Street, Riverton, ZZ 41658",
+      "bbox": [
+        69,
+        779,
+        422,
+        800
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/14/2003",
+      "bbox": [
+        92,
+        911,
+        197,
+        926
+      ]
+    }
+  ],
+  "synthetic": true
+}

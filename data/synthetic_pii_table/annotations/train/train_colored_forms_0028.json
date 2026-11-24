@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "340 Willow Court, Lakewood, ZZ 66557",
+      "bbox": [
+        60,
+        237,
+        355,
+        250
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15409527",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7312",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-103535",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/11/1994",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        59,
+        617,
+        165,
+        631
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.collins@demo.net",
+      "bbox": [
+        60,
+        693,
+        230,
+        706
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/28/1992",
+      "bbox": [
+        60,
+        862,
+        146,
+        874
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-48374260",
+      "bbox": [
+        60,
+        938,
+        181,
+        949
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@sample.org",
+      "bbox": [
+        60,
+        1014,
+        257,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

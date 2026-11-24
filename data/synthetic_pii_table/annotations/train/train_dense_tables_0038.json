@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0038",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-73149699",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4748",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-455245",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/2001",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "649 Maple Drive, Riverton, ZZ 77902",
+      "bbox": [
+        310,
+        382,
+        589,
+        396
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        309,
+        518,
+        407,
+        532
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/1960",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "918 Birch Street, Lakewood, ZZ 36852",
+      "bbox": [
+        310,
+        604,
+        599,
+        617
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5904",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-661176",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85755885",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@sample.org",
+      "bbox": [
+        309,
+        776,
+        513,
+        790
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42873813",
+      "bbox": [
+        310,
+        912,
+        431,
+        923
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-931865",
+      "bbox": [
+        310,
+        955,
+        424,
+        966
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "282 Oak Avenue, Brookfield, ZZ 34178",
+      "bbox": [
+        310,
+        998,
+        601,
+        1011
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0073",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-669081",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/25/1980",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@sample.org",
+      "bbox": [
+        60,
+        389,
+        250,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-32736198",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Collins",
+      "bbox": [
+        60,
+        541,
+        182,
+        552
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2046",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "903 Birch Street, Greenville, ZZ 77769",
+      "bbox": [
+        60,
+        693,
+        350,
+        706
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett@example.com",
+      "bbox": [
+        60,
+        832,
+        282,
+        846
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6864",
+      "bbox": [
+        60,
+        908,
+        166,
+        919
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-99115679",
+      "bbox": [
+        60,
+        984,
+        181,
+        995
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

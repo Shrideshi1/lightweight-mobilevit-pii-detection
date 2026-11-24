@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0070",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        60,
+        237,
+        154,
+        251
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@sample.org",
+      "bbox": [
+        60,
+        313,
+        251,
+        327
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/25/1996",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-114855",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-16351402",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

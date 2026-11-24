@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0208",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/08/1967",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49398875",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes98@example.com",
+      "bbox": [
+        60,
+        390,
+        345,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        60,
+        566,
+        185,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-657050",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "615 Cedar Street, Riverton, ZZ 22428",
+      "bbox": [
+        60,
+        739,
+        395,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

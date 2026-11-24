@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0018",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        71,
+        157,
+        174,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks24@example.com",
+      "bbox": [
+        72,
+        416,
+        292,
+        432
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/21/1982",
+      "bbox": [
+        72,
+        587,
+        154,
+        599
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "333 Cedar Street, Riverton, ZZ 67368",
+      "bbox": [
+        71,
+        668,
+        349,
+        682
+      ]
+    }
+  ],
+  "synthetic": true
+}

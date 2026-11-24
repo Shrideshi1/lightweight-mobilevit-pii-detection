@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0298",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        75,
+        155,
+        243,
+        173
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "589 Birch Street, Fairview, ZZ 91262",
+      "bbox": [
+        75,
+        312,
+        507,
+        330
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett36@example.com",
+      "bbox": [
+        75,
+        494,
+        411,
+        513
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        75,
+        582,
+        219,
+        595
+      ]
+    }
+  ],
+  "synthetic": true
+}

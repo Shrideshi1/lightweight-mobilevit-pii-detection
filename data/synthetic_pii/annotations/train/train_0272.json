@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0272",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/14/2001",
+      "bbox": [
+        79,
+        156,
+        169,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-82757284",
+      "bbox": [
+        79,
+        243,
+        256,
+        255
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        79,
+        417,
+        195,
+        433
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "366 Cedar Street, Oakridge, ZZ 72239",
+      "bbox": [
+        79,
+        503,
+        386,
+        520
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter84@example.com",
+      "bbox": [
+        79,
+        594,
+        336,
+        611
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-587515",
+      "bbox": [
+        79,
+        934,
+        206,
+        946
+      ]
+    }
+  ],
+  "synthetic": true
+}

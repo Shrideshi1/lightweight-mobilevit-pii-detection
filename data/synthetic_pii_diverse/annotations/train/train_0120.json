@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0120",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        300,
+        180,
+        437,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        300,
+        279,
+        433,
+        300
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/1978",
+      "bbox": [
+        300,
+        379,
+        410,
+        395
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "171 Birch Street, Fairview, ZZ 70258",
+      "bbox": [
+        300,
+        479,
+        657,
+        498
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera12@example.com",
+      "bbox": [
+        300,
+        579,
+        595,
+        600
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41479467",
+      "bbox": [
+        300,
+        680,
+        516,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-741994",
+      "bbox": [
+        300,
+        780,
+        455,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

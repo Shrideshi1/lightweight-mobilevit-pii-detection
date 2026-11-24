@@ -1,0 +1,60 @@
+{
+  "image_id": "train_customer_contact_0070",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5925",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan@example.com",
+      "bbox": [
+        260,
+        258,
+        479,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "933 Willow Court, Lakewood, ZZ 75963",
+      "bbox": [
+        260,
+        306,
+        555,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-833431",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        260,
+        402,
+        355,
+        416
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

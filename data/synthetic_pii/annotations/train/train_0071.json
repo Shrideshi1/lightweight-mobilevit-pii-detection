@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0071",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-367387",
+      "bbox": [
+        88,
+        243,
+        209,
+        255
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Bennett",
+      "bbox": [
+        88,
+        422,
+        191,
+        434
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "601 Pine Street, Fairview, ZZ 59349",
+      "bbox": [
+        88,
+        589,
+        350,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-82460374",
+      "bbox": [
+        88,
+        757,
+        254,
+        769
+      ]
+    }
+  ],
+  "synthetic": true
+}

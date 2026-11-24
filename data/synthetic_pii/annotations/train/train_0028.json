@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Brooks",
+      "bbox": [
+        91,
+        155,
+        250,
+        174
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        91,
+        235,
+        230,
+        253
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.brooks31@example.com",
+      "bbox": [
+        91,
+        314,
+        417,
+        333
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-975851",
+      "bbox": [
+        91,
+        482,
+        248,
+        500
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/23/1978",
+      "bbox": [
+        91,
+        565,
+        209,
+        583
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21180156",
+      "bbox": [
+        91,
+        896,
+        292,
+        915
+      ]
+    }
+  ],
+  "synthetic": true
+}

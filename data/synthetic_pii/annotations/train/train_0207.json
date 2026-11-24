@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0207",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "448 Pine Street, Riverton, ZZ 25981",
+      "bbox": [
+        53,
+        241,
+        435,
+        262
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        53,
+        332,
+        191,
+        354
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins54@example.com",
+      "bbox": [
+        53,
+        414,
+        372,
+        436
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-450533",
+      "bbox": [
+        53,
+        505,
+        215,
+        521
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        53,
+        595,
+        195,
+        611
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/02/1984",
+      "bbox": [
+        53,
+        684,
+        168,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93440785",
+      "bbox": [
+        53,
+        770,
+        281,
+        786
+      ]
+    }
+  ],
+  "synthetic": true
+}

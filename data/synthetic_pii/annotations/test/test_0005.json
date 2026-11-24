@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0005",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-901101",
+      "bbox": [
+        53,
+        401,
+        172,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "528 Willow Street, Fairview, ZZ 48093",
+      "bbox": [
+        53,
+        486,
+        339,
+        500
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1982",
+      "bbox": [
+        53,
+        574,
+        137,
+        586
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0139",
+      "bbox": [
+        53,
+        663,
+        159,
+        675
+      ]
+    }
+  ],
+  "synthetic": true
+}

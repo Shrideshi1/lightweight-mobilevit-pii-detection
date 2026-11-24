@@ -1,0 +1,120 @@
+{
+  "image_id": "test_customer_contact_0000",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "726 Willow Court, Brookfield, ZZ 52353",
+      "bbox": [
+        260,
+        210,
+        555,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        259,
+        258,
+        361,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/04/1962",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27323325",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5165",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-912805",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@example.com",
+      "bbox": [
+        260,
+        498,
+        470,
+        512
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "420 Oak Avenue, Lakewood, ZZ 50458",
+      "bbox": [
+        260,
+        639,
+        551,
+        652
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85018957",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@sample.org",
+      "bbox": [
+        260,
+        735,
+        489,
+        749
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7930",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

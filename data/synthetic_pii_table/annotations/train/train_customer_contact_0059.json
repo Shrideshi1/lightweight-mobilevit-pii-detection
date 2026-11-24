@@ -1,0 +1,70 @@
+{
+  "image_id": "train_customer_contact_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8310",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23771666",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1990",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-582835",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "298 Maple Drive, Franklin, ZZ 98264",
+      "bbox": [
+        260,
+        402,
+        534,
+        416
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        259,
+        450,
+        369,
+        464
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

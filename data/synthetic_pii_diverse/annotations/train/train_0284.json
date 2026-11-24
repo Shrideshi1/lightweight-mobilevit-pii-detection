@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0284",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "484 Maple Street, Oakridge, ZZ 14581",
+      "bbox": [
+        71,
+        186,
+        476,
+        210
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/04/1976",
+      "bbox": [
+        96,
+        303,
+        214,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        85,
+        429,
+        232,
+        446
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-43376933",
+      "bbox": [
+        90,
+        560,
+        330,
+        577
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        76,
+        683,
+        211,
+        706
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.carter52@example.com",
+      "bbox": [
+        74,
+        799,
+        385,
+        823
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-654943",
+      "bbox": [
+        95,
+        925,
+        270,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-172723",
+      "bbox": [
+        78,
+        155,
+        218,
+        167
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "230 Birch Street, Riverton, ZZ 43258",
+      "bbox": [
+        78,
+        241,
+        467,
+        258
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        78,
+        322,
+        229,
+        340
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        78,
+        664,
+        208,
+        676
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54586602",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/11/1962",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4841",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "531 Birch Street, Riverton, ZZ 94218",
+      "bbox": [
+        60,
+        465,
+        337,
+        478
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

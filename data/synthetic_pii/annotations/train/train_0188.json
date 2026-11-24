@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0188",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        79,
+        156,
+        172,
+        172
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-681238",
+      "bbox": [
+        79,
+        237,
+        194,
+        249
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins23@example.com",
+      "bbox": [
+        79,
+        402,
+        289,
+        418
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79692925",
+      "bbox": [
+        79,
+        574,
+        239,
+        585
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1964",
+      "bbox": [
+        79,
+        661,
+        157,
+        672
+      ]
+    }
+  ],
+  "synthetic": true
+}

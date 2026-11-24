@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0423",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-365732",
+      "bbox": [
+        300,
+        180,
+        455,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0146",
+      "bbox": [
+        300,
+        280,
+        437,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        300,
+        379,
+        446,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "817 Lake Street, Oakridge, ZZ 65234",
+      "bbox": [
+        300,
+        479,
+        676,
+        500
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47524238",
+      "bbox": [
+        300,
+        580,
+        518,
+        595
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks36@example.com",
+      "bbox": [
+        300,
+        679,
+        623,
+        700
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/15/1980",
+      "bbox": [
+        300,
+        779,
+        410,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

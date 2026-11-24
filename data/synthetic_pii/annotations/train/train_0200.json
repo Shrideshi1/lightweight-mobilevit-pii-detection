@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0200",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "219 Oak Street, Oakridge, ZZ 49480",
+      "bbox": [
+        54,
+        154,
+        442,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        54,
+        498,
+        191,
+        511
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27474873",
+      "bbox": [
+        54,
+        588,
+        248,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/17/1964",
+      "bbox": [
+        54,
+        676,
+        168,
+        690
+      ]
+    }
+  ],
+  "synthetic": true
+}

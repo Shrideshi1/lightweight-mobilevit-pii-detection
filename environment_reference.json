@@ -1,0 +1,75 @@
+{
+  "project": "Lightweight MobileViT vs OCR+NER for document PII detection",
+  "created_at_utc": "2026-11-24T04:31:36.010818+00:00",
+  "historical_research_environment": {
+    "captured_at_utc": "2026-11-18T05:04:01.367269+00:00",
+    "python_version": "3.13.16",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "huggingface_hub": "1.33.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "Pillow": "11.3.0",
+      "opencv-python": "5.0.0.93",
+      "albumentations": "2.0.8",
+      "pytesseract": "0.3.13",
+      "spacy": "3.8.18",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0",
+      "tqdm": "4.67.3",
+      "gradio": "6.31.0"
+    },
+    "tesseract": "5.3.4",
+    "spacy_model": "en_core_web_sm",
+    "execution_environment": "Google Colab"
+  },
+  "current_packaging_environment": {
+    "python": "3.13.18",
+    "operating_system": "Linux",
+    "architecture": "x86_64",
+    "dependencies": {
+      "torch": "2.14.1+cpu",
+      "transformers": "5.22.1",
+      "huggingface_hub": "1.33.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "Pillow": "11.3.0",
+      "opencv-python": "5.0.0.93",
+      "opencv-python-headless": "5.0.0.93",
+      "albumentations": "2.0.8",
+      "scikit-learn": "1.6.1",
+      "pytesseract": null,
+      "spacy": "3.8.18",
+      "en-core-web-sm": "3.8.0",
+      "matplotlib": "3.10.0",
+      "tqdm": "4.67.3",
+      "gradio": "6.31.0",
+      "psutil": "5.9.5"
+    },
+    "tesseract_version": "tesseract 5.3.4",
+    "tesseract_languages": [
+      "eng",
+      "osd"
+    ]
+  },
+  "intended_execution_device": "CPU",
+  "intended_python_versions": [
+    "3.12",
+    "3.13"
+  ],
+  "requires_google_colab": false,
+  "requires_google_drive": false,
+  "requires_gpu_for_final_inference": false,
+  "requires_internet_for_initial_setup": true,
+  "fresh_environment_execution_verified": false,
+  "notes": [
+    "Historical research and packaging environments are recorded separately.",
+    "Requirements specify dependency compatibility ranges rather than a fully resolved lockfile.",
+    "The PyTorch CPU package index is provided, but CPU-only wheel selection must be verified during installation.",
+    "Initial setup may require downloading Python packages, the spaCy English model and the MobileViT backbone configuration.",
+    "The final trained checkpoint is packaged locally.",
+    "Fresh environment compatibility remains pending until Step 27.",
+    "CPU latency measurements may differ across hardware and software environments."
+  ]
+}

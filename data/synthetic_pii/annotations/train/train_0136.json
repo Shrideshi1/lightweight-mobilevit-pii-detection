@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0136",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "286 Pine Street, Fairview, ZZ 90835",
+      "bbox": [
+        58,
+        156,
+        389,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-721791",
+      "bbox": [
+        58,
+        237,
+        199,
+        251
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-54887824",
+      "bbox": [
+        58,
+        323,
+        257,
+        337
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        58,
+        487,
+        178,
+        505
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.carter94@example.com",
+      "bbox": [
+        58,
+        569,
+        338,
+        588
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/07/1998",
+      "bbox": [
+        58,
+        737,
+        158,
+        752
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        58,
+        823,
+        183,
+        837
+      ]
+    }
+  ],
+  "synthetic": true
+}

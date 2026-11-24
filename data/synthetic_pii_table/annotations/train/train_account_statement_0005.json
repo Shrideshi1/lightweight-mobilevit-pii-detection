@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0005",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        260,
+        210,
+        358,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4331",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88186465",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/06/1963",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0042",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@sample.org",
+      "bbox": [
+        60,
+        237,
+        254,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4812",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-283534",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45820621",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

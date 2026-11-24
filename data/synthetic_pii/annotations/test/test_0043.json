@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0043",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "962 Willow Street, Fairview, ZZ 99439",
+      "bbox": [
+        61,
+        156,
+        376,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-531650",
+      "bbox": [
+        61,
+        328,
+        195,
+        341
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        61,
+        408,
+        174,
+        421
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/09/1987",
+      "bbox": [
+        61,
+        578,
+        152,
+        591
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        61,
+        753,
+        187,
+        771
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5094",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "718 Pine Road, Lakewood, ZZ 78600",
+      "bbox": [
+        310,
+        253,
+        585,
+        266
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        310,
+        296,
+        400,
+        310
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@demo.net",
+      "bbox": [
+        310,
+        339,
+        477,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-83637485",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/20/1975",
+      "bbox": [
+        310,
+        425,
+        396,
+        437
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@sample.org",
+      "bbox": [
+        310,
+        561,
+        502,
+        575
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-182592",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/10/1987",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Collins",
+      "bbox": [
+        310,
+        690,
+        397,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-83629093",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

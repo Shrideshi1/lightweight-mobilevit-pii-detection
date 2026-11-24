@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/19/1972",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-142119",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60868857",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        60,
+        465,
+        152,
+        476
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/25/1970",
+      "bbox": [
+        60,
+        634,
+        146,
+        646
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Mitchell",
+      "bbox": [
+        60,
+        710,
+        162,
+        721
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "830 Pine Road, Riverton, ZZ 84096",
+      "bbox": [
+        60,
+        786,
+        323,
+        799
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-713508",
+      "bbox": [
+        60,
+        862,
+        174,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@sample.org",
+      "bbox": [
+        60,
+        938,
+        246,
+        952
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3417",
+      "bbox": [
+        60,
+        1014,
+        166,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

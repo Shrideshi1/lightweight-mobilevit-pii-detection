@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0023",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        105,
+        176,
+        256,
+        200
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster77@example.com",
+      "bbox": [
+        114,
+        308,
+        460,
+        332
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48040590",
+      "bbox": [
+        107,
+        425,
+        363,
+        443
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/11/1989",
+      "bbox": [
+        88,
+        545,
+        216,
+        564
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-169602",
+      "bbox": [
+        112,
+        670,
+        296,
+        688
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "651 Maple Street, Oakridge, ZZ 14118",
+      "bbox": [
+        92,
+        790,
+        534,
+        814
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        114,
+        907,
+        274,
+        925
+      ]
+    }
+  ],
+  "synthetic": true
+}

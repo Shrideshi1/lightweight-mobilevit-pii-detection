@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-959958",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "727 Cedar Lane, Franklin, ZZ 68037",
+      "bbox": [
+        260,
+        258,
+        530,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@example.com",
+      "bbox": [
+        259,
+        306,
+        469,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36181012",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        260,
+        402,
+        353,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9158",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/07/1967",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/26/1994",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "982 Willow Court, Riverton, ZZ 14026",
+      "bbox": [
+        260,
+        687,
+        543,
+        700
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@sample.org",
+      "bbox": [
+        260,
+        735,
+        457,
+        749
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-369100",
+      "bbox": [
+        260,
+        783,
+        374,
+        794
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9092",
+      "bbox": [
+        260,
+        924,
+        366,
+        935
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "343 Pine Road, Greenville, ZZ 53251",
+      "bbox": [
+        260,
+        972,
+        536,
+        985
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

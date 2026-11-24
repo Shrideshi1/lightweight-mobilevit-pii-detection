@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0001",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0108",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett34@example.com",
+      "bbox": [
+        450,
+        215,
+        740,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24379244",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        450,
+        391,
+        577,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-906648",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "365 Elm Street, Brookfield, ZZ 44365",
+      "bbox": [
+        450,
+        564,
+        779,
+        582
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/2001",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

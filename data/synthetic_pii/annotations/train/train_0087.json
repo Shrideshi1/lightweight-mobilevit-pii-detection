@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0087",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster94@example.com",
+      "bbox": [
+        61,
+        156,
+        303,
+        174
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26060897",
+      "bbox": [
+        61,
+        248,
+        246,
+        261
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "894 Maple Street, Fairview, ZZ 73677",
+      "bbox": [
+        61,
+        491,
+        368,
+        509
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        61,
+        581,
+        174,
+        594
+      ]
+    }
+  ],
+  "synthetic": true
+}

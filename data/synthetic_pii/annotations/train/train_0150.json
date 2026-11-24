@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0150",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0190",
+      "bbox": [
+        73,
+        156,
+        180,
+        168
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks70@example.com",
+      "bbox": [
+        74,
+        239,
+        318,
+        255
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        74,
+        418,
+        179,
+        430
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-911109",
+      "bbox": [
+        74,
+        597,
+        192,
+        609
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93702987",
+      "bbox": [
+        74,
+        677,
+        244,
+        689
+      ]
+    }
+  ],
+  "synthetic": true
+}

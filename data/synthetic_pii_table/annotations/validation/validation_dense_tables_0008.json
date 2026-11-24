@@ -1,0 +1,120 @@
+{
+  "image_id": "validation_dense_tables_0008",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "230 Pine Road, Lakewood, ZZ 28574",
+      "bbox": [
+        310,
+        210,
+        585,
+        223
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-749064",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/13/1992",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        310,
+        339,
+        398,
+        353
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5404",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@sample.org",
+      "bbox": [
+        310,
+        425,
+        513,
+        439
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-63868663",
+      "bbox": [
+        310,
+        468,
+        431,
+        479
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-465498",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@example.com",
+      "bbox": [
+        310,
+        647,
+        531,
+        661
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Turner",
+      "bbox": [
+        309,
+        690,
+        410,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/28/1998",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

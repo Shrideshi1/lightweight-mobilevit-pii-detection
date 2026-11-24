@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0032",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        60,
+        237,
+        153,
+        251
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks@example.com",
+      "bbox": [
+        60,
+        313,
+        267,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-93228330",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3461",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1973",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-934576",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "635 Maple Drive, Greenville, ZZ 44134",
+      "bbox": [
+        60,
+        693,
+        351,
+        707
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

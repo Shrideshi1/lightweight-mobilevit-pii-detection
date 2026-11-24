@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0027",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins13@example.com",
+      "bbox": [
+        299,
+        180,
+        606,
+        202
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/06/1992",
+      "bbox": [
+        300,
+        281,
+        409,
+        297
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        300,
+        380,
+        439,
+        397
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80159294",
+      "bbox": [
+        300,
+        481,
+        522,
+        497
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-973599",
+      "bbox": [
+        300,
+        581,
+        461,
+        597
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0196",
+      "bbox": [
+        300,
+        681,
+        436,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "288 Elm Street, Fairview, ZZ 46236",
+      "bbox": [
+        300,
+        780,
+        647,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

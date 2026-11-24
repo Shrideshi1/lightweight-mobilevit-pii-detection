@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0002",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        60,
+        153,
+        168,
+        171
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "818 Oak Street, Oakridge, ZZ 80171",
+      "bbox": [
+        60,
+        243,
+        427,
+        260
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed98@example.com",
+      "bbox": [
+        60,
+        417,
+        319,
+        435
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17263948",
+      "bbox": [
+        60,
+        506,
+        244,
+        518
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,70 @@
+{
+  "image_id": "validation_account_statement_0012",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/07/1988",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        260,
+        258,
+        369,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5418",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.collins@demo.net",
+      "bbox": [
+        260,
+        354,
+        465,
+        367
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19029963",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-996827",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

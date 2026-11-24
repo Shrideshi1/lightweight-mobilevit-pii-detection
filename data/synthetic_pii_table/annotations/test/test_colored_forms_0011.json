@@ -1,0 +1,110 @@
+{
+  "image_id": "test_colored_forms_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        60,
+        237,
+        161,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/1984",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@example.com",
+      "bbox": [
+        59,
+        389,
+        276,
+        403
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "65 Pine Road, Greenville, ZZ 71944",
+      "bbox": [
+        60,
+        465,
+        326,
+        478
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-711088",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-14511639",
+      "bbox": [
+        60,
+        617,
+        181,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2039",
+      "bbox": [
+        60,
+        693,
+        166,
+        704
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4677",
+      "bbox": [
+        60,
+        862,
+        166,
+        873
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "455 Willow Court, Franklin, ZZ 58691",
+      "bbox": [
+        60,
+        938,
+        339,
+        951
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        60,
+        1014,
+        172,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

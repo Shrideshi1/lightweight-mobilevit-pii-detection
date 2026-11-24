@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0051",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks@demo.net",
+      "bbox": [
+        60,
+        237,
+        243,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        60,
+        313,
+        161,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-78658542",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/2000",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "546 Oak Avenue, Brookfield, ZZ 22342",
+      "bbox": [
+        60,
+        541,
+        351,
+        554
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-506380",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5584",
+      "bbox": [
+        60,
+        693,
+        166,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

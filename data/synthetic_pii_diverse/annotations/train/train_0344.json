@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0344",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        111,
+        183,
+        220,
+        199
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "168 Oak Street, Fairview, ZZ 68741",
+      "bbox": [
+        108,
+        312,
+        376,
+        326
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/2002",
+      "bbox": [
+        66,
+        436,
+        151,
+        448
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21746686",
+      "bbox": [
+        83,
+        558,
+        250,
+        570
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett71@example.com",
+      "bbox": [
+        82,
+        679,
+        321,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-641887",
+      "bbox": [
+        113,
+        813,
+        233,
+        825
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        97,
+        929,
+        202,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

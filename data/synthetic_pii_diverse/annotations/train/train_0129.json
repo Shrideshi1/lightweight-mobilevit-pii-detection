@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0129",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Bennett",
+      "bbox": [
+        300,
+        180,
+        433,
+        194
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.bennett86@example.com",
+      "bbox": [
+        300,
+        279,
+        584,
+        298
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        300,
+        380,
+        425,
+        394
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10295397",
+      "bbox": [
+        300,
+        480,
+        497,
+        494
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "559 Willow Street, Riverton, ZZ 46654",
+      "bbox": [
+        300,
+        579,
+        638,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/16/1974",
+      "bbox": [
+        300,
+        679,
+        400,
+        694
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-108790",
+      "bbox": [
+        300,
+        780,
+        441,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

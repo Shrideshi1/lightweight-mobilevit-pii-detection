@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0102",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47860089",
+      "bbox": [
+        300,
+        180,
+        478,
+        192
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.rivera49@example.com",
+      "bbox": [
+        300,
+        279,
+        553,
+        296
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-440507",
+      "bbox": [
+        300,
+        380,
+        427,
+        392
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        300,
+        479,
+        414,
+        492
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/15/1974",
+      "bbox": [
+        300,
+        579,
+        390,
+        592
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "963 Cedar Street, Riverton, ZZ 47151",
+      "bbox": [
+        300,
+        679,
+        612,
+        695
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        300,
+        780,
+        412,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

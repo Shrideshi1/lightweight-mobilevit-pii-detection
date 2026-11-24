@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0005",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/23/1969",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        310,
+        253,
+        405,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "635 Willow Court, Riverton, ZZ 17817",
+      "bbox": [
+        310,
+        296,
+        593,
+        309
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-181491",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8013",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-16955171",
+      "bbox": [
+        310,
+        425,
+        431,
+        436
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-32520660",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.morgan@demo.net",
+      "bbox": [
+        310,
+        604,
+        491,
+        618
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/02/1978",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "124 Birch Street, Lakewood, ZZ 64170",
+      "bbox": [
+        310,
+        690,
+        599,
+        703
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

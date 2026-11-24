@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        300,
+        182,
+        458,
+        207
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-893100",
+      "bbox": [
+        300,
+        282,
+        498,
+        301
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/25/1972",
+      "bbox": [
+        300,
+        381,
+        440,
+        401
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92594415",
+      "bbox": [
+        300,
+        482,
+        576,
+        501
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "349 Pine Street, Oakridge, ZZ 34294",
+      "bbox": [
+        300,
+        581,
+        758,
+        607
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster81@example.com",
+      "bbox": [
+        300,
+        681,
+        670,
+        707
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        300,
+        782,
+        474,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

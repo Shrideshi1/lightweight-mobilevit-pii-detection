@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0278",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "608 Birch Street, Fairview, ZZ 46010",
+      "bbox": [
+        70,
+        174,
+        395,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-349476",
+      "bbox": [
+        94,
+        299,
+        235,
+        313
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17439954",
+      "bbox": [
+        100,
+        423,
+        297,
+        437
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett11@example.com",
+      "bbox": [
+        109,
+        546,
+        390,
+        565
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        89,
+        680,
+        217,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        103,
+        800,
+        228,
+        814
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/18/1969",
+      "bbox": [
+        111,
+        920,
+        211,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

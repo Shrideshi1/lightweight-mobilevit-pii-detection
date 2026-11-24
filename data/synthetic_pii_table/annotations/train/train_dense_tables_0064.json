@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0064",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-64990310",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "976 Cedar Lane, Fairview, ZZ 40183",
+      "bbox": [
+        310,
+        253,
+        582,
+        266
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5660",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-698218",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "704 Oak Avenue, Riverton, ZZ 84680",
+      "bbox": [
+        310,
+        475,
+        589,
+        488
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@sample.org",
+      "bbox": [
+        310,
+        518,
+        504,
+        532
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/11/1988",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37340983",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-948558",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1113",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        310,
+        733,
+        421,
+        747
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

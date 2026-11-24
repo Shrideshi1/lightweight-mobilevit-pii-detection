@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/28/1994",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-317667",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "224 Maple Drive, Franklin, ZZ 62875",
+      "bbox": [
+        60,
+        389,
+        334,
+        403
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        60,
+        465,
+        170,
+        479
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.collins@sample.org",
+      "bbox": [
+        60,
+        541,
+        277,
+        555
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/23/1972",
+      "bbox": [
+        60,
+        710,
+        146,
+        722
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        59,
+        786,
+        162,
+        800
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-81944702",
+      "bbox": [
+        60,
+        862,
+        181,
+        873
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "203 Willow Court, Greenville, ZZ 93282",
+      "bbox": [
+        60,
+        938,
+        356,
+        951
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@example.com",
+      "bbox": [
+        60,
+        1014,
+        264,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

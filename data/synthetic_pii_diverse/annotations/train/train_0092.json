@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0092",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Reed",
+      "bbox": [
+        73,
+        174,
+        164,
+        189
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-110982",
+      "bbox": [
+        96,
+        307,
+        215,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.reed79@example.com",
+      "bbox": [
+        67,
+        433,
+        285,
+        449
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "259 Maple Street, Oakridge, ZZ 22504",
+      "bbox": [
+        88,
+        547,
+        378,
+        563
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0109",
+      "bbox": [
+        94,
+        684,
+        200,
+        696
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62660534",
+      "bbox": [
+        112,
+        814,
+        279,
+        826
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/14/1994",
+      "bbox": [
+        76,
+        924,
+        161,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

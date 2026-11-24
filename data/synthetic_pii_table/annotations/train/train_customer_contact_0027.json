@@ -1,0 +1,130 @@
+{
+  "image_id": "train_customer_contact_0027",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        260,
+        210,
+        348,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-700746",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4832",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed@sample.org",
+      "bbox": [
+        260,
+        354,
+        433,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Bennett",
+      "bbox": [
+        260,
+        495,
+        357,
+        506
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/2001",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "51 Maple Drive, Riverton, ZZ 46742",
+      "bbox": [
+        260,
+        591,
+        529,
+        605
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan@example.com",
+      "bbox": [
+        260,
+        639,
+        481,
+        653
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1990",
+      "bbox": [
+        260,
+        780,
+        346,
+        792
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@demo.net",
+      "bbox": [
+        259,
+        828,
+        445,
+        842
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        259,
+        876,
+        356,
+        890
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54897425",
+      "bbox": [
+        260,
+        924,
+        381,
+        935
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

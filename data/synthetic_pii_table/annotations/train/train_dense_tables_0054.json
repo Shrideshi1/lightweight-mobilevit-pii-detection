@@ -1,0 +1,100 @@
+{
+  "image_id": "train_dense_tables_0054",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-7243",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1968",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "712 Maple Drive, Fairview, ZZ 21850",
+      "bbox": [
+        310,
+        296,
+        587,
+        310
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23828767",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        310,
+        382,
+        504,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "21 Cedar Lane, Brookfield, ZZ 14532",
+      "bbox": [
+        310,
+        518,
+        587,
+        531
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85742990",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.parker@sample.org",
+      "bbox": [
+        310,
+        604,
+        493,
+        618
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9860",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

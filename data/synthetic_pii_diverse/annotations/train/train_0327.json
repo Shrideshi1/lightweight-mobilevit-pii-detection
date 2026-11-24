@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0327",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes75@example.com",
+      "bbox": [
+        300,
+        179,
+        599,
+        200
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        300,
+        280,
+        437,
+        295
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "680 Oak Street, Oakridge, ZZ 70409",
+      "bbox": [
+        300,
+        379,
+        656,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-171997",
+      "bbox": [
+        300,
+        480,
+        455,
+        495
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        300,
+        579,
+        430,
+        600
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1978",
+      "bbox": [
+        300,
+        679,
+        410,
+        695
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84575284",
+      "bbox": [
+        300,
+        780,
+        516,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

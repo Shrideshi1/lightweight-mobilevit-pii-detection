@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0033",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "31 Oak Avenue, Brookfield, ZZ 29534",
+      "bbox": [
+        60,
+        237,
+        342,
+        250
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3461",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-20501517",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@sample.org",
+      "bbox": [
+        60,
+        465,
+        250,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1985",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        60,
+        617,
+        181,
+        628
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-152949",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

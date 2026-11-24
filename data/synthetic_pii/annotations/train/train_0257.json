@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0257",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77949128",
+      "bbox": [
+        56,
+        498,
+        250,
+        511
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/11/2000",
+      "bbox": [
+        56,
+        588,
+        170,
+        602
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.foster60@example.com",
+      "bbox": [
+        56,
+        667,
+        353,
+        685
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "877 Oak Street, Riverton, ZZ 72051",
+      "bbox": [
+        56,
+        754,
+        444,
+        771
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        56,
+        845,
+        193,
+        858
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-280060",
+      "bbox": [
+        56,
+        929,
+        204,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

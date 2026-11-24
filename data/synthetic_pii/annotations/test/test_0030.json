@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0030",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "689 Birch Street, Brookfield, ZZ 36481",
+      "bbox": [
+        81,
+        156,
+        421,
+        174
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Reed",
+      "bbox": [
+        81,
+        324,
+        189,
+        343
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45295560",
+      "bbox": [
+        81,
+        409,
+        277,
+        423
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        80,
+        500,
+        206,
+        514
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0130",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/16/1960",
+      "bbox": [
+        73,
+        155,
+        211,
+        172
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        73,
+        578,
+        239,
+        600
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-294954",
+      "bbox": [
+        73,
+        663,
+        252,
+        678
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        73,
+        745,
+        239,
+        760
+      ]
+    }
+  ],
+  "synthetic": true
+}

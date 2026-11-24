@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0039",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37449834",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8807",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        310,
+        296,
+        402,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "67 Oak Avenue, Brookfield, ZZ 92561",
+      "bbox": [
+        310,
+        339,
+        592,
+        352
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8667",
+      "bbox": [
+        310,
+        475,
+        416,
+        486
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40274978",
+      "bbox": [
+        310,
+        518,
+        431,
+        529
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/18/1973",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "461 Birch Street, Riverton, ZZ 21343",
+      "bbox": [
+        310,
+        604,
+        587,
+        617
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-464506",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@example.com",
+      "bbox": [
+        310,
+        690,
+        531,
+        704
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@sample.org",
+      "bbox": [
+        310,
+        869,
+        501,
+        883
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7221",
+      "bbox": [
+        310,
+        912,
+        416,
+        923
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28756291",
+      "bbox": [
+        310,
+        955,
+        431,
+        966
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-182604",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

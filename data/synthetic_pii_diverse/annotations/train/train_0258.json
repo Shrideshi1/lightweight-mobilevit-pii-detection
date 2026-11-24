@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0258",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.foster13@example.com",
+      "bbox": [
+        300,
+        179,
+        568,
+        198
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-587594",
+      "bbox": [
+        300,
+        280,
+        441,
+        294
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-19288529",
+      "bbox": [
+        300,
+        380,
+        497,
+        394
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "635 Elm Street, Riverton, ZZ 94402",
+      "bbox": [
+        300,
+        479,
+        615,
+        497
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Foster",
+      "bbox": [
+        300,
+        580,
+        419,
+        598
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/07/1995",
+      "bbox": [
+        300,
+        679,
+        399,
+        694
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0109",
+      "bbox": [
+        300,
+        780,
+        425,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

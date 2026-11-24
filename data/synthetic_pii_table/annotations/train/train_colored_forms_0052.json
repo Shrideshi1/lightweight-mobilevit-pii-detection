@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0052",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8518",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23396949",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        60,
+        389,
+        181,
+        403
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "236 Willow Court, Lakewood, ZZ 34920",
+      "bbox": [
+        60,
+        465,
+        355,
+        478
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@example.com",
+      "bbox": [
+        59,
+        541,
+        282,
+        555
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-822359",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/28/1982",
+      "bbox": [
+        60,
+        693,
+        146,
+        705
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

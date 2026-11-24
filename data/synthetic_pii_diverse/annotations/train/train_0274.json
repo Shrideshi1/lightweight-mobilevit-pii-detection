@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0274",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/25/1970",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        450,
+        215,
+        573,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41968392",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera54@example.com",
+      "bbox": [
+        450,
+        390,
+        729,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-341067",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "717 Willow Street, Oakridge, ZZ 67952",
+      "bbox": [
+        60,
+        739,
+        387,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

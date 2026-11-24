@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0019",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/01/1974",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        60,
+        313,
+        162,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9352",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22701338",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "408 Cedar Lane, Brookfield, ZZ 67768",
+      "bbox": [
+        60,
+        541,
+        347,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "245 Willow Court, Brookfield, ZZ 60756",
+      "bbox": [
+        60,
+        710,
+        355,
+        723
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-924986",
+      "bbox": [
+        60,
+        786,
+        174,
+        797
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/12/1993",
+      "bbox": [
+        60,
+        862,
+        146,
+        874
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2919",
+      "bbox": [
+        60,
+        938,
+        166,
+        949
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66706535",
+      "bbox": [
+        60,
+        1014,
+        181,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

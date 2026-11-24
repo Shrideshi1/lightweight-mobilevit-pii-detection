@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0298",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/11/1973",
+      "bbox": [
+        60,
+        215,
+        163,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        450,
+        216,
+        575,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter86@example.com",
+      "bbox": [
+        60,
+        390,
+        342,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10047952",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "944 Oak Street, Oakridge, ZZ 84279",
+      "bbox": [
+        60,
+        565,
+        400,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-302378",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0111",
+      "bbox": [
+        60,
+        741,
+        188,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

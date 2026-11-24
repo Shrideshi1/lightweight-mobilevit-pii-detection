@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0250",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-89042961",
+      "bbox": [
+        63,
+        155,
+        257,
+        168
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "811 Maple Street, Oakridge, ZZ 41236",
+      "bbox": [
+        63,
+        240,
+        474,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        63,
+        410,
+        200,
+        423
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-418106",
+      "bbox": [
+        63,
+        583,
+        211,
+        596
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan13@example.com",
+      "bbox": [
+        63,
+        665,
+        360,
+        683
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/11/1985",
+      "bbox": [
+        63,
+        746,
+        178,
+        760
+      ]
+    }
+  ],
+  "synthetic": true
+}

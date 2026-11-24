@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0040",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        77,
+        157,
+        220,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-167389",
+      "bbox": [
+        77,
+        244,
+        239,
+        260
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        77,
+        334,
+        237,
+        355
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "637 Oak Street, Fairview, ZZ 49458",
+      "bbox": [
+        77,
+        498,
+        452,
+        519
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31141810",
+      "bbox": [
+        77,
+        664,
+        303,
+        680
+      ]
+    }
+  ],
+  "synthetic": true
+}

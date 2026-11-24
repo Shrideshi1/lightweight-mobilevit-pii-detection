@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0049",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "577 Pine Street, Fairview, ZZ 65734",
+      "bbox": [
+        60,
+        215,
+        395,
+        233
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        450,
+        215,
+        572,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/16/1965",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins67@example.com",
+      "bbox": [
+        60,
+        565,
+        343,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-913412",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18505375",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

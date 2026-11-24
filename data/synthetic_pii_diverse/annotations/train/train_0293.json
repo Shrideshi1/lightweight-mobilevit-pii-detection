@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0293",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        103,
+        183,
+        265,
+        201
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Parker",
+      "bbox": [
+        113,
+        293,
+        272,
+        312
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-619873",
+      "bbox": [
+        73,
+        413,
+        257,
+        431
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/27/1963",
+      "bbox": [
+        73,
+        537,
+        203,
+        556
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "242 Oak Street, Brookfield, ZZ 90879",
+      "bbox": [
+        96,
+        652,
+        527,
+        674
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.parker32@example.com",
+      "bbox": [
+        65,
+        774,
+        421,
+        798
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91293818",
+      "bbox": [
+        89,
+        902,
+        345,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

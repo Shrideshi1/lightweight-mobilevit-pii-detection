@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0157",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-685410",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "442 Cedar Street, Oakridge, ZZ 90973",
+      "bbox": [
+        60,
+        389,
+        384,
+        407
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        450,
+        391,
+        564,
+        409
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes46@example.com",
+      "bbox": [
+        60,
+        565,
+        336,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41451862",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/13/1996",
+      "bbox": [
+        60,
+        740,
+        163,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

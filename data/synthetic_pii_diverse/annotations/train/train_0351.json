@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0351",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/14/1970",
+      "bbox": [
+        300,
+        181,
+        409,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes18@example.com",
+      "bbox": [
+        300,
+        280,
+        582,
+        302
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        300,
+        381,
+        419,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30448138",
+      "bbox": [
+        300,
+        481,
+        522,
+        497
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-950246",
+      "bbox": [
+        300,
+        581,
+        461,
+        597
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        300,
+        681,
+        435,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "190 Maple Street, Oakridge, ZZ 10184",
+      "bbox": [
+        300,
+        780,
+        674,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

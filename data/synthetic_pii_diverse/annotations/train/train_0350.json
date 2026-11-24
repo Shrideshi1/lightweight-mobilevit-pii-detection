@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0350",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/11/2001",
+      "bbox": [
+        79,
+        175,
+        192,
+        192
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "568 Willow Street, Riverton, ZZ 88746",
+      "bbox": [
+        97,
+        299,
+        486,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.foster85@example.com",
+      "bbox": [
+        111,
+        421,
+        419,
+        443
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0146",
+      "bbox": [
+        111,
+        554,
+        254,
+        570
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-236056",
+      "bbox": [
+        107,
+        677,
+        269,
+        693
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Foster",
+      "bbox": [
+        108,
+        801,
+        245,
+        822
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-40758284",
+      "bbox": [
+        101,
+        921,
+        328,
+        937
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,140 @@
+{
+  "image_id": "train_account_statement_0019",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5852",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@demo.net",
+      "bbox": [
+        260,
+        258,
+        446,
+        271
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94443647",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-606829",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        260,
+        402,
+        360,
+        416
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/27/1995",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "68 Maple Drive, Greenville, ZZ 51303",
+      "bbox": [
+        260,
+        498,
+        542,
+        512
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/23/1997",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-443025",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.reed@sample.org",
+      "bbox": [
+        260,
+        735,
+        429,
+        749
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8211",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13120631",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Reed",
+      "bbox": [
+        260,
+        879,
+        335,
+        890
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

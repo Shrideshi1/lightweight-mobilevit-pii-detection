@@ -1,0 +1,150 @@
+{
+  "image_id": "validation_dense_tables_0003",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        309,
+        210,
+        397,
+        224
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@sample.org",
+      "bbox": [
+        310,
+        253,
+        495,
+        267
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/25/1965",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "331 Pine Road, Brookfield, ZZ 14033",
+      "bbox": [
+        310,
+        339,
+        585,
+        352
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-312293",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8928",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38956033",
+      "bbox": [
+        310,
+        468,
+        431,
+        479
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        309,
+        604,
+        410,
+        618
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/26/1993",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85154623",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett@example.com",
+      "bbox": [
+        309,
+        733,
+        537,
+        747
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "302 Pine Road, Lakewood, ZZ 40976",
+      "bbox": [
+        310,
+        776,
+        585,
+        789
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9918",
+      "bbox": [
+        310,
+        819,
+        416,
+        830
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-511020",
+      "bbox": [
+        310,
+        862,
+        424,
+        873
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

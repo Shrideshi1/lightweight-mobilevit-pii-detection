@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0357",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett31@example.com",
+      "bbox": [
+        300,
+        181,
+        721,
+        207
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-38070612",
+      "bbox": [
+        300,
+        282,
+        577,
+        301
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/17/1963",
+      "bbox": [
+        300,
+        381,
+        440,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        300,
+        482,
+        473,
+        501
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        300,
+        581,
+        493,
+        606
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-475244",
+      "bbox": [
+        300,
+        682,
+        498,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "424 Willow Street, Fairview, ZZ 89429",
+      "bbox": [
+        300,
+        781,
+        792,
+        805
+      ]
+    }
+  ],
+  "synthetic": true
+}

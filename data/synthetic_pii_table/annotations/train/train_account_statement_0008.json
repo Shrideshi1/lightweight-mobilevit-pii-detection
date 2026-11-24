@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0008",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        259,
+        210,
+        360,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4011",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-331627",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19204278",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.morgan@demo.net",
+      "bbox": [
+        260,
+        402,
+        441,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2229",
+      "bbox": [
+        260,
+        543,
+        366,
+        554
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/13/1989",
+      "bbox": [
+        260,
+        591,
+        346,
+        603
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        260,
+        639,
+        358,
+        653
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-742485",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@demo.net",
+      "bbox": [
+        260,
+        735,
+        438,
+        749
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

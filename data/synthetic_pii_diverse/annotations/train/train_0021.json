@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-54239726",
+      "bbox": [
+        300,
+        180,
+        518,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        300,
+        279,
+        438,
+        300
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan52@example.com",
+      "bbox": [
+        300,
+        379,
+        616,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1960",
+      "bbox": [
+        300,
+        479,
+        409,
+        495
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0114",
+      "bbox": [
+        300,
+        580,
+        437,
+        595
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-536115",
+      "bbox": [
+        300,
+        680,
+        454,
+        695
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "265 Elm Street, Oakridge, ZZ 73502",
+      "bbox": [
+        300,
+        779,
+        666,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

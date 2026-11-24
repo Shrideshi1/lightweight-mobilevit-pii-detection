@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0443",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-22687077",
+      "bbox": [
+        85,
+        178,
+        311,
+        194
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        106,
+        307,
+        238,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "294 Birch Street, Riverton, ZZ 40851",
+      "bbox": [
+        97,
+        432,
+        472,
+        452
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-241339",
+      "bbox": [
+        87,
+        558,
+        249,
+        574
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0113",
+      "bbox": [
+        73,
+        684,
+        215,
+        700
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks16@example.com",
+      "bbox": [
+        93,
+        805,
+        403,
+        827
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/06/1970",
+      "bbox": [
+        86,
+        918,
+        201,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

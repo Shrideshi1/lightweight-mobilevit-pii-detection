@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0004",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.parker94@example.com",
+      "bbox": [
+        60,
+        215,
+        345,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        450,
+        215,
+        571,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-785863",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/09/1996",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "478 Oak Street, Fairview, ZZ 20954",
+      "bbox": [
+        450,
+        565,
+        782,
+        583
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-72714462",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

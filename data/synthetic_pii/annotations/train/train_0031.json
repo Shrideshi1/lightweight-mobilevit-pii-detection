@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0031",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/19/1967",
+      "bbox": [
+        79,
+        157,
+        156,
+        168
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0147",
+      "bbox": [
+        79,
+        507,
+        176,
+        518
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera49@example.com",
+      "bbox": [
+        78,
+        594,
+        304,
+        610
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        79,
+        685,
+        185,
+        697
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33215895",
+      "bbox": [
+        79,
+        769,
+        239,
+        780
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "296 Birch Street, Riverton, ZZ 37735",
+      "bbox": [
+        79,
+        851,
+        347,
+        865
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-438689",
+      "bbox": [
+        79,
+        943,
+        194,
+        955
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0261",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "989 Cedar Street, Brookfield, ZZ 19739",
+      "bbox": [
+        84,
+        156,
+        470,
+        176
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        84,
+        247,
+        209,
+        267
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        84,
+        502,
+        213,
+        517
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/09/1972",
+      "bbox": [
+        84,
+        589,
+        189,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66986257",
+      "bbox": [
+        84,
+        676,
+        300,
+        691
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes34@example.com",
+      "bbox": [
+        84,
+        755,
+        369,
+        776
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/22/1962",
+      "bbox": [
+        60,
+        215,
+        163,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0139",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        60,
+        391,
+        185,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37200782",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "741 Willow Street, Fairview, ZZ 17378",
+      "bbox": [
+        60,
+        564,
+        397,
+        582
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-389342",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes57@example.com",
+      "bbox": [
+        60,
+        740,
+        345,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

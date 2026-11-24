@@ -1,0 +1,110 @@
+{
+  "image_id": "validation_dense_tables_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "690 Maple Drive, Lakewood, ZZ 83417",
+      "bbox": [
+        310,
+        210,
+        600,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-932409",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37172766",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        309,
+        339,
+        400,
+        353
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker@demo.net",
+      "bbox": [
+        309,
+        475,
+        497,
+        489
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "286 Pine Road, Fairview, ZZ 27271",
+      "bbox": [
+        310,
+        518,
+        571,
+        531
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/10/1988",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96348963",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8733",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        310,
+        690,
+        395,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

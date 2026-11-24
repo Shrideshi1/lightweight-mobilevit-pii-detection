@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0202",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0190",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83151624",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        60,
+        390,
+        184,
+        409
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks56@example.com",
+      "bbox": [
+        450,
+        390,
+        738,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/05/1961",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "314 Elm Street, Brookfield, ZZ 81016",
+      "bbox": [
+        450,
+        564,
+        779,
+        582
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-246573",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

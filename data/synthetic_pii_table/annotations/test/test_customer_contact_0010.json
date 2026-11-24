@@ -1,0 +1,130 @@
+{
+  "image_id": "test_customer_contact_0010",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-543731",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/15/1964",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        260,
+        306,
+        353,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-39771352",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8305",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@example.com",
+      "bbox": [
+        260,
+        513,
+        470,
+        527
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7125",
+      "bbox": [
+        260,
+        561,
+        366,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/22/1997",
+      "bbox": [
+        260,
+        609,
+        346,
+        621
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "127 Cedar Lane, Greenville, ZZ 87683",
+      "bbox": [
+        260,
+        657,
+        547,
+        670
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Reed",
+      "bbox": [
+        260,
+        705,
+        371,
+        716
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46481334",
+      "bbox": [
+        260,
+        753,
+        381,
+        764
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-412607",
+      "bbox": [
+        260,
+        801,
+        374,
+        812
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

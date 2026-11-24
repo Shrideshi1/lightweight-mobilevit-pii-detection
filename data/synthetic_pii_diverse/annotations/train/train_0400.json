@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0400",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "783 Oak Street, Fairview, ZZ 23914",
+      "bbox": [
+        60,
+        215,
+        392,
+        233
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1998",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32606027",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks60@example.com",
+      "bbox": [
+        60,
+        565,
+        351,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-487616",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        60,
+        740,
+        192,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

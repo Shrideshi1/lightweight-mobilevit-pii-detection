@@ -1,0 +1,70 @@
+{
+  "image_id": "validation_account_statement_0009",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-678412",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6409",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Reed",
+      "bbox": [
+        260,
+        306,
+        371,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "313 Willow Court, Brookfield, ZZ 81831",
+      "bbox": [
+        260,
+        354,
+        555,
+        367
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-76899826",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes@sample.org",
+      "bbox": [
+        260,
+        450,
+        466,
+        464
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

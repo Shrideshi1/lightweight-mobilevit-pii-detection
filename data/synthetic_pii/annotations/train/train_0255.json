@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0255",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/13/1972",
+      "bbox": [
+        68,
+        245,
+        194,
+        260
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        68,
+        411,
+        220,
+        425
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59888661",
+      "bbox": [
+        68,
+        498,
+        282,
+        512
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-353808",
+      "bbox": [
+        68,
+        671,
+        232,
+        685
+      ]
+    }
+  ],
+  "synthetic": true
+}

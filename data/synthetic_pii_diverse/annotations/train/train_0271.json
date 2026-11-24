@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0271",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93766219",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        450,
+        215,
+        583,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1987",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan73@example.com",
+      "bbox": [
+        450,
+        390,
+        748,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-401892",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "398 Cedar Street, Riverton, ZZ 42017",
+      "bbox": [
+        450,
+        564,
+        785,
+        582
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

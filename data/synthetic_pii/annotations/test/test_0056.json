@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0056",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-674764",
+      "bbox": [
+        69,
+        327,
+        210,
+        339
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "724 Elm Street, Oakridge, ZZ 67266",
+      "bbox": [
+        69,
+        502,
+        436,
+        520
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins38@example.com",
+      "bbox": [
+        69,
+        583,
+        372,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/01/1964",
+      "bbox": [
+        69,
+        666,
+        177,
+        679
+      ]
+    }
+  ],
+  "synthetic": true
+}

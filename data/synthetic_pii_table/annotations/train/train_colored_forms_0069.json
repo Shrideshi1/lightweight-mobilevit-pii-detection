@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0069",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-7915",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/19/1986",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "852 Willow Court, Franklin, ZZ 52550",
+      "bbox": [
+        60,
+        389,
+        339,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-41562258",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@sample.org",
+      "bbox": [
+        60,
+        541,
+        252,
+        555
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        60,
+        617,
+        145,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

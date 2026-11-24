@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0117",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/25/1981",
+      "bbox": [
+        78,
+        243,
+        178,
+        257
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "759 Maple Street, Brookfield, ZZ 77154",
+      "bbox": [
+        78,
+        325,
+        438,
+        345
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-727440",
+      "bbox": [
+        78,
+        502,
+        225,
+        517
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        77,
+        670,
+        213,
+        685
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        77,
+        752,
+        204,
+        766
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins28@example.com",
+      "bbox": [
+        75,
+        835,
+        363,
+        855
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90658759",
+      "bbox": [
+        78,
+        925,
+        278,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

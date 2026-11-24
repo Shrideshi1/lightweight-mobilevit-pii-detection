@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0034",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "847 Elm Street, Oakridge, ZZ 86552",
+      "bbox": [
+        71,
+        236,
+        438,
+        254
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        71,
+        320,
+        201,
+        332
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks84@example.com",
+      "bbox": [
+        71,
+        403,
+        363,
+        421
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76410711",
+      "bbox": [
+        71,
+        569,
+        255,
+        581
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        71,
+        743,
+        211,
+        761
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-587953",
+      "bbox": [
+        71,
+        922,
+        212,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

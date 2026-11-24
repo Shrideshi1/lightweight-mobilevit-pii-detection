@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0053",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-448549",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/28/1969",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "847 Pine Road, Brookfield, ZZ 62882",
+      "bbox": [
+        260,
+        306,
+        535,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@sample.org",
+      "bbox": [
+        260,
+        354,
+        463,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

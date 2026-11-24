@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0025",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "273 Maple Street, Fairview, ZZ 83975",
+      "bbox": [
+        60,
+        214,
+        394,
+        233
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/08/2005",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        60,
+        390,
+        181,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-815961",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10901927",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes13@example.com",
+      "bbox": [
+        450,
+        565,
+        732,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

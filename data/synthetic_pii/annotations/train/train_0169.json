@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0169",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        63,
+        157,
+        159,
+        168
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        63,
+        317,
+        156,
+        333
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39770633",
+      "bbox": [
+        63,
+        398,
+        223,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-393817",
+      "bbox": [
+        63,
+        655,
+        179,
+        667
+      ]
+    }
+  ],
+  "synthetic": true
+}

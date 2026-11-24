@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0031",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56786292",
+      "bbox": [
+        63,
+        156,
+        236,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/18/1994",
+      "bbox": [
+        63,
+        418,
+        150,
+        431
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-114005",
+      "bbox": [
+        63,
+        498,
+        189,
+        512
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0109",
+      "bbox": [
+        62,
+        587,
+        171,
+        600
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster70@example.com",
+      "bbox": [
+        63,
+        762,
+        296,
+        779
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "364 Cedar Street, Brookfield, ZZ 39391",
+      "bbox": [
+        62,
+        845,
+        372,
+        862
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        63,
+        934,
+        170,
+        950
+      ]
+    }
+  ],
+  "synthetic": true
+}

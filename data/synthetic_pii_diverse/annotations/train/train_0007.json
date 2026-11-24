@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0007",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera15@example.com",
+      "bbox": [
+        59,
+        215,
+        346,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        450,
+        215,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52066282",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "807 Birch Street, Brookfield, ZZ 11815",
+      "bbox": [
+        450,
+        389,
+        789,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-763918",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/17/1984",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

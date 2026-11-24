@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0429",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.reed53@example.com",
+      "bbox": [
+        300,
+        179,
+        573,
+        198
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56790586",
+      "bbox": [
+        300,
+        280,
+        498,
+        294
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "183 Pine Street, Fairview, ZZ 31520",
+      "bbox": [
+        300,
+        379,
+        631,
+        397
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0162",
+      "bbox": [
+        300,
+        480,
+        425,
+        494
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-418918",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/14/1999",
+      "bbox": [
+        300,
+        679,
+        400,
+        694
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Reed",
+      "bbox": [
+        300,
+        779,
+        415,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

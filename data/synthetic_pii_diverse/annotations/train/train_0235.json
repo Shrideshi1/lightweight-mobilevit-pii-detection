@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0235",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87712531",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera96@example.com",
+      "bbox": [
+        60,
+        390,
+        359,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-250566",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/15/1971",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        450,
+        565,
+        588,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "753 Oak Street, Brookfield, ZZ 45695",
+      "bbox": [
+        60,
+        739,
+        391,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

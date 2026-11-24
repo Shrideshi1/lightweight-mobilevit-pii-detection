@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0281",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        82,
+        247,
+        219,
+        262
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed47@example.com",
+      "bbox": [
+        82,
+        337,
+        356,
+        358
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-594692",
+      "bbox": [
+        82,
+        594,
+        237,
+        609
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        82,
+        675,
+        192,
+        691
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48675957",
+      "bbox": [
+        82,
+        847,
+        298,
+        862
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "672 Oak Street, Fairview, ZZ 62871",
+      "bbox": [
+        82,
+        936,
+        429,
+        955
+      ]
+    }
+  ],
+  "synthetic": true
+}

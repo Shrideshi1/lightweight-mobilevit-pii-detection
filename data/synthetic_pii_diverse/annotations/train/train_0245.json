@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0245",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        93,
+        176,
+        188,
+        188
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-494961",
+      "bbox": [
+        112,
+        312,
+        232,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "460 Cedar Street, Fairview, ZZ 89731",
+      "bbox": [
+        106,
+        429,
+        389,
+        443
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/20/1973",
+      "bbox": [
+        106,
+        560,
+        191,
+        572
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73814431",
+      "bbox": [
+        80,
+        678,
+        247,
+        690
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker21@example.com",
+      "bbox": [
+        111,
+        795,
+        337,
+        811
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        100,
+        909,
+        206,
+        921
+      ]
+    }
+  ],
+  "synthetic": true
+}

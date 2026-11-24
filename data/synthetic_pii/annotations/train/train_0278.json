@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0278",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.collins82@example.com",
+      "bbox": [
+        87,
+        155,
+        431,
+        176
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "977 Maple Street, Oakridge, ZZ 61232",
+      "bbox": [
+        87,
+        325,
+        562,
+        346
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-64466947",
+      "bbox": [
+        87,
+        590,
+        312,
+        604
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/21/1997",
+      "bbox": [
+        87,
+        668,
+        220,
+        684
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        87,
+        757,
+        245,
+        773
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-880451",
+      "bbox": [
+        87,
+        839,
+        259,
+        853
+      ]
+    }
+  ],
+  "synthetic": true
+}

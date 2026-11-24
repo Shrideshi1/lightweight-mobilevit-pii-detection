@@ -1,0 +1,150 @@
+{
+  "image_id": "train_customer_contact_0051",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-6984",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "85 Pine Road, Riverton, ZZ 32290",
+      "bbox": [
+        260,
+        258,
+        513,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@example.com",
+      "bbox": [
+        260,
+        306,
+        492,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-127994",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        260,
+        402,
+        354,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7555",
+      "bbox": [
+        260,
+        513,
+        366,
+        524
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-658060",
+      "bbox": [
+        260,
+        561,
+        374,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        260,
+        609,
+        345,
+        623
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/19/1999",
+      "bbox": [
+        260,
+        657,
+        346,
+        669
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@sample.org",
+      "bbox": [
+        260,
+        705,
+        464,
+        719
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "452 Willow Court, Greenville, ZZ 58989",
+      "bbox": [
+        260,
+        753,
+        556,
+        766
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        260,
+        894,
+        369,
+        908
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/1988",
+      "bbox": [
+        260,
+        942,
+        346,
+        954
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "47 Oak Avenue, Greenville, ZZ 43133",
+      "bbox": [
+        260,
+        990,
+        542,
+        1003
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

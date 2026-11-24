@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0318",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        300,
+        180,
+        412,
+        192
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "911 Birch Street, Oakridge, ZZ 42022",
+      "bbox": [
+        300,
+        279,
+        598,
+        296
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        300,
+        379,
+        419,
+        396
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/17/2003",
+      "bbox": [
+        300,
+        479,
+        390,
+        492
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-478234",
+      "bbox": [
+        300,
+        580,
+        427,
+        592
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera56@example.com",
+      "bbox": [
+        300,
+        679,
+        556,
+        696
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77192924",
+      "bbox": [
+        300,
+        780,
+        477,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

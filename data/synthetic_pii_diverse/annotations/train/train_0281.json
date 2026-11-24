@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0281",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25975335",
+      "bbox": [
+        109,
+        181,
+        322,
+        196
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "936 Willow Street, Fairview, ZZ 53458",
+      "bbox": [
+        103,
+        301,
+        465,
+        321
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/1975",
+      "bbox": [
+        94,
+        432,
+        199,
+        447
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        114,
+        548,
+        253,
+        569
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker16@example.com",
+      "bbox": [
+        76,
+        676,
+        378,
+        697
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-367391",
+      "bbox": [
+        101,
+        790,
+        256,
+        805
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        68,
+        917,
+        198,
+        932
+      ]
+    }
+  ],
+  "synthetic": true
+}

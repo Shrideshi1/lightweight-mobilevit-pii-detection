@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0048",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/05/1967",
+      "bbox": [
+        300,
+        181,
+        408,
+        197
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95135178",
+      "bbox": [
+        300,
+        281,
+        522,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-468870",
+      "bbox": [
+        300,
+        381,
+        461,
+        397
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan50@example.com",
+      "bbox": [
+        300,
+        480,
+        606,
+        502
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        300,
+        581,
+        435,
+        597
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "190 Maple Street, Fairview, ZZ 87821",
+      "bbox": [
+        300,
+        680,
+        668,
+        702
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        300,
+        781,
+        440,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0058",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker96@example.com",
+      "bbox": [
+        93,
+        157,
+        330,
+        173
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/26/1991",
+      "bbox": [
+        93,
+        418,
+        175,
+        430
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "915 Cedar Street, Oakridge, ZZ 26680",
+      "bbox": [
+        93,
+        499,
+        371,
+        515
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55671240",
+      "bbox": [
+        93,
+        585,
+        252,
+        597
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0136",
+      "bbox": [
+        93,
+        672,
+        195,
+        684
+      ]
+    }
+  ],
+  "synthetic": true
+}

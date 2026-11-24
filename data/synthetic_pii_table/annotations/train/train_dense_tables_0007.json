@@ -1,0 +1,150 @@
+{
+  "image_id": "train_dense_tables_0007",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-240694",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-47917388",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/17/1965",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        310,
+        339,
+        400,
+        353
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes@sample.org",
+      "bbox": [
+        310,
+        382,
+        494,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "962 Cedar Lane, Lakewood, ZZ 59771",
+      "bbox": [
+        310,
+        425,
+        596,
+        438
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3636",
+      "bbox": [
+        310,
+        468,
+        416,
+        479
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@demo.net",
+      "bbox": [
+        310,
+        604,
+        490,
+        618
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "346 Pine Road, Brookfield, ZZ 95307",
+      "bbox": [
+        310,
+        647,
+        585,
+        660
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2721",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80152619",
+      "bbox": [
+        310,
+        733,
+        431,
+        744
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/19/1964",
+      "bbox": [
+        310,
+        776,
+        396,
+        788
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        310,
+        819,
+        402,
+        830
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-583179",
+      "bbox": [
+        310,
+        862,
+        424,
+        873
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

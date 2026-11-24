@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0169",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-822234",
+      "bbox": [
+        60,
+        216,
+        209,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/09/1987",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44799563",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        450,
+        390,
+        584,
+        409
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett59@example.com",
+      "bbox": [
+        60,
+        565,
+        356,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "873 Maple Street, Riverton, ZZ 69479",
+      "bbox": [
+        60,
+        739,
+        395,
+        758
+      ]
+    }
+  ],
+  "synthetic": true
+}

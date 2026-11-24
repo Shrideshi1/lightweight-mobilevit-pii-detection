@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0041",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        69,
+        158,
+        194,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/1968",
+      "bbox": [
+        69,
+        243,
+        169,
+        257
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        69,
+        328,
+        197,
+        347
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett34@example.com",
+      "bbox": [
+        69,
+        410,
+        347,
+        430
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26801378",
+      "bbox": [
+        69,
+        663,
+        272,
+        677
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "115 Oak Street, Brookfield, ZZ 42811",
+      "bbox": [
+        69,
+        837,
+        404,
+        856
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0053",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera59@example.com",
+      "bbox": [
+        61,
+        155,
+        417,
+        176
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87277290",
+      "bbox": [
+        61,
+        248,
+        285,
+        262
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-712373",
+      "bbox": [
+        61,
+        507,
+        233,
+        521
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "929 Oak Street, Riverton, ZZ 75522",
+      "bbox": [
+        61,
+        681,
+        510,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/04/1964",
+      "bbox": [
+        61,
+        850,
+        193,
+        866
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0179",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "810 Lake Street, Fairview, ZZ 24950",
+      "bbox": [
+        87,
+        157,
+        438,
+        175
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter77@example.com",
+      "bbox": [
+        87,
+        248,
+        405,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-221006",
+      "bbox": [
+        87,
+        338,
+        236,
+        352
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        87,
+        597,
+        232,
+        615
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/02/1993",
+      "bbox": [
+        87,
+        683,
+        192,
+        698
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@demo.net",
+      "bbox": [
+        60,
+        237,
+        227,
+        251
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37431200",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7436",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        59,
+        465,
+        169,
+        479
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-785170",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1978",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "570 Oak Avenue, Brookfield, ZZ 85232",
+      "bbox": [
+        60,
+        693,
+        351,
+        706
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-633870",
+      "bbox": [
+        60,
+        832,
+        174,
+        843
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        60,
+        908,
+        155,
+        922
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-29683983",
+      "bbox": [
+        60,
+        984,
+        181,
+        995
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

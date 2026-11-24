@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0337",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "550 Cedar Street, Oakridge, ZZ 78757",
+      "bbox": [
+        60,
+        214,
+        384,
+        232
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-947149",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.foster57@example.com",
+      "bbox": [
+        450,
+        390,
+        731,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/07/1969",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-98686652",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Foster",
+      "bbox": [
+        60,
+        741,
+        185,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

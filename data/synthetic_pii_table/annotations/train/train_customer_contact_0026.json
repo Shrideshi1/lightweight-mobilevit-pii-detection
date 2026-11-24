@@ -1,0 +1,130 @@
+{
+  "image_id": "train_customer_contact_0026",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@example.com",
+      "bbox": [
+        260,
+        210,
+        469,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        260,
+        258,
+        360,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27685807",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-665448",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7905",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/1997",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "661 Birch Street, Lakewood, ZZ 32232",
+      "bbox": [
+        260,
+        498,
+        549,
+        511
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2169",
+      "bbox": [
+        260,
+        609,
+        366,
+        620
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.turner@example.com",
+      "bbox": [
+        260,
+        657,
+        463,
+        671
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Turner",
+      "bbox": [
+        259,
+        705,
+        360,
+        719
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/05/1976",
+      "bbox": [
+        260,
+        753,
+        346,
+        765
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "989 Maple Drive, Fairview, ZZ 19450",
+      "bbox": [
+        260,
+        801,
+        537,
+        815
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

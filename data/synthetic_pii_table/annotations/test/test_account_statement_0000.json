@@ -1,0 +1,90 @@
+{
+  "image_id": "test_account_statement_0000",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/20/1986",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5391",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-31307180",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Turner",
+      "bbox": [
+        260,
+        354,
+        345,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins@sample.org",
+      "bbox": [
+        260,
+        495,
+        441,
+        509
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/25/1982",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "322 Maple Drive, Brookfield, ZZ 93814",
+      "bbox": [
+        260,
+        591,
+        551,
+        605
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        259,
+        639,
+        359,
+        653
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0217",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/08/1974",
+      "bbox": [
+        67,
+        157,
+        158,
+        170
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-926852",
+      "bbox": [
+        67,
+        326,
+        203,
+        340
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks71@example.com",
+      "bbox": [
+        67,
+        410,
+        330,
+        428
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "741 Willow Street, Riverton, ZZ 76862",
+      "bbox": [
+        67,
+        494,
+        395,
+        511
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        67,
+        585,
+        189,
+        603
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15415776",
+      "bbox": [
+        67,
+        674,
+        255,
+        687
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        67,
+        755,
+        179,
+        768
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0034",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/11/1981",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-761603",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60860554",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2976",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-58731482",
+      "bbox": [
+        310,
+        475,
+        431,
+        486
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "473 Oak Avenue, Lakewood, ZZ 49445",
+      "bbox": [
+        310,
+        518,
+        601,
+        531
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/27/1981",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-661446",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1343",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        310,
+        690,
+        400,
+        704
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "561 Oak Avenue, Riverton, ZZ 11612",
+      "bbox": [
+        310,
+        826,
+        589,
+        839
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6085",
+      "bbox": [
+        310,
+        869,
+        416,
+        880
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-31238286",
+      "bbox": [
+        310,
+        912,
+        431,
+        923
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/12/1992",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        310,
+        998,
+        398,
+        1012
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

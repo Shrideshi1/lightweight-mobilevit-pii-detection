@@ -1,0 +1,80 @@
+{
+  "image_id": "test_customer_contact_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@demo.net",
+      "bbox": [
+        260,
+        210,
+        451,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-20144905",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        259,
+        306,
+        347,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/22/1999",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-511890",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8274",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "382 Cedar Lane, Brookfield, ZZ 44154",
+      "bbox": [
+        260,
+        498,
+        547,
+        511
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0222",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "417 Maple Street, Riverton, ZZ 43152",
+      "bbox": [
+        300,
+        179,
+        635,
+        198
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        300,
+        279,
+        436,
+        298
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0158",
+      "bbox": [
+        300,
+        380,
+        425,
+        394
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41522205",
+      "bbox": [
+        300,
+        480,
+        497,
+        494
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-221883",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks79@example.com",
+      "bbox": [
+        300,
+        679,
+        595,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/15/1962",
+      "bbox": [
+        300,
+        779,
+        400,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

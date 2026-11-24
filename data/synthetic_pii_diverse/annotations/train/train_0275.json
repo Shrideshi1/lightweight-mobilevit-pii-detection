@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0275",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "371 Willow Street, Oakridge, ZZ 56624",
+      "bbox": [
+        101,
+        181,
+        394,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        71,
+        305,
+        168,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29997480",
+      "bbox": [
+        102,
+        427,
+        269,
+        439
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks86@example.com",
+      "bbox": [
+        65,
+        560,
+        294,
+        576
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-623301",
+      "bbox": [
+        89,
+        683,
+        209,
+        695
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0155",
+      "bbox": [
+        99,
+        799,
+        205,
+        811
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/27/1965",
+      "bbox": [
+        75,
+        908,
+        160,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

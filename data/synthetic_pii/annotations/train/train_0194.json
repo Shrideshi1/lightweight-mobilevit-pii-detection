@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0194",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        66,
+        156,
+        245,
+        177
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/28/1975",
+      "bbox": [
+        66,
+        243,
+        204,
+        260
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "183 Oak Street, Fairview, ZZ 52281",
+      "bbox": [
+        66,
+        497,
+        535,
+        518
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-61625268",
+      "bbox": [
+        66,
+        590,
+        301,
+        605
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        66,
+        762,
+        232,
+        777
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-608775",
+      "bbox": [
+        66,
+        847,
+        246,
+        862
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett94@example.com",
+      "bbox": [
+        66,
+        931,
+        439,
+        953
+      ]
+    }
+  ],
+  "synthetic": true
+}

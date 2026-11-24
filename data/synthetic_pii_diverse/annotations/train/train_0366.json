@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0366",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99864305",
+      "bbox": [
+        300,
+        182,
+        577,
+        201
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        300,
+        282,
+        474,
+        301
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "906 Maple Street, Oakridge, ZZ 36436",
+      "bbox": [
+        300,
+        381,
+        793,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-171392",
+      "bbox": [
+        300,
+        482,
+        498,
+        501
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed10@example.com",
+      "bbox": [
+        299,
+        581,
+        688,
+        607
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        300,
+        681,
+        470,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/01/1966",
+      "bbox": [
+        300,
+        781,
+        440,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

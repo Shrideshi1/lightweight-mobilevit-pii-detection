@@ -1,0 +1,140 @@
+{
+  "image_id": "test_customer_contact_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-95469272",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        260,
+        258,
+        364,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "907 Oak Avenue, Greenville, ZZ 21075",
+      "bbox": [
+        260,
+        306,
+        552,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-720302",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3486",
+      "bbox": [
+        260,
+        495,
+        366,
+        506
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13406720",
+      "bbox": [
+        260,
+        543,
+        381,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "506 Maple Drive, Lakewood, ZZ 29965",
+      "bbox": [
+        260,
+        591,
+        550,
+        605
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@example.com",
+      "bbox": [
+        259,
+        639,
+        469,
+        653
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-280606",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/1978",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@demo.net",
+      "bbox": [
+        260,
+        876,
+        442,
+        890
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "124 Pine Road, Lakewood, ZZ 11507",
+      "bbox": [
+        260,
+        924,
+        535,
+        937
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/25/1979",
+      "bbox": [
+        260,
+        972,
+        346,
+        984
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

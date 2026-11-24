@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0024",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/24/1995",
+      "bbox": [
+        78,
+        155,
+        216,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        78,
+        332,
+        244,
+        347
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "955 Lake Street, Brookfield, ZZ 84678",
+      "bbox": [
+        78,
+        497,
+        588,
+        518
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-391648",
+      "bbox": [
+        78,
+        588,
+        257,
+        603
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett45@example.com",
+      "bbox": [
+        78,
+        666,
+        464,
+        688
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-72675428",
+      "bbox": [
+        78,
+        924,
+        313,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

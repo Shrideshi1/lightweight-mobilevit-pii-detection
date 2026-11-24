@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0384",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26015162",
+      "bbox": [
+        300,
+        180,
+        485,
+        193
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins54@example.com",
+      "bbox": [
+        300,
+        279,
+        548,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-980150",
+      "bbox": [
+        300,
+        380,
+        434,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "179 Oak Street, Riverton, ZZ 66087",
+      "bbox": [
+        300,
+        479,
+        589,
+        496
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        300,
+        580,
+        413,
+        593
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/27/1968",
+      "bbox": [
+        300,
+        680,
+        390,
+        693
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        300,
+        779,
+        412,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

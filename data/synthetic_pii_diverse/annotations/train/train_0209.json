@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0209",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14370058",
+      "bbox": [
+        105,
+        182,
+        290,
+        195
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-334538",
+      "bbox": [
+        89,
+        303,
+        223,
+        316
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        88,
+        427,
+        201,
+        440
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/18/1973",
+      "bbox": [
+        85,
+        539,
+        176,
+        552
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks71@example.com",
+      "bbox": [
+        70,
+        661,
+        317,
+        679
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        114,
+        783,
+        225,
+        797
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "806 Pine Street, Riverton, ZZ 97819",
+      "bbox": [
+        103,
+        897,
+        395,
+        914
+      ]
+    }
+  ],
+  "synthetic": true
+}

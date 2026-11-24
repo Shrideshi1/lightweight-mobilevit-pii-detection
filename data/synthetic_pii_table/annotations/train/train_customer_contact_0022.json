@@ -1,0 +1,80 @@
+{
+  "image_id": "train_customer_contact_0022",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        260,
+        210,
+        352,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@sample.org",
+      "bbox": [
+        260,
+        258,
+        454,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6151",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-98031885",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "520 Cedar Lane, Riverton, ZZ 68431",
+      "bbox": [
+        260,
+        402,
+        535,
+        415
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-410273",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/14/1971",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

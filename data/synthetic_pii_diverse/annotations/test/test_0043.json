@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0043",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/28/2002",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-94627469",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "550 Pine Street, Brookfield, ZZ 99245",
+      "bbox": [
+        60,
+        389,
+        395,
+        407
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        450,
+        390,
+        571,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes17@example.com",
+      "bbox": [
+        450,
+        565,
+        732,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-974246",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

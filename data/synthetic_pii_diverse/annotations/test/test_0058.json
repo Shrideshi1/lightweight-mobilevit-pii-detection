@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0058",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/28/1965",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-643625",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80644680",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "174 Elm Street, Riverton, ZZ 82483",
+      "bbox": [
+        60,
+        565,
+        390,
+        583
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        450,
+        565,
+        567,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed42@example.com",
+      "bbox": [
+        60,
+        740,
+        330,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

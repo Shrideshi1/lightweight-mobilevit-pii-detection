@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0134",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/15/1996",
+      "bbox": [
+        66,
+        183,
+        151,
+        195
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "447 Elm Street, Fairview, ZZ 50656",
+      "bbox": [
+        107,
+        307,
+        373,
+        321
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks26@example.com",
+      "bbox": [
+        114,
+        440,
+        365,
+        456
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-285396",
+      "bbox": [
+        73,
+        560,
+        193,
+        572
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-98720303",
+      "bbox": [
+        89,
+        675,
+        256,
+        687
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        68,
+        804,
+        183,
+        820
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0181",
+      "bbox": [
+        91,
+        924,
+        197,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

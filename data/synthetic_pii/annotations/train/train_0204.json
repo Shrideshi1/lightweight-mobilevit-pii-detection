@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0204",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera23@example.com",
+      "bbox": [
+        72,
+        247,
+        290,
+        263
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/15/1980",
+      "bbox": [
+        72,
+        331,
+        154,
+        343
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "888 Maple Street, Fairview, ZZ 47329",
+      "bbox": [
+        72,
+        413,
+        348,
+        429
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53693201",
+      "bbox": [
+        72,
+        504,
+        238,
+        516
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-841208",
+      "bbox": [
+        72,
+        587,
+        193,
+        599
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        72,
+        849,
+        169,
+        864
+      ]
+    }
+  ],
+  "synthetic": true
+}

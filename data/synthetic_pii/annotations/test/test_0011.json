@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-352368",
+      "bbox": [
+        65,
+        157,
+        206,
+        171
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "605 Lake Street, Fairview, ZZ 69304",
+      "bbox": [
+        65,
+        330,
+        376,
+        348
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/11/1996",
+      "bbox": [
+        65,
+        410,
+        160,
+        424
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        65,
+        491,
+        189,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57550298",
+      "bbox": [
+        65,
+        578,
+        259,
+        592
+      ]
+    }
+  ],
+  "synthetic": true
+}

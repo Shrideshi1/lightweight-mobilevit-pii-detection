@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65322435",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/19/1987",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-819545",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "211 Willow Court, Brookfield, ZZ 22782",
+      "bbox": [
+        310,
+        339,
+        605,
+        352
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "823 Cedar Lane, Lakewood, ZZ 80695",
+      "bbox": [
+        310,
+        475,
+        596,
+        488
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        310,
+        518,
+        427,
+        532
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-215396",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/20/1998",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@example.com",
+      "bbox": [
+        310,
+        647,
+        514,
+        661
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9808",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-63245376",
+      "bbox": [
+        310,
+        826,
+        431,
+        837
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6304",
+      "bbox": [
+        310,
+        869,
+        416,
+        880
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Bennett",
+      "bbox": [
+        310,
+        912,
+        407,
+        923
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "535 Cedar Lane, Franklin, ZZ 60623",
+      "bbox": [
+        310,
+        955,
+        580,
+        968
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-621236",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

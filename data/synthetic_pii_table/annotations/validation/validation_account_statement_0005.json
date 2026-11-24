@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_account_statement_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-1289",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "466 Cedar Lane, Lakewood, ZZ 53439",
+      "bbox": [
+        260,
+        258,
+        546,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@example.com",
+      "bbox": [
+        260,
+        306,
+        475,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/16/1963",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-288108",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0046",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-756767",
+      "bbox": [
+        58,
+        156,
+        214,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-75768247",
+      "bbox": [
+        58,
+        239,
+        262,
+        252
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed58@example.com",
+      "bbox": [
+        58,
+        325,
+        358,
+        344
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        58,
+        408,
+        202,
+        421
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/23/1972",
+      "bbox": [
+        58,
+        745,
+        178,
+        760
+      ]
+    }
+  ],
+  "synthetic": true
+}

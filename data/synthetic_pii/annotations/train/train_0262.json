@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0262",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "657 Maple Street, Brookfield, ZZ 25272",
+      "bbox": [
+        69,
+        234,
+        525,
+        253
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/04/1994",
+      "bbox": [
+        69,
+        322,
+        189,
+        337
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91979459",
+      "bbox": [
+        69,
+        407,
+        273,
+        420
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        69,
+        572,
+        213,
+        591
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0146",
+      "bbox": [
+        69,
+        662,
+        213,
+        675
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster33@example.com",
+      "bbox": [
+        69,
+        744,
+        381,
+        763
+      ]
+    }
+  ],
+  "synthetic": true
+}

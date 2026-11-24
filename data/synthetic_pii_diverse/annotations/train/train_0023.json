@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13244794",
+      "bbox": [
+        74,
+        181,
+        314,
+        198
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera18@example.com",
+      "bbox": [
+        76,
+        292,
+        400,
+        316
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/02/1971",
+      "bbox": [
+        103,
+        422,
+        221,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        68,
+        537,
+        214,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "650 Maple Street, Brookfield, ZZ 65320",
+      "bbox": [
+        76,
+        674,
+        497,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-391668",
+      "bbox": [
+        86,
+        784,
+        261,
+        801
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        89,
+        915,
+        235,
+        932
+      ]
+    }
+  ],
+  "synthetic": true
+}

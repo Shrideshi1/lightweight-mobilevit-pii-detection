@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0032",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-102311",
+      "bbox": [
+        72,
+        156,
+        197,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed40@example.com",
+      "bbox": [
+        72,
+        235,
+        372,
+        254
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "545 Birch Street, Oakridge, ZZ 97240",
+      "bbox": [
+        72,
+        314,
+        479,
+        333
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/19/2005",
+      "bbox": [
+        72,
+        396,
+        166,
+        413
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-22616500",
+      "bbox": [
+        72,
+        477,
+        264,
+        494
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        72,
+        567,
+        214,
+        586
+      ]
+    }
+  ],
+  "synthetic": true
+}

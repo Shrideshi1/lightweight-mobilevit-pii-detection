@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0405",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-734391",
+      "bbox": [
+        300,
+        180,
+        434,
+        193
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        300,
+        280,
+        413,
+        293
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks39@example.com",
+      "bbox": [
+        300,
+        379,
+        541,
+        397
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "152 Cedar Street, Brookfield, ZZ 95223",
+      "bbox": [
+        300,
+        479,
+        621,
+        496
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        300,
+        579,
+        406,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/14/1977",
+      "bbox": [
+        300,
+        680,
+        391,
+        693
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34783893",
+      "bbox": [
+        300,
+        780,
+        485,
+        793
+      ]
+    }
+  ],
+  "synthetic": true
+}

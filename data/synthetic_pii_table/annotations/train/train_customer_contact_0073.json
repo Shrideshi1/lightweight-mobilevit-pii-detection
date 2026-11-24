@@ -1,0 +1,120 @@
+{
+  "image_id": "train_customer_contact_0073",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-415588",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        258,
+        351,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "670 Pine Road, Riverton, ZZ 21063",
+      "bbox": [
+        260,
+        306,
+        523,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/24/1963",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-64437129",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        260,
+        543,
+        341,
+        554
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@example.com",
+      "bbox": [
+        260,
+        591,
+        468,
+        605
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-12470576",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1994",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-507884",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4102",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

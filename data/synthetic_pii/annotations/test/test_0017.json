@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0017",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35731485",
+      "bbox": [
+        73,
+        242,
+        246,
+        253
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/28/1980",
+      "bbox": [
+        73,
+        416,
+        175,
+        428
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        73,
+        503,
+        195,
+        514
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        73,
+        587,
+        206,
+        603
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-277535",
+      "bbox": [
+        73,
+        677,
+        206,
+        688
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "574 Willow Street, Riverton, ZZ 54972",
+      "bbox": [
+        73,
+        762,
+        451,
+        778
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan81@example.com",
+      "bbox": [
+        72,
+        847,
+        348,
+        864
+      ]
+    }
+  ],
+  "synthetic": true
+}

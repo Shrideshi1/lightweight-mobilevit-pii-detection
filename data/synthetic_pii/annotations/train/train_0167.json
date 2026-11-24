@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0167",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "135 Lake Street, Fairview, ZZ 66959",
+      "bbox": [
+        82,
+        246,
+        338,
+        260
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-222035",
+      "bbox": [
+        82,
+        493,
+        196,
+        505
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        81,
+        575,
+        182,
+        590
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett15@example.com",
+      "bbox": [
+        82,
+        654,
+        299,
+        670
+      ]
+    }
+  ],
+  "synthetic": true
+}

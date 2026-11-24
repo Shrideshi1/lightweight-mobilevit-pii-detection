@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0074",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41265433",
+      "bbox": [
+        67,
+        181,
+        224,
+        192
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        105,
+        305,
+        194,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-348025",
+      "bbox": [
+        102,
+        425,
+        216,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter54@example.com",
+      "bbox": [
+        113,
+        549,
+        316,
+        565
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        113,
+        678,
+        210,
+        689
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/14/1990",
+      "bbox": [
+        94,
+        792,
+        171,
+        803
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "271 Willow Street, Fairview, ZZ 98996",
+      "bbox": [
+        102,
+        926,
+        369,
+        940
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        260,
+        210,
+        366,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/17/1974",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "647 Pine Road, Riverton, ZZ 83471",
+      "bbox": [
+        260,
+        306,
+        523,
+        319
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4758",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker@demo.net",
+      "bbox": [
+        260,
+        402,
+        435,
+        416
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/02/1960",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46776545",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett@demo.net",
+      "bbox": [
+        260,
+        639,
+        452,
+        653
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        260,
+        687,
+        348,
+        701
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-345579",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

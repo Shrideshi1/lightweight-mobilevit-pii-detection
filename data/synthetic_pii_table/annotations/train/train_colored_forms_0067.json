@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0067",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-833860",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/04/1994",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        60,
+        389,
+        158,
+        403
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6082",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-72378826",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "89 Cedar Lane, Brookfield, ZZ 89523",
+      "bbox": [
+        60,
+        617,
+        337,
+        630
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@example.com",
+      "bbox": [
+        59,
+        693,
+        280,
+        707
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0363",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-803373",
+      "bbox": [
+        300,
+        180,
+        427,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39600844",
+      "bbox": [
+        300,
+        280,
+        477,
+        292
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        300,
+        380,
+        412,
+        392
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks75@example.com",
+      "bbox": [
+        300,
+        479,
+        565,
+        496
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "479 Pine Street, Fairview, ZZ 79771",
+      "bbox": [
+        300,
+        579,
+        587,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/14/1990",
+      "bbox": [
+        300,
+        679,
+        389,
+        692
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        300,
+        779,
+        422,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

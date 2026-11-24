@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0229",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins83@example.com",
+      "bbox": [
+        60,
+        215,
+        344,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/23/1984",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-264873",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        450,
+        391,
+        579,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "397 Cedar Street, Fairview, ZZ 14497",
+      "bbox": [
+        60,
+        564,
+        394,
+        582
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        450,
+        565,
+        575,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97522331",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

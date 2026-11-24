@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0160",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14145195",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/01/1975",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks33@example.com",
+      "bbox": [
+        60,
+        390,
+        343,
+        409
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        450,
+        390,
+        570,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "257 Elm Street, Fairview, ZZ 65250",
+      "bbox": [
+        60,
+        565,
+        389,
+        583
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-894364",
+      "bbox": [
+        450,
+        566,
+        599,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

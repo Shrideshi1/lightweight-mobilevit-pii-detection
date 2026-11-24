@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0149",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera31@example.com",
+      "bbox": [
+        75,
+        181,
+        390,
+        203
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        85,
+        308,
+        228,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/17/2003",
+      "bbox": [
+        96,
+        424,
+        211,
+        441
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-540767",
+      "bbox": [
+        77,
+        544,
+        239,
+        560
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-89064391",
+      "bbox": [
+        70,
+        667,
+        296,
+        683
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        103,
+        780,
+        246,
+        797
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "662 Cedar Street, Oakridge, ZZ 24354",
+      "bbox": [
+        90,
+        891,
+        483,
+        913
+      ]
+    }
+  ],
+  "synthetic": true
+}

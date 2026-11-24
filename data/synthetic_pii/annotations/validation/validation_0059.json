@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0059",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-366063",
+      "bbox": [
+        82,
+        327,
+        223,
+        339
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        82,
+        412,
+        212,
+        424
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Rivera",
+      "bbox": [
+        82,
+        492,
+        222,
+        510
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera87@example.com",
+      "bbox": [
+        82,
+        576,
+        374,
+        594
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59655507",
+      "bbox": [
+        82,
+        742,
+        266,
+        754
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/18/1974",
+      "bbox": [
+        82,
+        822,
+        190,
+        835
+      ]
+    }
+  ],
+  "synthetic": true
+}

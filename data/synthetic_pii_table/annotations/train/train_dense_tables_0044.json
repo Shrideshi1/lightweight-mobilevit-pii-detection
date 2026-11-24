@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        310,
+        210,
+        413,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-168513",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/24/1989",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1256",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15435349",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@demo.net",
+      "bbox": [
+        310,
+        425,
+        492,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "446 Oak Avenue, Lakewood, ZZ 70429",
+      "bbox": [
+        310,
+        468,
+        601,
+        481
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@example.com",
+      "bbox": [
+        310,
+        604,
+        555,
+        618
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-991291",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96856436",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1550",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/26/1980",
+      "bbox": [
+        310,
+        776,
+        396,
+        788
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46552174",
+      "bbox": [
+        310,
+        912,
+        431,
+        923
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6513",
+      "bbox": [
+        310,
+        955,
+        416,
+        966
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/11/1983",
+      "bbox": [
+        310,
+        998,
+        396,
+        1010
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

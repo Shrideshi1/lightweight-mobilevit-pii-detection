@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0265",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        60,
+        215,
+        191,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "721 Cedar Street, Riverton, ZZ 80882",
+      "bbox": [
+        450,
+        214,
+        785,
+        232
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/15/1994",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68999650",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks67@example.com",
+      "bbox": [
+        60,
+        565,
+        352,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0123",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-796147",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

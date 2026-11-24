@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0061",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47459667",
+      "bbox": [
+        63,
+        156,
+        267,
+        169
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        63,
+        414,
+        219,
+        434
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "581 Willow Street, Brookfield, ZZ 10937",
+      "bbox": [
+        63,
+        498,
+        531,
+        516
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-440342",
+      "bbox": [
+        63,
+        586,
+        219,
+        600
+      ]
+    }
+  ],
+  "synthetic": true
+}

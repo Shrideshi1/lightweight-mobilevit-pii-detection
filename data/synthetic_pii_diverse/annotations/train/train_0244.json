@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0244",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        60,
+        216,
+        174,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97014559",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes33@example.com",
+      "bbox": [
+        450,
+        390,
+        726,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-420941",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/06/1995",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "683 Birch Street, Brookfield, ZZ 78695",
+      "bbox": [
+        60,
+        739,
+        400,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

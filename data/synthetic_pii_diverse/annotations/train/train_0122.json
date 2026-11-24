@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0122",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/14/1965",
+      "bbox": [
+        103,
+        175,
+        218,
+        192
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "139 Elm Street, Riverton, ZZ 42213",
+      "bbox": [
+        85,
+        301,
+        447,
+        321
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.carter27@example.com",
+      "bbox": [
+        107,
+        428,
+        413,
+        450
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Carter",
+      "bbox": [
+        82,
+        549,
+        214,
+        571
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        93,
+        683,
+        236,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-669026",
+      "bbox": [
+        93,
+        810,
+        255,
+        826
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71264935",
+      "bbox": [
+        92,
+        930,
+        318,
+        946
+      ]
+    }
+  ],
+  "synthetic": true
+}

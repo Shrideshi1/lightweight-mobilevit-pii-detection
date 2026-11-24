@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0257",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "811 Lake Street, Oakridge, ZZ 57160",
+      "bbox": [
+        87,
+        178,
+        416,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed68@example.com",
+      "bbox": [
+        89,
+        299,
+        344,
+        318
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/01/1994",
+      "bbox": [
+        114,
+        416,
+        214,
+        431
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        103,
+        540,
+        226,
+        554
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        90,
+        658,
+        194,
+        677
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-329864",
+      "bbox": [
+        65,
+        778,
+        206,
+        792
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70234146",
+      "bbox": [
+        95,
+        908,
+        292,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

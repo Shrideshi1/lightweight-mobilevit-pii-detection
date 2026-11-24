@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0050",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71112304",
+      "bbox": [
+        86,
+        157,
+        262,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/21/1998",
+      "bbox": [
+        86,
+        237,
+        176,
+        250
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        86,
+        320,
+        200,
+        337
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera29@example.com",
+      "bbox": [
+        86,
+        402,
+        340,
+        419
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        86,
+        491,
+        198,
+        503
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-705014",
+      "bbox": [
+        86,
+        582,
+        213,
+        594
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "874 Birch Street, Brookfield, ZZ 10238",
+      "bbox": [
+        86,
+        668,
+        409,
+        684
+      ]
+    }
+  ],
+  "synthetic": true
+}

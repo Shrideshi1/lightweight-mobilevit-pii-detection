@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0097",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        72,
+        158,
+        184,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-541910",
+      "bbox": [
+        73,
+        245,
+        215,
+        260
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66220465",
+      "bbox": [
+        73,
+        329,
+        267,
+        343
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/07/1997",
+      "bbox": [
+        73,
+        411,
+        174,
+        425
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster75@example.com",
+      "bbox": [
+        73,
+        496,
+        328,
+        516
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        73,
+        916,
+        198,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

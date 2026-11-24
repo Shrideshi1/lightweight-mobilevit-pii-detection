@@ -1,0 +1,160 @@
+{
+  "image_id": "test_dense_tables_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "857 Oak Avenue, Brookfield, ZZ 37014",
+      "bbox": [
+        310,
+        210,
+        601,
+        223
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45673822",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5162",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-747597",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@example.com",
+      "bbox": [
+        310,
+        382,
+        521,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-86573303",
+      "bbox": [
+        310,
+        518,
+        431,
+        529
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@sample.org",
+      "bbox": [
+        310,
+        561,
+        514,
+        575
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/15/2003",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "255 Pine Road, Lakewood, ZZ 56245",
+      "bbox": [
+        310,
+        647,
+        585,
+        660
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8621",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6009",
+      "bbox": [
+        310,
+        826,
+        416,
+        837
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-659628",
+      "bbox": [
+        310,
+        869,
+        424,
+        880
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "300 Birch Street, Greenville, ZZ 52648",
+      "bbox": [
+        310,
+        912,
+        600,
+        925
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@demo.net",
+      "bbox": [
+        309,
+        955,
+        496,
+        969
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        310,
+        998,
+        431,
+        1012
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

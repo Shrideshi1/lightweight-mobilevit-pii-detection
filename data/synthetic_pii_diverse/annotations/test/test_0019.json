@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0019",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.reed70@example.com",
+      "bbox": [
+        60,
+        215,
+        330,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-497347",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31795955",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/24/1963",
+      "bbox": [
+        60,
+        565,
+        163,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "262 Lake Street, Brookfield, ZZ 71181",
+      "bbox": [
+        450,
+        564,
+        787,
+        582
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        60,
+        740,
+        177,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

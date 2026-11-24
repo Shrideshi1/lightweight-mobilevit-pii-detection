@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0376",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/11/1974",
+      "bbox": [
+        60,
+        215,
+        164,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-12506548",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        450,
+        390,
+        572,
+        409
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins69@example.com",
+      "bbox": [
+        60,
+        565,
+        343,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "163 Lake Street, Riverton, ZZ 48334",
+      "bbox": [
+        450,
+        565,
+        790,
+        583
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-384558",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0377",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera90@example.com",
+      "bbox": [
+        90,
+        176,
+        348,
+        194
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        111,
+        303,
+        232,
+        321
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0192",
+      "bbox": [
+        82,
+        413,
+        195,
+        426
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-206120",
+      "bbox": [
+        74,
+        543,
+        208,
+        556
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33396003",
+      "bbox": [
+        83,
+        657,
+        268,
+        670
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/28/1982",
+      "bbox": [
+        104,
+        773,
+        194,
+        786
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "688 Lake Street, Oakridge, ZZ 34421",
+      "bbox": [
+        68,
+        894,
+        368,
+        912
+      ]
+    }
+  ],
+  "synthetic": true
+}

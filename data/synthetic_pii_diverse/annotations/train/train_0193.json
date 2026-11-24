@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0193",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "845 Pine Street, Brookfield, ZZ 67836",
+      "bbox": [
+        60,
+        214,
+        395,
+        232
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34254144",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed49@example.com",
+      "bbox": [
+        60,
+        390,
+        330,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0185",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/17/2002",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        450,
+        565,
+        567,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-224508",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

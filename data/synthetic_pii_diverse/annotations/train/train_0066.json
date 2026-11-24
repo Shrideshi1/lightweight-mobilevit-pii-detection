@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/05/1991",
+      "bbox": [
+        300,
+        181,
+        400,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes84@example.com",
+      "bbox": [
+        300,
+        280,
+        563,
+        300
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        300,
+        381,
+        425,
+        395
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673103",
+      "bbox": [
+        300,
+        481,
+        448,
+        495
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        300,
+        581,
+        414,
+        600
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55387550",
+      "bbox": [
+        300,
+        681,
+        503,
+        695
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "933 Willow Street, Brookfield, ZZ 10951",
+      "bbox": [
+        300,
+        780,
+        665,
+        799
+      ]
+    }
+  ],
+  "synthetic": true
+}

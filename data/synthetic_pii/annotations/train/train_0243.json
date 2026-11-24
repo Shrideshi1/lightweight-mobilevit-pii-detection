@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0243",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/22/2001",
+      "bbox": [
+        93,
+        157,
+        184,
+        170
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-767571",
+      "bbox": [
+        93,
+        321,
+        229,
+        335
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        93,
+        493,
+        221,
+        510
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21322873",
+      "bbox": [
+        93,
+        580,
+        281,
+        593
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster54@example.com",
+      "bbox": [
+        93,
+        670,
+        364,
+        688
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0016",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.carter23@example.com",
+      "bbox": [
+        55,
+        239,
+        336,
+        257
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "522 Birch Street, Riverton, ZZ 76133",
+      "bbox": [
+        55,
+        320,
+        444,
+        337
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/14/1991",
+      "bbox": [
+        55,
+        403,
+        163,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        55,
+        575,
+        185,
+        587
+      ]
+    }
+  ],
+  "synthetic": true
+}

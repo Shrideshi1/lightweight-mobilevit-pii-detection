@@ -1,0 +1,130 @@
+{
+  "image_id": "test_customer_contact_0008",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-2882",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/15/1978",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        260,
+        306,
+        350,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66248693",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "426 Cedar Lane, Franklin, ZZ 65420",
+      "bbox": [
+        260,
+        402,
+        530,
+        415
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.mitchell@sample.org",
+      "bbox": [
+        260,
+        450,
+        466,
+        464
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        260,
+        591,
+        350,
+        605
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker@demo.net",
+      "bbox": [
+        259,
+        639,
+        447,
+        653
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2366",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/20/1997",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "941 Willow Court, Fairview, ZZ 77317",
+      "bbox": [
+        260,
+        783,
+        541,
+        796
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-684292",
+      "bbox": [
+        260,
+        831,
+        374,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

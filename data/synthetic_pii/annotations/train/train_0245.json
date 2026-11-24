@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0245",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        90,
+        157,
+        234,
+        173
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/26/1972",
+      "bbox": [
+        91,
+        240,
+        206,
+        257
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87637757",
+      "bbox": [
+        91,
+        329,
+        320,
+        345
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster75@example.com",
+      "bbox": [
+        91,
+        499,
+        439,
+        521
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        91,
+        584,
+        252,
+        605
+      ]
+    }
+  ],
+  "synthetic": true
+}

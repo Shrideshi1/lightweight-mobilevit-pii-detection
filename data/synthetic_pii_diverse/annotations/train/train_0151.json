@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0151",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks19@example.com",
+      "bbox": [
+        60,
+        215,
+        351,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        450,
+        215,
+        582,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "449 Oak Street, Fairview, ZZ 88193",
+      "bbox": [
+        60,
+        390,
+        391,
+        408
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-876554",
+      "bbox": [
+        450,
+        391,
+        599,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47651866",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/26/1983",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

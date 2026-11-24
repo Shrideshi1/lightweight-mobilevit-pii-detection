@@ -1,0 +1,130 @@
+{
+  "image_id": "test_customer_contact_0013",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-764967",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks@demo.net",
+      "bbox": [
+        260,
+        258,
+        437,
+        271
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "41 Pine Road, Lakewood, ZZ 18884",
+      "bbox": [
+        260,
+        306,
+        525,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33226915",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        260,
+        402,
+        345,
+        416
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/2004",
+      "bbox": [
+        260,
+        513,
+        346,
+        525
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "164 Birch Street, Greenville, ZZ 11203",
+      "bbox": [
+        260,
+        561,
+        550,
+        574
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-845040",
+      "bbox": [
+        260,
+        609,
+        374,
+        620
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-39246778",
+      "bbox": [
+        260,
+        657,
+        381,
+        668
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        259,
+        705,
+        362,
+        719
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3266",
+      "bbox": [
+        260,
+        753,
+        366,
+        764
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@demo.net",
+      "bbox": [
+        260,
+        801,
+        442,
+        815
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

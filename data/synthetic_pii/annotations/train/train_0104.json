@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0104",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-825873",
+      "bbox": [
+        67,
+        158,
+        215,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84346277",
+      "bbox": [
+        67,
+        330,
+        270,
+        344
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        67,
+        416,
+        175,
+        436
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/20/1991",
+      "bbox": [
+        67,
+        583,
+        167,
+        597
+      ]
+    }
+  ],
+  "synthetic": true
+}

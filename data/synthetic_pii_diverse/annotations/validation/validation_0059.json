@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0059",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87523555",
+      "bbox": [
+        92,
+        180,
+        249,
+        191
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "713 Maple Street, Brookfield, ZZ 74054",
+      "bbox": [
+        72,
+        301,
+        348,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0159",
+      "bbox": [
+        81,
+        432,
+        177,
+        443
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-986140",
+      "bbox": [
+        79,
+        539,
+        193,
+        550
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.collins26@example.com",
+      "bbox": [
+        108,
+        665,
+        316,
+        681
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/23/1968",
+      "bbox": [
+        105,
+        789,
+        182,
+        800
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Collins",
+      "bbox": [
+        97,
+        906,
+        191,
+        918
+      ]
+    }
+  ],
+  "synthetic": true
+}

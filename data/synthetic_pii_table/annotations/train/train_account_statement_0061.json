@@ -1,0 +1,130 @@
+{
+  "image_id": "train_account_statement_0061",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/06/1985",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "170 Pine Road, Fairview, ZZ 54437",
+      "bbox": [
+        260,
+        258,
+        521,
+        271
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-34574540",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks@sample.org",
+      "bbox": [
+        260,
+        354,
+        455,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        260,
+        402,
+        369,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9393",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-714859",
+      "bbox": [
+        260,
+        498,
+        374,
+        509
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "872 Maple Drive, Riverton, ZZ 72055",
+      "bbox": [
+        260,
+        639,
+        539,
+        653
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/11/1990",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5695",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-813278",
+      "bbox": [
+        260,
+        783,
+        374,
+        794
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@example.com",
+      "bbox": [
+        260,
+        831,
+        480,
+        845
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

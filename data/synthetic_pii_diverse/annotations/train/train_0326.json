@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0326",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0139",
+      "bbox": [
+        73,
+        185,
+        198,
+        199
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "564 Birch Street, Fairview, ZZ 47559",
+      "bbox": [
+        100,
+        297,
+        425,
+        315
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-723222",
+      "bbox": [
+        100,
+        418,
+        241,
+        432
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks62@example.com",
+      "bbox": [
+        93,
+        547,
+        368,
+        566
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59107809",
+      "bbox": [
+        102,
+        665,
+        299,
+        679
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/02/1961",
+      "bbox": [
+        71,
+        797,
+        171,
+        812
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        108,
+        916,
+        227,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

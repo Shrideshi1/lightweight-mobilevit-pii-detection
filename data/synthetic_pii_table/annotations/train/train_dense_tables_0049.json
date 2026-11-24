@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0049",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-7960",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-76638956",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/17/1987",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "612 Birch Street, Fairview, ZZ 63011",
+      "bbox": [
+        310,
+        339,
+        585,
+        352
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        310,
+        382,
+        431,
+        396
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-356493",
+      "bbox": [
+        310,
+        518,
+        424,
+        529
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4409",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.collins@example.com",
+      "bbox": [
+        310,
+        604,
+        510,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22547330",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/14/1986",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "36 Oak Avenue, Brookfield, ZZ 38644",
+      "bbox": [
+        310,
+        733,
+        592,
+        746
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "889 Oak Avenue, Brookfield, ZZ 63328",
+      "bbox": [
+        310,
+        869,
+        601,
+        882
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23470634",
+      "bbox": [
+        310,
+        912,
+        431,
+        923
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/21/2001",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-585763",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

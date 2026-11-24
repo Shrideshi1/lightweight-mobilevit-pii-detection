@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0038",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/11/1995",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15325300",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        260,
+        306,
+        353,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8607",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-423557",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

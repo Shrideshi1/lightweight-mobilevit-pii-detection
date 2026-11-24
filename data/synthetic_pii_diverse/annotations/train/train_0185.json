@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0185",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-626575",
+      "bbox": [
+        82,
+        179,
+        216,
+        192
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0181",
+      "bbox": [
+        75,
+        298,
+        188,
+        311
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "899 Oak Street, Fairview, ZZ 84915",
+      "bbox": [
+        91,
+        418,
+        380,
+        435
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Reed",
+      "bbox": [
+        91,
+        541,
+        189,
+        559
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.reed31@example.com",
+      "bbox": [
+        104,
+        667,
+        337,
+        685
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/24/1985",
+      "bbox": [
+        69,
+        798,
+        160,
+        811
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77626897",
+      "bbox": [
+        104,
+        929,
+        289,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

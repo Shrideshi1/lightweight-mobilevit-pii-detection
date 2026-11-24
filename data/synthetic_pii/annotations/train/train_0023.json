@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter54@example.com",
+      "bbox": [
+        71,
+        156,
+        368,
+        177
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57307706",
+      "bbox": [
+        71,
+        336,
+        287,
+        351
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        71,
+        517,
+        201,
+        538
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/03/2004",
+      "bbox": [
+        71,
+        773,
+        181,
+        789
+      ]
+    }
+  ],
+  "synthetic": true
+}

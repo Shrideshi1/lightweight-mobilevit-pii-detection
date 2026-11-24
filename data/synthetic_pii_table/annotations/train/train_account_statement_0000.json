@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "320 Maple Drive, Franklin, ZZ 90725",
+      "bbox": [
+        260,
+        210,
+        534,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-18070364",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/18/2003",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed@sample.org",
+      "bbox": [
+        260,
+        354,
+        433,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673816",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

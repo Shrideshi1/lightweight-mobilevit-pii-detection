@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0055",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9487",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-73633498",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/17/1982",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "184 Maple Drive, Brookfield, ZZ 78415",
+      "bbox": [
+        260,
+        354,
+        551,
+        368
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@example.com",
+      "bbox": [
+        260,
+        402,
+        480,
+        416
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-572206",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

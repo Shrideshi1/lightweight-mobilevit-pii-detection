@@ -1,0 +1,130 @@
+{
+  "image_id": "train_dense_tables_0036",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "912 Birch Street, Franklin, ZZ 68470",
+      "bbox": [
+        310,
+        210,
+        583,
+        223
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-296963",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Brooks",
+      "bbox": [
+        310,
+        296,
+        398,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/24/1969",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-20876650",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@example.com",
+      "bbox": [
+        310,
+        425,
+        518,
+        439
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/07/1975",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "637 Pine Road, Franklin, ZZ 82975",
+      "bbox": [
+        310,
+        604,
+        568,
+        617
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.mitchell@example.com",
+      "bbox": [
+        309,
+        647,
+        539,
+        661
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-160044",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        310,
+        733,
+        410,
+        747
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30108971",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

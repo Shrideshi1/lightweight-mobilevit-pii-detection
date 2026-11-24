@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0066",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.reed70@example.com",
+      "bbox": [
+        300,
+        179,
+        555,
+        198
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "312 Elm Street, Brookfield, ZZ 49594",
+      "bbox": [
+        300,
+        279,
+        629,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-698310",
+      "bbox": [
+        300,
+        380,
+        441,
+        394
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/17/1964",
+      "bbox": [
+        300,
+        479,
+        400,
+        494
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85432326",
+      "bbox": [
+        300,
+        580,
+        497,
+        594
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        300,
+        680,
+        423,
+        694
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        300,
+        779,
+        404,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

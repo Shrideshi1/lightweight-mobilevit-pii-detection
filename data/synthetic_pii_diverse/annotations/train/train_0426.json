@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0426",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-63895727",
+      "bbox": [
+        300,
+        181,
+        522,
+        197
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "356 Cedar Street, Riverton, ZZ 10096",
+      "bbox": [
+        300,
+        280,
+        665,
+        301
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-339191",
+      "bbox": [
+        300,
+        381,
+        461,
+        397
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        300,
+        481,
+        436,
+        497
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks97@example.com",
+      "bbox": [
+        300,
+        580,
+        593,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        300,
+        680,
+        429,
+        697
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/25/1971",
+      "bbox": [
+        300,
+        781,
+        409,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

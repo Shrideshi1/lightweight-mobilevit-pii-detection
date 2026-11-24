@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0392",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        88,
+        179,
+        250,
+        203
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/14/1963",
+      "bbox": [
+        80,
+        303,
+        210,
+        322
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks77@example.com",
+      "bbox": [
+        110,
+        426,
+        471,
+        450
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28228062",
+      "bbox": [
+        90,
+        537,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "821 Oak Street, Oakridge, ZZ 13336",
+      "bbox": [
+        70,
+        671,
+        490,
+        695
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        82,
+        799,
+        244,
+        817
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-654605",
+      "bbox": [
+        69,
+        916,
+        253,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

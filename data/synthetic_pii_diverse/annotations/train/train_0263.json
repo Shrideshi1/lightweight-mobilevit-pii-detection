@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0263",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "714 Cedar Street, Oakridge, ZZ 27659",
+      "bbox": [
+        92,
+        182,
+        536,
+        206
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78366327",
+      "bbox": [
+        108,
+        301,
+        364,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/12/1977",
+      "bbox": [
+        93,
+        431,
+        223,
+        450
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        100,
+        559,
+        262,
+        577
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        104,
+        682,
+        254,
+        706
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes90@example.com",
+      "bbox": [
+        113,
+        797,
+        463,
+        821
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-878393",
+      "bbox": [
+        68,
+        914,
+        252,
+        932
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,398 @@
+{
+  "method": "Stratified paired document-level bootstrap",
+  "bootstrap_iterations": 10000,
+  "random_seed": 785,
+  "confidence_level": 0.95,
+  "interval_method": "Percentile",
+  "documents_per_model": 195,
+  "ground_truth_regions_per_model": 1455,
+  "stratification": {
+    "Original": 60,
+    "Diverse": 75,
+    "Table": 60
+  },
+  "baseline": "OCR+NER Optimized",
+  "paired_documents_verified": true,
+  "accuracy_reproduction_verified": true,
+  "multiple_comparison_adjustment": false,
+  "limitations": [
+    "Confidence intervals are conditional on the synthetic test dataset and trained model.",
+    "Documents are treated as independent within each dataset stratum.",
+    "Shared synthetic templates may introduce dependence between documents.",
+    "Latency was measured in one CPU runtime with one timed execution per configuration per document.",
+    "Intervals do not capture training-seed or hardware variability.",
+    "Intervals are pointwise and not adjusted for multiple comparisons."
+  ],
+  "model_confidence_intervals": [
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "Precision",
+      "Observed": 0.6932555123216602,
+      "CI_Lower": 0.6707004926203167,
+      "CI_Upper": 0.7172609696356387,
+      "Bootstrap_SE": 0.012023487427514638
+    },
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "Recall",
+      "Observed": 0.7347079037800688,
+      "CI_Lower": 0.6938218004840836,
+      "CI_Upper": 0.7738607544656225,
+      "Bootstrap_SE": 0.020157244537937113
+    },
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "F1",
+      "Observed": 0.7133800467133801,
+      "CI_Lower": 0.689033702715225,
+      "CI_Upper": 0.7373904314207511,
+      "Bootstrap_SE": 0.01226457383752738
+    },
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "F2",
+      "Observed": 0.7260255365389839,
+      "CI_Lower": 0.6929531981935914,
+      "CI_Upper": 0.7577763290773273,
+      "Bootstrap_SE": 0.016385169226357587
+    },
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "Miss_Rate",
+      "Observed": 0.2652920962199313,
+      "CI_Lower": 0.2261392455343775,
+      "CI_Upper": 0.3061781995159164,
+      "Bootstrap_SE": 0.020157244537937113
+    },
+    {
+      "Model": "OCR+NER Original",
+      "Metric": "Mean_Latency_ms",
+      "Observed": 598.8050539230769,
+      "CI_Lower": 571.6326071615387,
+      "CI_Upper": 627.3858236443591,
+      "Bootstrap_SE": 14.135356308480956
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "Precision",
+      "Observed": 0.7658536585365854,
+      "CI_Lower": 0.7495406944026236,
+      "CI_Upper": 0.7828255972949778,
+      "Bootstrap_SE": 0.008442942582474484
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "Recall",
+      "Observed": 0.8632302405498282,
+      "CI_Lower": 0.8451354508415809,
+      "CI_Upper": 0.8816987334922259,
+      "Bootstrap_SE": 0.009384577206264703
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "F1",
+      "Observed": 0.8116316639741519,
+      "CI_Lower": 0.7955404716120039,
+      "CI_Upper": 0.8280684867972502,
+      "Bootstrap_SE": 0.00822529936892234
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "F2",
+      "Observed": 0.8418230563002681,
+      "CI_Lower": 0.8249996705324195,
+      "CI_Upper": 0.8591722881570596,
+      "Bootstrap_SE": 0.008709654251864525
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "Miss_Rate",
+      "Observed": 0.13676975945017184,
+      "CI_Lower": 0.1183012665077741,
+      "CI_Upper": 0.15486454915841902,
+      "Bootstrap_SE": 0.009384577206264703
+    },
+    {
+      "Model": "OCR+NER Optimized",
+      "Metric": "Mean_Latency_ms",
+      "Observed": 703.4884190307693,
+      "CI_Lower": 668.0042997188461,
+      "CI_Upper": 748.9245102967958,
+      "Bootstrap_SE": 20.901431854755504
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "Precision",
+      "Observed": 0.7833935018050542,
+      "CI_Lower": 0.7669537942672031,
+      "CI_Upper": 0.7997535805526723,
+      "Bootstrap_SE": 0.008426774358155049
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "Recall",
+      "Observed": 0.8948453608247423,
+      "CI_Lower": 0.8766633069103286,
+      "CI_Upper": 0.9121255543648034,
+      "Bootstrap_SE": 0.008962581674952307
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "F1",
+      "Observed": 0.8354186717998076,
+      "CI_Lower": 0.8225493779728021,
+      "CI_Upper": 0.8476438627119339,
+      "Bootstrap_SE": 0.006465034053895675
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "F2",
+      "Observed": 0.8700882117080995,
+      "CI_Lower": 0.8554260866388154,
+      "CI_Upper": 0.883934781995631,
+      "Bootstrap_SE": 0.007278645590448675
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "Miss_Rate",
+      "Observed": 0.10515463917525773,
+      "CI_Lower": 0.08787444563519661,
+      "CI_Upper": 0.12333669308967135,
+      "Bootstrap_SE": 0.008962581674952307
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Metric": "Mean_Latency_ms",
+      "Observed": 384.05003647179484,
+      "CI_Lower": 376.19618673076894,
+      "CI_Upper": 394.72789175679486,
+      "Bootstrap_SE": 4.815717291721159
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "Precision",
+      "Observed": 0.7175654030966364,
+      "CI_Lower": 0.7012985335078359,
+      "CI_Upper": 0.7340199375673566,
+      "Bootstrap_SE": 0.008435686207990276
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "Recall",
+      "Observed": 0.9237113402061856,
+      "CI_Lower": 0.9090305333848552,
+      "CI_Upper": 0.9375010843164469,
+      "Bootstrap_SE": 0.007263907788695313
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "F1",
+      "Observed": 0.8076923076923077,
+      "CI_Lower": 0.7955495374760954,
+      "CI_Upper": 0.8195152668200156,
+      "Bootstrap_SE": 0.00608958683133696
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "F2",
+      "Observed": 0.8735213830755232,
+      "CI_Lower": 0.8619324493196334,
+      "CI_Upper": 0.8847167766957369,
+      "Bootstrap_SE": 0.005829740721825743
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "Miss_Rate",
+      "Observed": 0.07628865979381444,
+      "CI_Lower": 0.06249891568355309,
+      "CI_Upper": 0.09096946661514478,
+      "Bootstrap_SE": 0.007263907788695312
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Metric": "Mean_Latency_ms",
+      "Observed": 382.93095083076923,
+      "CI_Lower": 375.0949874830772,
+      "CI_Upper": 394.1177902973079,
+      "Bootstrap_SE": 4.9647447238052065
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Precision_Difference_pp",
+      "Observed": 1.7539843268468802,
+      "CI_Lower": -0.8919338200721607,
+      "CI_Upper": 4.336787673720821,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": false,
+      "Interpretation": "Inconclusive"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Recall_Difference_pp",
+      "Observed": 3.161512027491409,
+      "CI_Lower": 1.099637475926132,
+      "CI_Upper": 5.216197666437883,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "F1_Difference_pp",
+      "Observed": 2.378700782565568,
+      "CI_Lower": 0.2497656975275237,
+      "CI_Upper": 4.4324042990165715,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "F2_Difference_pp",
+      "Observed": 2.8265155407831366,
+      "CI_Lower": 0.8594040855561184,
+      "CI_Upper": 4.7551799937853385,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "FN_Reduction",
+      "Observed": 46.0,
+      "CI_Lower": 16.0,
+      "CI_Upper": 76.02499999999964,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Latency_Reduction_ms",
+      "Observed": 319.4383825589744,
+      "CI_Lower": 288.6440256501287,
+      "CI_Upper": 356.77987164743655,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Latency_Reduction_Percent",
+      "Observed": 45.40776705309242,
+      "CI_Lower": 43.16042049399548,
+      "CI_Upper": 47.73040648140584,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "CPU_Speedup",
+      "Observed": 1.831762406517658,
+      "CI_Lower": 1.759337434746673,
+      "CI_Upper": 1.9131581722894353,
+      "Null_Value": 1.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Precision_Difference_pp",
+      "Observed": -4.828825543994897,
+      "CI_Lower": -7.389541422556178,
+      "CI_Upper": -2.2954972303435506,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Negative difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Recall_Difference_pp",
+      "Observed": 6.0481099656357395,
+      "CI_Lower": 4.095471261720592,
+      "CI_Upper": 8.016175110247694,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "F1_Difference_pp",
+      "Observed": -0.3939356281844164,
+      "CI_Lower": -2.4985658971841906,
+      "CI_Upper": 1.6807619413533543,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": false,
+      "Interpretation": "Inconclusive"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "F2_Difference_pp",
+      "Observed": 3.169832677525508,
+      "CI_Lower": 1.2536294839441091,
+      "CI_Upper": 5.0761001418733285,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "FN_Reduction",
+      "Observed": 88.0,
+      "CI_Lower": 59.0,
+      "CI_Upper": 118.0,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Latency_Reduction_ms",
+      "Observed": 320.5574682,
+      "CI_Lower": 290.82535526538527,
+      "CI_Upper": 356.71256535923084,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "Latency_Reduction_Percent",
+      "Observed": 45.566843679054145,
+      "CI_Lower": 43.441123904345524,
+      "CI_Upper": 47.726862954413384,
+      "Null_Value": 0.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Baseline": "OCR+NER Optimized",
+      "Metric": "CPU_Speedup",
+      "Observed": 1.8371155883444525,
+      "CI_Lower": 1.7680690796841325,
+      "CI_Upper": 1.9130284818159133,
+      "Null_Value": 1.0,
+      "CI_Excludes_Null": true,
+      "Interpretation": "Positive difference"
+    }
+  ]
+}

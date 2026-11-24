@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0319",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins28@example.com",
+      "bbox": [
+        60,
+        215,
+        344,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        450,
+        215,
+        575,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0100",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "575 Maple Street, Oakridge, ZZ 30350",
+      "bbox": [
+        450,
+        389,
+        774,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-760873",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/02/1998",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-82135276",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

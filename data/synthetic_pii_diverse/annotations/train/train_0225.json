@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0225",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        300,
+        180,
+        402,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/1989",
+      "bbox": [
+        300,
+        280,
+        382,
+        292
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker64@example.com",
+      "bbox": [
+        300,
+        380,
+        516,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "185 Lake Street, Riverton, ZZ 18329",
+      "bbox": [
+        300,
+        480,
+        566,
+        495
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        300,
+        580,
+        391,
+        592
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-430175",
+      "bbox": [
+        300,
+        680,
+        421,
+        692
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90767451",
+      "bbox": [
+        300,
+        780,
+        466,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

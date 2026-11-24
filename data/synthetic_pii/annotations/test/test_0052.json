@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0052",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        61,
+        156,
+        198,
+        178
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster20@example.com",
+      "bbox": [
+        61,
+        325,
+        370,
+        347
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-712691",
+      "bbox": [
+        61,
+        415,
+        223,
+        431
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        60,
+        494,
+        204,
+        510
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/02/1987",
+      "bbox": [
+        61,
+        577,
+        177,
+        594
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "547 Birch Street, Brookfield, ZZ 17234",
+      "bbox": [
+        61,
+        661,
+        452,
+        681
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27158235",
+      "bbox": [
+        61,
+        748,
+        287,
+        764
+      ]
+    }
+  ],
+  "synthetic": true
+}

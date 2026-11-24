@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_colored_forms_0006",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-6667",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "339 Maple Drive, Brookfield, ZZ 44372",
+      "bbox": [
+        60,
+        313,
+        351,
+        327
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Mitchell",
+      "bbox": [
+        60,
+        389,
+        162,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-331662",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes@example.com",
+      "bbox": [
+        60,
+        541,
+        261,
+        555
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

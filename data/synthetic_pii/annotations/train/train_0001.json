@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0001",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0111",
+      "bbox": [
+        70,
+        157,
+        194,
+        173
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins92@example.com",
+      "bbox": [
+        70,
+        243,
+        407,
+        261
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/06/1968",
+      "bbox": [
+        70,
+        334,
+        180,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-702977",
+      "bbox": [
+        70,
+        422,
+        226,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        70,
+        591,
+        247,
+        609
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "211 Elm Street, Fairview, ZZ 99310",
+      "bbox": [
+        70,
+        760,
+        443,
+        778
+      ]
+    }
+  ],
+  "synthetic": true
+}

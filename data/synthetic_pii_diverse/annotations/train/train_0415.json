@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0415",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-261887",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50698926",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0158",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.rivera87@example.com",
+      "bbox": [
+        450,
+        390,
+        715,
+        409
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Rivera",
+      "bbox": [
+        60,
+        565,
+        174,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "693 Elm Street, Riverton, ZZ 38710",
+      "bbox": [
+        450,
+        565,
+        780,
+        583
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/17/1997",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0027",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "543 Willow Street, Oakridge, ZZ 21516",
+      "bbox": [
+        74,
+        154,
+        496,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47461542",
+      "bbox": [
+        74,
+        234,
+        268,
+        247
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes32@example.com",
+      "bbox": [
+        74,
+        409,
+        371,
+        427
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-665468",
+      "bbox": [
+        74,
+        500,
+        222,
+        513
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        74,
+        588,
+        211,
+        601
+      ]
+    }
+  ],
+  "synthetic": true
+}

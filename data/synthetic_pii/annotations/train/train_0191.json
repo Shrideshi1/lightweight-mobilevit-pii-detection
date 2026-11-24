@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0191",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        64,
+        157,
+        161,
+        177
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/28/1960",
+      "bbox": [
+        65,
+        331,
+        165,
+        345
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96874278",
+      "bbox": [
+        65,
+        414,
+        259,
+        428
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        65,
+        505,
+        190,
+        519
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "914 Elm Street, Brookfield, ZZ 89750",
+      "bbox": [
+        65,
+        680,
+        394,
+        700
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed85@example.com",
+      "bbox": [
+        65,
+        765,
+        306,
+        785
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-373243",
+      "bbox": [
+        65,
+        854,
+        207,
+        869
+      ]
+    }
+  ],
+  "synthetic": true
+}

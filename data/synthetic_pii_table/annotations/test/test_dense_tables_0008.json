@@ -1,0 +1,160 @@
+{
+  "image_id": "test_dense_tables_0008",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Cameron Reed",
+      "bbox": [
+        310,
+        210,
+        421,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed@demo.net",
+      "bbox": [
+        310,
+        253,
+        466,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-53945546",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "255 Pine Road, Riverton, ZZ 98485",
+      "bbox": [
+        310,
+        339,
+        573,
+        352
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/15/1980",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-668970",
+      "bbox": [
+        310,
+        425,
+        424,
+        436
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7237",
+      "bbox": [
+        310,
+        468,
+        416,
+        479
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5900",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36275845",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks@example.com",
+      "bbox": [
+        310,
+        690,
+        523,
+        704
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-603476",
+      "bbox": [
+        310,
+        733,
+        424,
+        744
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "789 Birch Street, Brookfield, ZZ 44566",
+      "bbox": [
+        310,
+        776,
+        599,
+        789
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7849",
+      "bbox": [
+        310,
+        912,
+        416,
+        923
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/27/1977",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "738 Birch Street, Brookfield, ZZ 94038",
+      "bbox": [
+        310,
+        998,
+        599,
+        1011
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

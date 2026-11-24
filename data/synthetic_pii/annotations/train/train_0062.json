@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0062",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0196",
+      "bbox": [
+        87,
+        239,
+        201,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        88,
+        322,
+        210,
+        335
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker86@example.com",
+      "bbox": [
+        86,
+        411,
+        355,
+        428
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-20926449",
+      "bbox": [
+        88,
+        580,
+        266,
+        592
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "366 Lake Street, Riverton, ZZ 53442",
+      "bbox": [
+        88,
+        663,
+        390,
+        679
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-300779",
+      "bbox": [
+        88,
+        839,
+        215,
+        851
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/21/1980",
+      "bbox": [
+        88,
+        928,
+        178,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

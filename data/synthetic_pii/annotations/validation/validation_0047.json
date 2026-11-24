@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0047",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks87@example.com",
+      "bbox": [
+        55,
+        156,
+        318,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-751548",
+      "bbox": [
+        55,
+        243,
+        182,
+        255
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97229855",
+      "bbox": [
+        55,
+        417,
+        234,
+        429
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/27/1965",
+      "bbox": [
+        55,
+        578,
+        146,
+        591
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        54,
+        664,
+        172,
+        681
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        54,
+        745,
+        168,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

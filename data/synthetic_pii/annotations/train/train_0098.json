@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0098",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.reed47@example.com",
+      "bbox": [
+        74,
+        153,
+        333,
+        171
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/1975",
+      "bbox": [
+        74,
+        233,
+        182,
+        246
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "755 Birch Street, Fairview, ZZ 30154",
+      "bbox": [
+        74,
+        324,
+        463,
+        341
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        74,
+        414,
+        204,
+        426
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        74,
+        674,
+        182,
+        691
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-19412578",
+      "bbox": [
+        74,
+        848,
+        258,
+        860
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-689846",
+      "bbox": [
+        74,
+        929,
+        214,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

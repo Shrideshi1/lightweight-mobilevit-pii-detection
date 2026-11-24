@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0037",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8069",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        60,
+        313,
+        152,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13301222",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/08/1964",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "899 Maple Drive, Lakewood, ZZ 88495",
+      "bbox": [
+        60,
+        541,
+        350,
+        555
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-227278",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-624390",
+      "bbox": [
+        60,
+        786,
+        174,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84401705",
+      "bbox": [
+        60,
+        862,
+        181,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@example.com",
+      "bbox": [
+        60,
+        938,
+        269,
+        952
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        60,
+        1014,
+        177,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

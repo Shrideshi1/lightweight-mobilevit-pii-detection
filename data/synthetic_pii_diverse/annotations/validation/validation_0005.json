@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88786293",
+      "bbox": [
+        69,
+        179,
+        295,
+        195
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/16/1998",
+      "bbox": [
+        76,
+        306,
+        189,
+        323
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes90@example.com",
+      "bbox": [
+        65,
+        429,
+        373,
+        451
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        78,
+        543,
+        208,
+        564
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-394481",
+      "bbox": [
+        105,
+        666,
+        267,
+        682
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "204 Birch Street, Oakridge, ZZ 79448",
+      "bbox": [
+        67,
+        782,
+        449,
+        804
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        115,
+        903,
+        258,
+        919
+      ]
+    }
+  ],
+  "synthetic": true
+}

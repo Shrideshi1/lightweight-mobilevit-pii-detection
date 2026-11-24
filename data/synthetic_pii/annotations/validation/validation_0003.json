@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0003",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "849 Willow Street, Oakridge, ZZ 53602",
+      "bbox": [
+        56,
+        154,
+        478,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        56,
+        499,
+        193,
+        512
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-89250303",
+      "bbox": [
+        56,
+        580,
+        250,
+        593
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.collins63@example.com",
+      "bbox": [
+        56,
+        668,
+        375,
+        686
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-391981",
+      "bbox": [
+        56,
+        758,
+        204,
+        771
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/1999",
+      "bbox": [
+        56,
+        920,
+        170,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

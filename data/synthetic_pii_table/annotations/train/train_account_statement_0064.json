@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0064",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-434851",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Bennett",
+      "bbox": [
+        259,
+        258,
+        366,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50765435",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "65 Pine Road, Lakewood, ZZ 18357",
+      "bbox": [
+        260,
+        354,
+        525,
+        367
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1104",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        259,
+        450,
+        453,
+        464
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-74718380",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Reed",
+      "bbox": [
+        260,
+        639,
+        335,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/17/1963",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4804",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

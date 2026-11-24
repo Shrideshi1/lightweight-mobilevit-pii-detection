@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0132",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-524016",
+      "bbox": [
+        56,
+        156,
+        176,
+        168
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        56,
+        241,
+        162,
+        253
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "387 Elm Street, Fairview, ZZ 60055",
+      "bbox": [
+        56,
+        404,
+        322,
+        418
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan59@example.com",
+      "bbox": [
+        56,
+        570,
+        298,
+        586
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55091396",
+      "bbox": [
+        56,
+        657,
+        223,
+        669
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        56,
+        741,
+        167,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

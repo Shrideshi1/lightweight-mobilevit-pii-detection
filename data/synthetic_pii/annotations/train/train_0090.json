@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0090",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        74,
+        335,
+        232,
+        350
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-860115",
+      "bbox": [
+        74,
+        509,
+        246,
+        523
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter87@example.com",
+      "bbox": [
+        74,
+        686,
+        417,
+        707
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/08/1967",
+      "bbox": [
+        74,
+        769,
+        206,
+        785
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-16146056",
+      "bbox": [
+        74,
+        862,
+        298,
+        876
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0279",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-852615",
+      "bbox": [
+        76,
+        157,
+        191,
+        169
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "166 Birch Street, Oakridge, ZZ 70398",
+      "bbox": [
+        76,
+        236,
+        349,
+        252
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        76,
+        662,
+        172,
+        673
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/06/1984",
+      "bbox": [
+        76,
+        746,
+        154,
+        757
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker27@example.com",
+      "bbox": [
+        76,
+        832,
+        301,
+        848
+      ]
+    }
+  ],
+  "synthetic": true
+}

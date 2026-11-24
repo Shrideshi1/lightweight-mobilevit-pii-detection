@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0197",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-72355550",
+      "bbox": [
+        76,
+        187,
+        316,
+        204
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-922035",
+      "bbox": [
+        104,
+        303,
+        279,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/24/1994",
+      "bbox": [
+        71,
+        419,
+        189,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes57@example.com",
+      "bbox": [
+        90,
+        546,
+        401,
+        570
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        111,
+        677,
+        258,
+        694
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        113,
+        803,
+        248,
+        826
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "143 Pine Street, Brookfield, ZZ 50930",
+      "bbox": [
+        102,
+        923,
+        503,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

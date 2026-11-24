@@ -1,0 +1,150 @@
+{
+  "image_id": "train_account_statement_0031",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "210 Pine Road, Riverton, ZZ 42840",
+      "bbox": [
+        260,
+        210,
+        523,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/15/1973",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37056335",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-239749",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@example.com",
+      "bbox": [
+        259,
+        402,
+        480,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6295",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        260,
+        498,
+        369,
+        512
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96054613",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Mitchell",
+      "bbox": [
+        260,
+        687,
+        391,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/12/1963",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "767 Maple Drive, Riverton, ZZ 25496",
+      "bbox": [
+        260,
+        783,
+        539,
+        797
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@example.com",
+      "bbox": [
+        259,
+        831,
+        482,
+        845
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7837",
+      "bbox": [
+        260,
+        879,
+        366,
+        890
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-858481",
+      "bbox": [
+        260,
+        927,
+        374,
+        938
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

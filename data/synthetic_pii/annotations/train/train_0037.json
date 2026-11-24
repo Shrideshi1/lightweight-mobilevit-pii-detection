@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0037",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan94@example.com",
+      "bbox": [
+        63,
+        235,
+        336,
+        253
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/23/1961",
+      "bbox": [
+        63,
+        323,
+        157,
+        337
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        63,
+        402,
+        182,
+        420
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91143269",
+      "bbox": [
+        63,
+        492,
+        250,
+        505
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0111",
+      "bbox": [
+        62,
+        756,
+        178,
+        769
+      ]
+    }
+  ],
+  "synthetic": true
+}

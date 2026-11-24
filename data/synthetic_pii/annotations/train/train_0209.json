@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0209",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26137861",
+      "bbox": [
+        77,
+        157,
+        271,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed27@example.com",
+      "bbox": [
+        77,
+        238,
+        317,
+        257
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        77,
+        317,
+        177,
+        336
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-402549",
+      "bbox": [
+        77,
+        401,
+        218,
+        415
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0113",
+      "bbox": [
+        77,
+        484,
+        195,
+        498
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "859 Birch Street, Oakridge, ZZ 22861",
+      "bbox": [
+        77,
+        732,
+        397,
+        751
+      ]
+    }
+  ],
+  "synthetic": true
+}

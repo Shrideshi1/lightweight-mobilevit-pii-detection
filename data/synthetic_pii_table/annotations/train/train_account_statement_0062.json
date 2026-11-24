@@ -1,0 +1,140 @@
+{
+  "image_id": "train_account_statement_0062",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/24/1989",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91891940",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-364180",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "841 Willow Court, Riverton, ZZ 49964",
+      "bbox": [
+        260,
+        354,
+        543,
+        367
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8490",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        260,
+        450,
+        370,
+        464
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes@sample.org",
+      "bbox": [
+        259,
+        498,
+        456,
+        512
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        260,
+        639,
+        355,
+        650
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins@demo.net",
+      "bbox": [
+        260,
+        687,
+        441,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "19 Oak Avenue, Lakewood, ZZ 67839",
+      "bbox": [
+        260,
+        735,
+        541,
+        748
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1537",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/09/1971",
+      "bbox": [
+        260,
+        831,
+        346,
+        843
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-289962",
+      "bbox": [
+        260,
+        879,
+        374,
+        890
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

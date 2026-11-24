@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0046",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-17953403",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/26/1971",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2510",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-977448",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "508 Cedar Lane, Lakewood, ZZ 46887",
+      "bbox": [
+        260,
+        402,
+        546,
+        415
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-568857",
+      "bbox": [
+        260,
+        513,
+        374,
+        524
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "415 Maple Drive, Riverton, ZZ 85744",
+      "bbox": [
+        260,
+        561,
+        539,
+        575
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-74796975",
+      "bbox": [
+        260,
+        609,
+        381,
+        620
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.turner@demo.net",
+      "bbox": [
+        260,
+        657,
+        429,
+        670
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        705,
+        377,
+        719
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9205",
+      "bbox": [
+        260,
+        753,
+        366,
+        764
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0174",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-603243",
+      "bbox": [
+        300,
+        180,
+        455,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        300,
+        279,
+        439,
+        300
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        300,
+        380,
+        437,
+        395
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96333108",
+      "bbox": [
+        300,
+        480,
+        516,
+        495
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "273 Birch Street, Fairview, ZZ 43639",
+      "bbox": [
+        300,
+        579,
+        657,
+        598
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan27@example.com",
+      "bbox": [
+        300,
+        679,
+        612,
+        700
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/1976",
+      "bbox": [
+        300,
+        779,
+        410,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

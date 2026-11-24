@@ -1,0 +1,150 @@
+{
+  "image_id": "train_customer_contact_0042",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/13/1980",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79073423",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-639281",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1773",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed@demo.net",
+      "bbox": [
+        260,
+        402,
+        416,
+        416
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        260,
+        450,
+        350,
+        464
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9952",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-674399",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@example.com",
+      "bbox": [
+        260,
+        687,
+        495,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        735,
+        377,
+        749
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-424873",
+      "bbox": [
+        260,
+        846,
+        374,
+        857
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80296407",
+      "bbox": [
+        260,
+        894,
+        381,
+        905
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        260,
+        942,
+        350,
+        956
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@demo.net",
+      "bbox": [
+        260,
+        990,
+        440,
+        1004
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

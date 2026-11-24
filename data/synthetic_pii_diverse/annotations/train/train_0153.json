@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0153",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "118 Cedar Street, Fairview, ZZ 64090",
+      "bbox": [
+        300,
+        179,
+        678,
+        198
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        300,
+        279,
+        414,
+        295
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88732997",
+      "bbox": [
+        300,
+        380,
+        518,
+        395
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/25/1989",
+      "bbox": [
+        300,
+        479,
+        410,
+        495
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed97@example.com",
+      "bbox": [
+        300,
+        579,
+        588,
+        600
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-945030",
+      "bbox": [
+        300,
+        680,
+        455,
+        695
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        300,
+        780,
+        437,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

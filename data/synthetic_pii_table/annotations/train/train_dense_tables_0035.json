@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "545 Pine Road, Lakewood, ZZ 21903",
+      "bbox": [
+        310,
+        210,
+        585,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6176",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@sample.org",
+      "bbox": [
+        310,
+        296,
+        522,
+        310
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-325606",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/1995",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/08/1961",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35658670",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1784",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Mitchell",
+      "bbox": [
+        310,
+        647,
+        410,
+        661
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "253 Maple Drive, Lakewood, ZZ 11093",
+      "bbox": [
+        310,
+        690,
+        600,
+        704
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-481514",
+      "bbox": [
+        310,
+        733,
+        424,
+        744
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

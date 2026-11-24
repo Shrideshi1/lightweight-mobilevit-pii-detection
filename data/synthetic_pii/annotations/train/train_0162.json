@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0162",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-718895",
+      "bbox": [
+        75,
+        156,
+        197,
+        170
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.foster94@example.com",
+      "bbox": [
+        75,
+        583,
+        303,
+        600
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        75,
+        674,
+        183,
+        687
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "873 Cedar Street, Oakridge, ZZ 56962",
+      "bbox": [
+        75,
+        763,
+        369,
+        780
+      ]
+    }
+  ],
+  "synthetic": true
+}

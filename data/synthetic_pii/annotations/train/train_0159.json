@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0159",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/27/1971",
+      "bbox": [
+        87,
+        157,
+        192,
+        172
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        87,
+        415,
+        212,
+        433
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67159285",
+      "bbox": [
+        87,
+        501,
+        295,
+        515
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes60@example.com",
+      "bbox": [
+        87,
+        590,
+        382,
+        609
+      ]
+    }
+  ],
+  "synthetic": true
+}

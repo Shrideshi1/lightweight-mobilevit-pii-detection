@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0289",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0190",
+      "bbox": [
+        56,
+        157,
+        168,
+        169
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-777813",
+      "bbox": [
+        56,
+        418,
+        183,
+        430
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "720 Willow Street, Riverton, ZZ 72690",
+      "bbox": [
+        56,
+        508,
+        374,
+        524
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster90@example.com",
+      "bbox": [
+        55,
+        599,
+        318,
+        616
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/15/1984",
+      "bbox": [
+        56,
+        683,
+        146,
+        696
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        56,
+        849,
+        176,
+        862
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31789645",
+      "bbox": [
+        56,
+        931,
+        234,
+        943
+      ]
+    }
+  ],
+  "synthetic": true
+}

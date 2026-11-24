@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0025",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "515 Cedar Street, Brookfield, ZZ 37923",
+      "bbox": [
+        86,
+        157,
+        450,
+        178
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/13/1999",
+      "bbox": [
+        86,
+        244,
+        191,
+        259
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Brooks",
+      "bbox": [
+        86,
+        502,
+        214,
+        523
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15838473",
+      "bbox": [
+        86,
+        594,
+        289,
+        609
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.brooks35@example.com",
+      "bbox": [
+        86,
+        682,
+        371,
+        703
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0114",
+      "bbox": [
+        86,
+        767,
+        215,
+        782
+      ]
+    }
+  ],
+  "synthetic": true
+}

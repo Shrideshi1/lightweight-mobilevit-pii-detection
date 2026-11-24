@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0138",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87466500",
+      "bbox": [
+        76,
+        156,
+        290,
+        170
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1974",
+      "bbox": [
+        76,
+        244,
+        202,
+        259
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-984764",
+      "bbox": [
+        76,
+        415,
+        240,
+        429
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "821 Lake Street, Riverton, ZZ 35672",
+      "bbox": [
+        76,
+        664,
+        518,
+        683
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0289",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins94@example.com",
+      "bbox": [
+        450,
+        215,
+        721,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-195670",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "664 Elm Street, Brookfield, ZZ 97681",
+      "bbox": [
+        450,
+        389,
+        779,
+        407
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/17/1965",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        450,
+        565,
+        566,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-58524816",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

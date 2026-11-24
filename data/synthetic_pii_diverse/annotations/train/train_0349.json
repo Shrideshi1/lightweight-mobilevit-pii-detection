@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0349",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/11/1963",
+      "bbox": [
+        60,
+        215,
+        163,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker28@example.com",
+      "bbox": [
+        450,
+        215,
+        722,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        60,
+        390,
+        174,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-679564",
+      "bbox": [
+        450,
+        391,
+        599,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "930 Willow Street, Riverton, ZZ 71286",
+      "bbox": [
+        60,
+        564,
+        398,
+        582
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73001825",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

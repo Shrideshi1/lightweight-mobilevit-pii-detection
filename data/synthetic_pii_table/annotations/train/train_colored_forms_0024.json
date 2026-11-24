@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-14789871",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-432620",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2452",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "551 Cedar Lane, Franklin, ZZ 15036",
+      "bbox": [
+        60,
+        465,
+        330,
+        478
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

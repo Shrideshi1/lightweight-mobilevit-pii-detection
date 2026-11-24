@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0072",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37453595",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-728082",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        60,
+        389,
+        299,
+        403
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        465,
+        164,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/08/1968",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "319 Cedar Lane, Fairview, ZZ 45543",
+      "bbox": [
+        60,
+        617,
+        332,
+        630
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

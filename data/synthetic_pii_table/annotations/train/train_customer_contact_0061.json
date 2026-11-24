@@ -1,0 +1,120 @@
+{
+  "image_id": "train_customer_contact_0061",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/20/1979",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        260,
+        258,
+        357,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@sample.org",
+      "bbox": [
+        260,
+        306,
+        487,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68262980",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6716",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-467323",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-357570",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-29374469",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        260,
+        687,
+        350,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes@demo.net",
+      "bbox": [
+        260,
+        735,
+        436,
+        749
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "27 Cedar Lane, Brookfield, ZZ 18279",
+      "bbox": [
+        260,
+        783,
+        537,
+        796
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

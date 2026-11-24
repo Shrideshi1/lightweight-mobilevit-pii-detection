@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0166",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        69,
+        157,
+        235,
+        172
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-170134",
+      "bbox": [
+        69,
+        245,
+        248,
+        260
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15034188",
+      "bbox": [
+        69,
+        415,
+        304,
+        430
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan35@example.com",
+      "bbox": [
+        69,
+        743,
+        442,
+        765
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Elm Street, Fairview, ZZ 27286",
+      "bbox": [
+        69,
+        825,
+        538,
+        846
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1967",
+      "bbox": [
+        69,
+        914,
+        207,
+        931
+      ]
+    }
+  ],
+  "synthetic": true
+}

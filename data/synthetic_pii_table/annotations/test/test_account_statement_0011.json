@@ -1,0 +1,100 @@
+{
+  "image_id": "test_account_statement_0011",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94779515",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/27/1993",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6401",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-328139",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Collins",
+      "bbox": [
+        260,
+        402,
+        382,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Reed",
+      "bbox": [
+        260,
+        543,
+        371,
+        554
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/21/1988",
+      "bbox": [
+        260,
+        591,
+        346,
+        603
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-98946174",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "739 Maple Drive, Lakewood, ZZ 40147",
+      "bbox": [
+        260,
+        687,
+        550,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

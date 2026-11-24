@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0213",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera82@example.com",
+      "bbox": [
+        300,
+        180,
+        532,
+        196
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/02/1969",
+      "bbox": [
+        300,
+        280,
+        382,
+        292
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "503 Cedar Street, Brookfield, ZZ 70909",
+      "bbox": [
+        300,
+        380,
+        588,
+        395
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-346715",
+      "bbox": [
+        300,
+        480,
+        421,
+        492
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        300,
+        580,
+        402,
+        592
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25851021",
+      "bbox": [
+        300,
+        680,
+        466,
+        692
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        300,
+        780,
+        409,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

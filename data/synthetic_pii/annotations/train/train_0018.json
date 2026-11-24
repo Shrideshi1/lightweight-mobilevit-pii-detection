@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0018",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13370615",
+      "bbox": [
+        86,
+        239,
+        290,
+        252
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/17/1969",
+      "bbox": [
+        86,
+        489,
+        206,
+        504
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "333 Oak Street, Fairview, ZZ 17847",
+      "bbox": [
+        86,
+        576,
+        495,
+        594
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.carter29@example.com",
+      "bbox": [
+        85,
+        655,
+        410,
+        674
+      ]
+    }
+  ],
+  "synthetic": true
+}

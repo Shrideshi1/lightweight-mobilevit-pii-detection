@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0063",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5004",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        309,
+        253,
+        414,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-58506161",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1987",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        310,
+        475,
+        408,
+        489
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "180 Willow Court, Franklin, ZZ 81389",
+      "bbox": [
+        310,
+        518,
+        589,
+        531
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-183023",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38879563",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@sample.org",
+      "bbox": [
+        310,
+        647,
+        504,
+        661
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5653",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@sample.org",
+      "bbox": [
+        310,
+        826,
+        530,
+        840
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66929788",
+      "bbox": [
+        310,
+        869,
+        431,
+        880
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "96 Birch Street, Greenville, ZZ 58535",
+      "bbox": [
+        310,
+        912,
+        590,
+        925
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-169853",
+      "bbox": [
+        310,
+        955,
+        424,
+        966
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9430",
+      "bbox": [
+        310,
+        998,
+        416,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

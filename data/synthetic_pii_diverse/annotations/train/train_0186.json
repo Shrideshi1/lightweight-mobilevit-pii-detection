@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0186",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        300,
+        181,
+        490,
+        207
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        300,
+        282,
+        474,
+        301
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks68@example.com",
+      "bbox": [
+        300,
+        381,
+        713,
+        407
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "438 Willow Street, Oakridge, ZZ 87905",
+      "bbox": [
+        300,
+        481,
+        783,
+        507
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-296752",
+      "bbox": [
+        300,
+        582,
+        498,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/21/1963",
+      "bbox": [
+        300,
+        681,
+        440,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26277711",
+      "bbox": [
+        300,
+        782,
+        573,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

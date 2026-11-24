@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0238",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-388913",
+      "bbox": [
+        83,
+        157,
+        212,
+        171
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "950 Pine Street, Oakridge, ZZ 57204",
+      "bbox": [
+        83,
+        242,
+        378,
+        260
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Brooks",
+      "bbox": [
+        83,
+        322,
+        194,
+        339
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/13/1986",
+      "bbox": [
+        83,
+        409,
+        174,
+        422
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.brooks10@example.com",
+      "bbox": [
+        83,
+        578,
+        331,
+        596
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        83,
+        754,
+        196,
+        767
+      ]
+    }
+  ],
+  "synthetic": true
+}

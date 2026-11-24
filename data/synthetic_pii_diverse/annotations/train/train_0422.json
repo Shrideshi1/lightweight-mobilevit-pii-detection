@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0422",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "816 Oak Street, Brookfield, ZZ 45657",
+      "bbox": [
+        91,
+        181,
+        472,
+        201
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        105,
+        301,
+        248,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1993",
+      "bbox": [
+        109,
+        421,
+        224,
+        438
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-16334160",
+      "bbox": [
+        89,
+        545,
+        315,
+        561
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes25@example.com",
+      "bbox": [
+        105,
+        661,
+        413,
+        683
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        79,
+        773,
+        209,
+        794
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673642",
+      "bbox": [
+        76,
+        898,
+        238,
+        914
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0195",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        300,
+        180,
+        412,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-873812",
+      "bbox": [
+        300,
+        280,
+        427,
+        292
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37212185",
+      "bbox": [
+        300,
+        380,
+        477,
+        392
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "270 Lake Street, Fairview, ZZ 44114",
+      "bbox": [
+        300,
+        479,
+        589,
+        494
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/27/1986",
+      "bbox": [
+        300,
+        579,
+        390,
+        592
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks92@example.com",
+      "bbox": [
+        300,
+        679,
+        550,
+        696
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        300,
+        779,
+        412,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

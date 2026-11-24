@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10293976",
+      "bbox": [
+        57,
+        157,
+        281,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter16@example.com",
+      "bbox": [
+        57,
+        404,
+        400,
+        425
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "781 Lake Street, Riverton, ZZ 32566",
+      "bbox": [
+        57,
+        570,
+        519,
+        590
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/1977",
+      "bbox": [
+        57,
+        652,
+        189,
+        668
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        57,
+        732,
+        215,
+        747
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-589094",
+      "bbox": [
+        57,
+        814,
+        229,
+        828
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0123",
+      "bbox": [
+        57,
+        904,
+        215,
+        918
+      ]
+    }
+  ],
+  "synthetic": true
+}

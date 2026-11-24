@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "928 Willow Street, Brookfield, ZZ 75932",
+      "bbox": [
+        80,
+        248,
+        378,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/25/1964",
+      "bbox": [
+        80,
+        336,
+        162,
+        348
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79278342",
+      "bbox": [
+        80,
+        416,
+        243,
+        428
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        79,
+        506,
+        182,
+        518
+      ]
+    }
+  ],
+  "synthetic": true
+}

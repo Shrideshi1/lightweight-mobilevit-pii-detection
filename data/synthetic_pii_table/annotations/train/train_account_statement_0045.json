@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0045",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38026672",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@example.com",
+      "bbox": [
+        260,
+        258,
+        475,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/28/1986",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "10 Birch Street, Franklin, ZZ 37610",
+      "bbox": [
+        260,
+        354,
+        523,
+        367
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        260,
+        402,
+        358,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2527",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

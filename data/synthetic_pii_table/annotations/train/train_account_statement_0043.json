@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0043",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "13 Birch Street, Riverton, ZZ 66269",
+      "bbox": [
+        260,
+        210,
+        528,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        260,
+        258,
+        361,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/17/1988",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-314188",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9489",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-31861938",
+      "bbox": [
+        260,
+        543,
+        381,
+        554
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        260,
+        591,
+        344,
+        605
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-743469",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "408 Willow Court, Franklin, ZZ 76585",
+      "bbox": [
+        260,
+        687,
+        539,
+        700
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/04/1973",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0133",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/23/1961",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84354116",
+      "bbox": [
+        450,
+        216,
+        655,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster96@example.com",
+      "bbox": [
+        449,
+        390,
+        736,
+        409
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        60,
+        565,
+        190,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-957960",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "803 Pine Street, Riverton, ZZ 74064",
+      "bbox": [
+        60,
+        740,
+        396,
+        758
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0411",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-172864",
+      "bbox": [
+        300,
+        180,
+        421,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53983237",
+      "bbox": [
+        300,
+        280,
+        466,
+        292
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/10/1992",
+      "bbox": [
+        300,
+        380,
+        382,
+        392
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        300,
+        480,
+        402,
+        492
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        300,
+        580,
+        393,
+        596
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "380 Birch Street, Oakridge, ZZ 76591",
+      "bbox": [
+        300,
+        680,
+        574,
+        696
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes22@example.com",
+      "bbox": [
+        300,
+        780,
+        515,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

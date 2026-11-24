@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0052",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-563967",
+      "bbox": [
+        55,
+        329,
+        172,
+        342
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45177115",
+      "bbox": [
+        55,
+        412,
+        212,
+        424
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        54,
+        493,
+        154,
+        509
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        55,
+        576,
+        157,
+        588
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan43@example.com",
+      "bbox": [
+        55,
+        657,
+        276,
+        673
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/16/1970",
+      "bbox": [
+        55,
+        742,
+        137,
+        754
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "434 Maple Street, Brookfield, ZZ 93466",
+      "bbox": [
+        55,
+        832,
+        341,
+        848
+      ]
+    }
+  ],
+  "synthetic": true
+}

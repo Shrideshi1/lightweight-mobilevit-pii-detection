@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0295",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.collins19@example.com",
+      "bbox": [
+        60,
+        215,
+        345,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-86662536",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "205 Willow Street, Brookfield, ZZ 93491",
+      "bbox": [
+        60,
+        389,
+        395,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-407903",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/07/1960",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Collins",
+      "bbox": [
+        60,
+        740,
+        185,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

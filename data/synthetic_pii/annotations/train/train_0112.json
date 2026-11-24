@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0112",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67910179",
+      "bbox": [
+        70,
+        157,
+        227,
+        168
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "255 Birch Street, Fairview, ZZ 44737",
+      "bbox": [
+        70,
+        245,
+        326,
+        259
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/20/1976",
+      "bbox": [
+        70,
+        514,
+        147,
+        525
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan20@example.com",
+      "bbox": [
+        70,
+        592,
+        280,
+        608
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-778348",
+      "bbox": [
+        70,
+        674,
+        184,
+        685
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        70,
+        757,
+        166,
+        768
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        70,
+        838,
+        165,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

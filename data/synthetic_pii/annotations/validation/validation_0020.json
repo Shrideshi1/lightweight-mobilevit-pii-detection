@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0020",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "373 Willow Street, Brookfield, ZZ 41720",
+      "bbox": [
+        68,
+        154,
+        536,
+        172
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        68,
+        239,
+        212,
+        258
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10882540",
+      "bbox": [
+        68,
+        330,
+        272,
+        343
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        68,
+        498,
+        212,
+        511
+      ]
+    }
+  ],
+  "synthetic": true
+}

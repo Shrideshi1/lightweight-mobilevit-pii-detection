@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0028",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        60,
+        247,
+        167,
+        259
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker34@example.com",
+      "bbox": [
+        61,
+        335,
+        309,
+        351
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "273 Cedar Street, Brookfield, ZZ 97708",
+      "bbox": [
+        60,
+        507,
+        371,
+        522
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-867039",
+      "bbox": [
+        61,
+        588,
+        182,
+        600
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/19/1975",
+      "bbox": [
+        61,
+        679,
+        147,
+        691
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37259790",
+      "bbox": [
+        61,
+        768,
+        230,
+        780
+      ]
+    }
+  ],
+  "synthetic": true
+}

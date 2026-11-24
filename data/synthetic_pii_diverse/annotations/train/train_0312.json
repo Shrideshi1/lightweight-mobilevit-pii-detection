@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0312",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        300,
+        180,
+        449,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Rivera",
+      "bbox": [
+        300,
+        280,
+        430,
+        302
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-964185",
+      "bbox": [
+        300,
+        380,
+        469,
+        397
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/2001",
+      "bbox": [
+        300,
+        480,
+        420,
+        497
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83323665",
+      "bbox": [
+        300,
+        580,
+        536,
+        597
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.rivera77@example.com",
+      "bbox": [
+        300,
+        680,
+        603,
+        702
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "460 Birch Street, Oakridge, ZZ 65108",
+      "bbox": [
+        300,
+        780,
+        699,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

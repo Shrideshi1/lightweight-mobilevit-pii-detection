@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35110624",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/17/1980",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        310,
+        296,
+        413,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@sample.org",
+      "bbox": [
+        309,
+        339,
+        508,
+        353
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "673 Birch Street, Fairview, ZZ 59748",
+      "bbox": [
+        310,
+        382,
+        585,
+        395
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1902",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9785",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/20/1970",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "372 Oak Avenue, Greenville, ZZ 66436",
+      "bbox": [
+        310,
+        647,
+        602,
+        660
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-969804",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

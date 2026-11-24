@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0030",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        92,
+        156,
+        214,
+        167
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57572626",
+      "bbox": [
+        92,
+        239,
+        265,
+        250
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Foster",
+      "bbox": [
+        92,
+        417,
+        214,
+        432
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-151627",
+      "bbox": [
+        92,
+        577,
+        225,
+        588
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.foster25@example.com",
+      "bbox": [
+        92,
+        661,
+        357,
+        678
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/14/1971",
+      "bbox": [
+        92,
+        923,
+        194,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

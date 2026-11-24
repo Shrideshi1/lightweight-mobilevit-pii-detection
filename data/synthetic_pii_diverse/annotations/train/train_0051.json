@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0051",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker50@example.com",
+      "bbox": [
+        300,
+        181,
+        685,
+        207
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0141",
+      "bbox": [
+        300,
+        282,
+        474,
+        301
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83595217",
+      "bbox": [
+        300,
+        382,
+        576,
+        401
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "769 Oak Street, Oakridge, ZZ 96914",
+      "bbox": [
+        300,
+        481,
+        753,
+        507
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-659380",
+      "bbox": [
+        300,
+        582,
+        498,
+        601
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        300,
+        681,
+        468,
+        707
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/28/1974",
+      "bbox": [
+        300,
+        781,
+        440,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

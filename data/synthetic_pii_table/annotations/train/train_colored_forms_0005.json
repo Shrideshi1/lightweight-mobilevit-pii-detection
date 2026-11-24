@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0005",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@demo.net",
+      "bbox": [
+        60,
+        237,
+        260,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/05/1971",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-56721136",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "734 Willow Court, Franklin, ZZ 91718",
+      "bbox": [
+        60,
+        465,
+        339,
+        478
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-947292",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        60,
+        617,
+        158,
+        631
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

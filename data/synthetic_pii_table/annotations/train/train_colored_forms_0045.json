@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0045",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61675642",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Bennett",
+      "bbox": [
+        60,
+        313,
+        157,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "541 Oak Avenue, Brookfield, ZZ 19015",
+      "bbox": [
+        60,
+        389,
+        351,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7721",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/16/1972",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45204679",
+      "bbox": [
+        60,
+        710,
+        181,
+        721
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        60,
+        786,
+        169,
+        800
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2212",
+      "bbox": [
+        60,
+        862,
+        166,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.parker@demo.net",
+      "bbox": [
+        60,
+        938,
+        266,
+        952
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-188641",
+      "bbox": [
+        60,
+        1014,
+        174,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

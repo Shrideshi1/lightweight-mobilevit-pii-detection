@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0038",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        78,
+        321,
+        234,
+        340
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49345523",
+      "bbox": [
+        78,
+        414,
+        282,
+        427
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins49@example.com",
+      "bbox": [
+        78,
+        586,
+        402,
+        605
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-834051",
+      "bbox": [
+        78,
+        669,
+        234,
+        682
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/11/1970",
+      "bbox": [
+        78,
+        755,
+        198,
+        770
+      ]
+    }
+  ],
+  "synthetic": true
+}

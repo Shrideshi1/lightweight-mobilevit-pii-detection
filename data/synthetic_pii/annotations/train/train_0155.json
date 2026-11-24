@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0155",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-157525",
+      "bbox": [
+        60,
+        156,
+        193,
+        167
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Collins",
+      "bbox": [
+        60,
+        233,
+        193,
+        246
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/2003",
+      "bbox": [
+        60,
+        414,
+        162,
+        426
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "964 Cedar Street, Fairview, ZZ 86727",
+      "bbox": [
+        60,
+        497,
+        427,
+        513
+      ]
+    }
+  ],
+  "synthetic": true
+}

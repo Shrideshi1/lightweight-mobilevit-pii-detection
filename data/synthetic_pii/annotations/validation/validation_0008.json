@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0008",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0180",
+      "bbox": [
+        64,
+        157,
+        203,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1996",
+      "bbox": [
+        65,
+        246,
+        176,
+        262
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-745119",
+      "bbox": [
+        65,
+        328,
+        219,
+        343
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera80@example.com",
+      "bbox": [
+        65,
+        663,
+        379,
+        684
+      ]
+    }
+  ],
+  "synthetic": true
+}

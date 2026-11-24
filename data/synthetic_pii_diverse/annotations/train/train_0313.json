@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0313",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-592619",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/23/1970",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81639488",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes96@example.com",
+      "bbox": [
+        60,
+        565,
+        344,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "111 Willow Street, Brookfield, ZZ 67272",
+      "bbox": [
+        450,
+        564,
+        782,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        60,
+        741,
+        186,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

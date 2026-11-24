@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80204516",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "375 Willow Court, Franklin, ZZ 18117",
+      "bbox": [
+        60,
+        313,
+        339,
+        326
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        60,
+        389,
+        157,
+        403
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-977197",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

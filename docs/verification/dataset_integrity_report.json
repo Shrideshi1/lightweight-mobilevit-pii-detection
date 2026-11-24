@@ -1,0 +1,198 @@
+{
+  "verification_timestamp": "2026-11-24T04:18:30.041368+00:00",
+  "total_documents": 1440,
+  "total_pii_regions": 10595,
+  "split_totals": {
+    "train": {
+      "documents": 1050,
+      "annotations": 7718
+    },
+    "validation": {
+      "documents": 195,
+      "annotations": 1422
+    },
+    "test": {
+      "documents": 195,
+      "annotations": 1455
+    }
+  },
+  "unique_image_hashes": 1440,
+  "cross_split_exact_duplicate_groups": 0,
+  "invalid_records": 0,
+  "invalid_bounding_boxes": 0,
+  "dataset_splits": [
+    {
+      "dataset": "Original",
+      "split": "train",
+      "documents": 300,
+      "annotations": 1650,
+      "expected_annotations": 1650,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "ID_NUMBER": 240,
+        "ADDRESS": 219,
+        "PERSON": 243,
+        "PHONE": 235,
+        "EMAIL": 231,
+        "DOB": 238,
+        "ACCOUNT_NUMBER": 244
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Original",
+      "split": "validation",
+      "documents": 60,
+      "annotations": 325,
+      "expected_annotations": 325,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "ACCOUNT_NUMBER": 51,
+        "DOB": 48,
+        "PHONE": 45,
+        "PERSON": 46,
+        "ID_NUMBER": 46,
+        "EMAIL": 47,
+        "ADDRESS": 42
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Original",
+      "split": "test",
+      "documents": 60,
+      "annotations": 341,
+      "expected_annotations": 341,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "EMAIL": 43,
+        "ADDRESS": 54,
+        "DOB": 50,
+        "PHONE": 50,
+        "ID_NUMBER": 50,
+        "ACCOUNT_NUMBER": 45,
+        "PERSON": 49
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "train",
+      "documents": 450,
+      "annotations": 3150,
+      "expected_annotations": 3150,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "PERSON": 450,
+        "EMAIL": 450,
+        "ACCOUNT_NUMBER": 450,
+        "ADDRESS": 450,
+        "DOB": 450,
+        "ID_NUMBER": 450,
+        "PHONE": 450
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "validation",
+      "documents": 75,
+      "annotations": 525,
+      "expected_annotations": 525,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "PHONE": 75,
+        "PERSON": 75,
+        "EMAIL": 75,
+        "DOB": 75,
+        "ACCOUNT_NUMBER": 75,
+        "ADDRESS": 75,
+        "ID_NUMBER": 75
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "test",
+      "documents": 75,
+      "annotations": 525,
+      "expected_annotations": 525,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "ADDRESS": 75,
+        "PHONE": 75,
+        "DOB": 75,
+        "EMAIL": 75,
+        "ID_NUMBER": 75,
+        "ACCOUNT_NUMBER": 75,
+        "PERSON": 75
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "train",
+      "documents": 300,
+      "annotations": 2918,
+      "expected_annotations": 2918,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "ADDRESS": 412,
+        "ACCOUNT_NUMBER": 428,
+        "DOB": 420,
+        "EMAIL": 405,
+        "ID_NUMBER": 417,
+        "PERSON": 431,
+        "PHONE": 405
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "validation",
+      "documents": 60,
+      "annotations": 572,
+      "expected_annotations": 572,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "ID_NUMBER": 85,
+        "ADDRESS": 81,
+        "DOB": 83,
+        "ACCOUNT_NUMBER": 86,
+        "PERSON": 74,
+        "EMAIL": 83,
+        "PHONE": 80
+      },
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "test",
+      "documents": 60,
+      "annotations": 589,
+      "expected_annotations": 589,
+      "invalid_regions": 0,
+      "invalid_records": 0,
+      "class_counts": {
+        "DOB": 78,
+        "PHONE": 86,
+        "ACCOUNT_NUMBER": 82,
+        "PERSON": 84,
+        "EMAIL": 84,
+        "ADDRESS": 91,
+        "ID_NUMBER": 84
+      },
+      "passed": true
+    }
+  ],
+  "integrity_verified": true,
+  "limitations": "SHA256 verification detects exact image duplicates, not visually similar documents or shared document templates."
+}

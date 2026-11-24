@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0277",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "156 Willow Street, Fairview, ZZ 62067",
+      "bbox": [
+        85,
+        154,
+        508,
+        171
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0108",
+      "bbox": [
+        85,
+        236,
+        222,
+        249
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/17/1983",
+      "bbox": [
+        85,
+        400,
+        199,
+        414
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        84,
+        483,
+        200,
+        501
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-538057",
+      "bbox": [
+        85,
+        570,
+        234,
+        583
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed68@example.com",
+      "bbox": [
+        85,
+        742,
+        359,
+        760
+      ]
+    }
+  ],
+  "synthetic": true
+}

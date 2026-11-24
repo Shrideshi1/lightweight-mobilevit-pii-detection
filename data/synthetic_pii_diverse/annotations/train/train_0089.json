@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0089",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-765156",
+      "bbox": [
+        77,
+        181,
+        211,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        96,
+        305,
+        209,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        110,
+        419,
+        208,
+        437
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79107072",
+      "bbox": [
+        82,
+        560,
+        267,
+        573
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed83@example.com",
+      "bbox": [
+        88,
+        665,
+        319,
+        683
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/14/1988",
+      "bbox": [
+        103,
+        796,
+        194,
+        809
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "956 Maple Street, Riverton, ZZ 99843",
+      "bbox": [
+        115,
+        919,
+        422,
+        937
+      ]
+    }
+  ],
+  "synthetic": true
+}

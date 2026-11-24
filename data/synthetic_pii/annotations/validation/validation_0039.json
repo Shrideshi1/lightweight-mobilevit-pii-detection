@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0039",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53165112",
+      "bbox": [
+        89,
+        415,
+        279,
+        429
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "324 Maple Street, Brookfield, ZZ 93427",
+      "bbox": [
+        88,
+        496,
+        434,
+        515
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        88,
+        585,
+        226,
+        604
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/12/1994",
+      "bbox": [
+        89,
+        673,
+        185,
+        687
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-316012",
+      "bbox": [
+        89,
+        760,
+        230,
+        775
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0205",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "393 Elm Street, Fairview, ZZ 68929",
+      "bbox": [
+        60,
+        215,
+        389,
+        233
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        450,
+        215,
+        574,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/26/1988",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-930855",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster73@example.com",
+      "bbox": [
+        60,
+        565,
+        342,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17198154",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0253",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/20/1978",
+      "bbox": [
+        62,
+        243,
+        176,
+        257
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-22209405",
+      "bbox": [
+        62,
+        408,
+        256,
+        421
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-378782",
+      "bbox": [
+        62,
+        584,
+        210,
+        597
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "838 Lake Street, Brookfield, ZZ 15209",
+      "bbox": [
+        62,
+        674,
+        484,
+        691
+      ]
+    }
+  ],
+  "synthetic": true
+}

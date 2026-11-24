@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "64 Oak Avenue, Brookfield, ZZ 79442",
+      "bbox": [
+        260,
+        210,
+        542,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9445",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-192125",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/14/1999",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins@example.com",
+      "bbox": [
+        260,
+        402,
+        470,
+        416
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        260,
+        450,
+        353,
+        464
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88520706",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "52 Willow Court, Fairview, ZZ 72150",
+      "bbox": [
+        260,
+        639,
+        532,
+        652
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@demo.net",
+      "bbox": [
+        260,
+        687,
+        477,
+        700
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Collins",
+      "bbox": [
+        260,
+        735,
+        347,
+        746
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/26/1992",
+      "bbox": [
+        260,
+        783,
+        346,
+        795
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3601",
+      "bbox": [
+        260,
+        831,
+        366,
+        842
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-892908",
+      "bbox": [
+        260,
+        879,
+        374,
+        890
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

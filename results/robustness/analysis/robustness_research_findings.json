@@ -1,0 +1,148 @@
+{
+  "analysis_completed": true,
+  "test_documents": 195,
+  "pii_regions_per_condition": 1455,
+  "inference_executions": 2340,
+  "model_configurations": [
+    "MobileViT Primary",
+    "MobileViT Privacy",
+    "OCR+NER Optimized"
+  ],
+  "image_conditions": [
+    "original",
+    "blur",
+    "noise",
+    "low_contrast"
+  ],
+  "key_findings": {
+    "blur_primary_f1_advantage_pp": 17.469533027018656,
+    "blur_privacy_recall_advantage_pp": 35.67010309278351,
+    "blur_privacy_fn_reduction": 519,
+    "blur_privacy_fn_reduction_percent": 72.58741258741259,
+    "table_primary_clean_f1": 0.7671451355661882,
+    "table_primary_noise_f1": 0.1174934725848564,
+    "table_primary_low_contrast_f1": 0.2721437740693196
+  },
+  "best_configuration_by_condition": [
+    {
+      "Condition": "original",
+      "Best_F1_Model": "MobileViT Primary",
+      "Best_F1": 0.8354186717998076,
+      "Best_Recall_Model": "MobileViT Privacy",
+      "Best_Recall": 0.9237113402061856,
+      "Lowest_FN_Model": "MobileViT Privacy",
+      "Lowest_FN": 111
+    },
+    {
+      "Condition": "blur",
+      "Best_F1_Model": "MobileViT Primary",
+      "Best_F1": 0.7494526118235846,
+      "Best_Recall_Model": "MobileViT Privacy",
+      "Best_Recall": 0.8652920962199313,
+      "Lowest_FN_Model": "MobileViT Privacy",
+      "Lowest_FN": 196
+    },
+    {
+      "Condition": "noise",
+      "Best_F1_Model": "OCR+NER Optimized",
+      "Best_F1": 0.7697659709044908,
+      "Best_Recall_Model": "OCR+NER Optimized",
+      "Best_Recall": 0.836426116838488,
+      "Lowest_FN_Model": "OCR+NER Optimized",
+      "Lowest_FN": 238
+    },
+    {
+      "Condition": "low_contrast",
+      "Best_F1_Model": "OCR+NER Optimized",
+      "Best_F1": 0.8104617371649984,
+      "Best_Recall_Model": "OCR+NER Optimized",
+      "Best_Recall": 0.8625429553264605,
+      "Lowest_FN_Model": "OCR+NER Optimized",
+      "Lowest_FN": 200
+    }
+  ],
+  "comparison_vs_optimized_ocr": [
+    {
+      "Model": "MobileViT Primary",
+      "Condition": "original",
+      "F1_Difference_pp": 2.378700782565568,
+      "Recall_Difference_pp": 3.161512027491409,
+      "FN_Reduction": 46,
+      "FN_Reduction_Percent": 23.115577889447238
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Condition": "blur",
+      "F1_Difference_pp": 17.469533027018656,
+      "Recall_Difference_pp": 31.477663230240548,
+      "FN_Reduction": 458,
+      "FN_Reduction_Percent": 64.05594405594405
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Condition": "noise",
+      "F1_Difference_pp": -19.86895534846058,
+      "Recall_Difference_pp": -35.87628865979382,
+      "FN_Reduction": -522,
+      "FN_Reduction_Percent": -219.327731092437
+    },
+    {
+      "Model": "MobileViT Primary",
+      "Condition": "low_contrast",
+      "F1_Difference_pp": -24.39734703885471,
+      "Recall_Difference_pp": -38.969072164948464,
+      "FN_Reduction": -567,
+      "FN_Reduction_Percent": -283.5
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Condition": "original",
+      "F1_Difference_pp": -0.3939356281844164,
+      "Recall_Difference_pp": 6.0481099656357395,
+      "FN_Reduction": 88,
+      "FN_Reduction_Percent": 44.221105527638194
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Condition": "blur",
+      "F1_Difference_pp": 15.235793646566066,
+      "Recall_Difference_pp": 35.67010309278351,
+      "FN_Reduction": 519,
+      "FN_Reduction_Percent": 72.58741258741259
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Condition": "noise",
+      "F1_Difference_pp": -19.844464958316955,
+      "Recall_Difference_pp": -31.34020618556701,
+      "FN_Reduction": -456,
+      "FN_Reduction_Percent": -191.5966386554622
+    },
+    {
+      "Model": "MobileViT Privacy",
+      "Condition": "low_contrast",
+      "F1_Difference_pp": -22.447447601850158,
+      "Recall_Difference_pp": -32.5085910652921,
+      "FN_Reduction": -473,
+      "FN_Reduction_Percent": -236.50000000000003
+    }
+  ],
+  "conclusions": [
+    "MobileViT Primary achieves the highest clean-image F1.",
+    "MobileViT configurations outperform optimized OCR under the tested Gaussian blur condition.",
+    "Optimized OCR is more resilient to the tested Gaussian noise and low-contrast conditions.",
+    "Dense table documents are a major weakness for MobileViT under noise and low contrast.",
+    "Neither approach universally outperforms the other.",
+    "An adaptive hybrid approach is a potential direction for future research."
+  ],
+  "limitations": [
+    "Synthetic test documents only.",
+    "One degradation severity per condition.",
+    "One deterministic noise realization per document.",
+    "No real-world scanning artifacts evaluated.",
+    "No robustness-specific threshold optimization.",
+    "Results are descriptive; robustness-specific confidence intervals were not calculated."
+  ],
+  "additional_inference_performed": false,
+  "additional_training_performed": false
+}

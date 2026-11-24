@@ -1,0 +1,110 @@
+{
+  "image_id": "validation_dense_tables_0011",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/03/1991",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-346114",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7203",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-82724556",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@example.com",
+      "bbox": [
+        310,
+        382,
+        525,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7961",
+      "bbox": [
+        310,
+        518,
+        416,
+        529
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-41093391",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.brooks@sample.org",
+      "bbox": [
+        309,
+        604,
+        505,
+        618
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        310,
+        647,
+        403,
+        661
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "192 Pine Road, Riverton, ZZ 94483",
+      "bbox": [
+        310,
+        690,
+        573,
+        703
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

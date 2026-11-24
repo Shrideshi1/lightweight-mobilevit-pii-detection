@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0321",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-794104",
+      "bbox": [
+        300,
+        180,
+        434,
+        193
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "697 Birch Street, Brookfield, ZZ 19446",
+      "bbox": [
+        300,
+        279,
+        617,
+        296
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1975",
+      "bbox": [
+        300,
+        380,
+        391,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera29@example.com",
+      "bbox": [
+        300,
+        479,
+        541,
+        497
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37100025",
+      "bbox": [
+        300,
+        580,
+        485,
+        593
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0141",
+      "bbox": [
+        300,
+        680,
+        413,
+        693
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        300,
+        779,
+        407,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

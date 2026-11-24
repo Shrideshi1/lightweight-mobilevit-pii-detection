@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0236",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/27/2004",
+      "bbox": [
+        106,
+        175,
+        206,
+        190
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker67@example.com",
+      "bbox": [
+        85,
+        297,
+        356,
+        316
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "371 Elm Street, Oakridge, ZZ 47540",
+      "bbox": [
+        75,
+        420,
+        396,
+        439
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        75,
+        551,
+        200,
+        565
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        111,
+        663,
+        227,
+        682
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83330872",
+      "bbox": [
+        100,
+        795,
+        297,
+        809
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-272258",
+      "bbox": [
+        105,
+        903,
+        246,
+        917
+      ]
+    }
+  ],
+  "synthetic": true
+}

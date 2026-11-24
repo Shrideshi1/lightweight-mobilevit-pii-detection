@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0239",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.parker66@example.com",
+      "bbox": [
+        77,
+        156,
+        383,
+        178
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62281142",
+      "bbox": [
+        77,
+        237,
+        301,
+        253
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/24/1968",
+      "bbox": [
+        77,
+        320,
+        192,
+        337
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "474 Elm Street, Riverton, ZZ 22585",
+      "bbox": [
+        77,
+        494,
+        439,
+        514
+      ]
+    }
+  ],
+  "synthetic": true
+}

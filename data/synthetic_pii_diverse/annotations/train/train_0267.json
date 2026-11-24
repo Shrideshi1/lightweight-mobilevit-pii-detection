@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0267",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/01/1990",
+      "bbox": [
+        300,
+        180,
+        420,
+        197
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-798892",
+      "bbox": [
+        300,
+        280,
+        469,
+        297
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks17@example.com",
+      "bbox": [
+        299,
+        380,
+        639,
+        402
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        300,
+        480,
+        455,
+        497
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53389193",
+      "bbox": [
+        300,
+        580,
+        536,
+        597
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0108",
+      "bbox": [
+        300,
+        680,
+        449,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "267 Birch Street, Brookfield, ZZ 18852",
+      "bbox": [
+        300,
+        780,
+        708,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0065",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-4488",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/15/1995",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-449975",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins@example.com",
+      "bbox": [
+        310,
+        339,
+        536,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-98446293",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        309,
+        425,
+        412,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        309,
+        561,
+        403,
+        575
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1965",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan@sample.org",
+      "bbox": [
+        309,
+        647,
+        519,
+        661
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-817894",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "662 Birch Street, Greenville, ZZ 20619",
+      "bbox": [
+        310,
+        733,
+        600,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

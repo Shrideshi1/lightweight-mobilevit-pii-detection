@@ -1,0 +1,70 @@
+{
+  "image_id": "validation_colored_forms_0004",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@sample.org",
+      "bbox": [
+        60,
+        237,
+        254,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/1976",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1752",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-59059400",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-355267",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "937 Birch Street, Greenville, ZZ 25694",
+      "bbox": [
+        60,
+        617,
+        350,
+        630
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

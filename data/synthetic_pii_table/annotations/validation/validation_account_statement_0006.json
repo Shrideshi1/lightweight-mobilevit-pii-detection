@@ -1,0 +1,120 @@
+{
+  "image_id": "validation_account_statement_0006",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-3229",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan@sample.org",
+      "bbox": [
+        260,
+        258,
+        452,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-216771",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        259,
+        354,
+        369,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/22/1986",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66751141",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "67 Willow Court, Brookfield, ZZ 39223",
+      "bbox": [
+        260,
+        498,
+        546,
+        511
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45137038",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/21/1999",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-580755",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.turner@demo.net",
+      "bbox": [
+        260,
+        783,
+        464,
+        796
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

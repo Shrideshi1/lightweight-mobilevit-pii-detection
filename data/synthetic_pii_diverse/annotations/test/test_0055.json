@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0055",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-43064184",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        450,
+        215,
+        582,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/16/2000",
+      "bbox": [
+        60,
+        390,
+        163,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-949672",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker66@example.com",
+      "bbox": [
+        59,
+        565,
+        353,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "799 Elm Street, Oakridge, ZZ 86878",
+      "bbox": [
+        450,
+        565,
+        787,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0113",
+      "bbox": [
+        60,
+        741,
+        189,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,90 @@
+{
+  "image_id": "train_dense_tables_0046",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        310,
+        210,
+        402,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@example.com",
+      "bbox": [
+        310,
+        253,
+        535,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-93509072",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/26/2003",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/21/2002",
+      "bbox": [
+        310,
+        475,
+        396,
+        487
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        309,
+        518,
+        503,
+        532
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "899 Birch Street, Fairview, ZZ 94483",
+      "bbox": [
+        310,
+        561,
+        585,
+        574
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36151468",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

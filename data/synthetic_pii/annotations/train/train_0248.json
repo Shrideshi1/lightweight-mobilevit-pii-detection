@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0248",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        82,
+        156,
+        191,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.carter11@example.com",
+      "bbox": [
+        79,
+        318,
+        318,
+        335
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "484 Oak Street, Brookfield, ZZ 22314",
+      "bbox": [
+        82,
+        408,
+        368,
+        425
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-161730",
+      "bbox": [
+        82,
+        574,
+        205,
+        588
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/22/1985",
+      "bbox": [
+        82,
+        658,
+        169,
+        671
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32987539",
+      "bbox": [
+        82,
+        748,
+        250,
+        761
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        82,
+        917,
+        190,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

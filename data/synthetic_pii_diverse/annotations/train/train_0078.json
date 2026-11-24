@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0078",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17390015",
+      "bbox": [
+        300,
+        180,
+        497,
+        194
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter35@example.com",
+      "bbox": [
+        300,
+        279,
+        568,
+        298
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "787 Oak Street, Riverton, ZZ 78904",
+      "bbox": [
+        300,
+        379,
+        617,
+        397
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-540788",
+      "bbox": [
+        300,
+        480,
+        441,
+        494
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/03/1970",
+      "bbox": [
+        300,
+        579,
+        400,
+        594
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        300,
+        680,
+        419,
+        694
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0111",
+      "bbox": [
+        300,
+        780,
+        422,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

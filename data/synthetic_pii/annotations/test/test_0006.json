@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0006",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        65,
+        241,
+        190,
+        255
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-909012",
+      "bbox": [
+        65,
+        328,
+        206,
+        342
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "783 Willow Street, Fairview, ZZ 97584",
+      "bbox": [
+        65,
+        412,
+        402,
+        430
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        65,
+        584,
+        195,
+        602
+      ]
+    }
+  ],
+  "synthetic": true
+}

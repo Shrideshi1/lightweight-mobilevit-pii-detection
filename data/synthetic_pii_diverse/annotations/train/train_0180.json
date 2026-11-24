@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0180",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "577 Maple Street, Riverton, ZZ 70734",
+      "bbox": [
+        300,
+        180,
+        702,
+        202
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87234599",
+      "bbox": [
+        300,
+        280,
+        536,
+        297
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        300,
+        380,
+        445,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks21@example.com",
+      "bbox": [
+        300,
+        480,
+        630,
+        502
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        300,
+        580,
+        449,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/04/1967",
+      "bbox": [
+        300,
+        680,
+        420,
+        697
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-165496",
+      "bbox": [
+        300,
+        780,
+        469,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

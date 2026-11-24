@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-3061",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        259,
+        258,
+        353,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13807358",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/18/1967",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "265 Cedar Lane, Greenville, ZZ 89319",
+      "bbox": [
+        260,
+        402,
+        547,
+        415
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9159",
+      "bbox": [
+        260,
+        543,
+        366,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "515 Maple Drive, Fairview, ZZ 60451",
+      "bbox": [
+        260,
+        591,
+        537,
+        605
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed@sample.org",
+      "bbox": [
+        260,
+        639,
+        433,
+        653
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/17/1974",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28123953",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-891338",
+      "bbox": [
+        260,
+        783,
+        374,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

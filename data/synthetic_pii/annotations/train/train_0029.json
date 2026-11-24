@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0029",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        59,
+        333,
+        213,
+        353
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        61,
+        496,
+        227,
+        511
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "284 Lake Street, Fairview, ZZ 78127",
+      "bbox": [
+        61,
+        573,
+        545,
+        594
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-876589",
+      "bbox": [
+        61,
+        659,
+        241,
+        674
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes31@example.com",
+      "bbox": [
+        61,
+        748,
+        406,
+        770
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1987",
+      "bbox": [
+        61,
+        925,
+        200,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

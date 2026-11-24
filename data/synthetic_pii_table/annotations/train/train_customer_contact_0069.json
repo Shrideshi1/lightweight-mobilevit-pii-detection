@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0069",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-25872737",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@example.com",
+      "bbox": [
+        260,
+        258,
+        472,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/25/1994",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        259,
+        354,
+        347,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84342528",
+      "bbox": [
+        260,
+        495,
+        381,
+        506
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-348683",
+      "bbox": [
+        260,
+        543,
+        374,
+        554
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@sample.org",
+      "bbox": [
+        260,
+        591,
+        439,
+        605
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/07/1966",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "789 Pine Road, Greenville, ZZ 24234",
+      "bbox": [
+        260,
+        750,
+        536,
+        763
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Mitchell",
+      "bbox": [
+        260,
+        798,
+        391,
+        809
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/14/1961",
+      "bbox": [
+        260,
+        846,
+        346,
+        858
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13809734",
+      "bbox": [
+        260,
+        894,
+        381,
+        905
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@sample.org",
+      "bbox": [
+        260,
+        942,
+        453,
+        956
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

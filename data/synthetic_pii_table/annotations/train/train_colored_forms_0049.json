@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0049",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/01/1961",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40528247",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7031",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@sample.org",
+      "bbox": [
+        60,
+        465,
+        263,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "725 Willow Court, Franklin, ZZ 70289",
+      "bbox": [
+        60,
+        541,
+        339,
+        554
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        60,
+        617,
+        152,
+        628
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-724510",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,70 @@
+{
+  "image_id": "train_customer_contact_0063",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "795 Birch Street, Brookfield, ZZ 50297",
+      "bbox": [
+        260,
+        210,
+        549,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7013",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-126143",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@example.com",
+      "bbox": [
+        260,
+        354,
+        468,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/06/1991",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        260,
+        450,
+        363,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

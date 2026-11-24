@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0000",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera21@example.com",
+      "bbox": [
+        87,
+        154,
+        384,
+        172
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "918 Birch Street, Oakridge, ZZ 46543",
+      "bbox": [
+        87,
+        400,
+        498,
+        418
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/07/1974",
+      "bbox": [
+        87,
+        567,
+        201,
+        581
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        87,
+        658,
+        224,
+        671
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-308532",
+      "bbox": [
+        87,
+        748,
+        235,
+        761
+      ]
+    }
+  ],
+  "synthetic": true
+}

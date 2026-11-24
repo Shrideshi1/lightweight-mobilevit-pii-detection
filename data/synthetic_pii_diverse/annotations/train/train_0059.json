@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        92,
+        184,
+        222,
+        199
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera94@example.com",
+      "bbox": [
+        67,
+        305,
+        343,
+        326
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/01/1996",
+      "bbox": [
+        80,
+        434,
+        185,
+        449
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-319306",
+      "bbox": [
+        99,
+        557,
+        254,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        83,
+        685,
+        206,
+        706
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "935 Elm Street, Oakridge, ZZ 41562",
+      "bbox": [
+        103,
+        804,
+        441,
+        825
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13628455",
+      "bbox": [
+        102,
+        928,
+        315,
+        943
+      ]
+    }
+  ],
+  "synthetic": true
+}

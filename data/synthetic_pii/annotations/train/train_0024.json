@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-895510",
+      "bbox": [
+        91,
+        157,
+        218,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        90,
+        328,
+        204,
+        340
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/1974",
+      "bbox": [
+        91,
+        505,
+        181,
+        518
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        91,
+        596,
+        204,
+        613
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76221875",
+      "bbox": [
+        91,
+        768,
+        270,
+        780
+      ]
+    }
+  ],
+  "synthetic": true
+}

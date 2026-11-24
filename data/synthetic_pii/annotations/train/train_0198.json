@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0198",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-63285410",
+      "bbox": [
+        77,
+        157,
+        271,
+        171
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-904121",
+      "bbox": [
+        77,
+        242,
+        218,
+        256
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed80@example.com",
+      "bbox": [
+        77,
+        328,
+        317,
+        347
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "976 Willow Street, Oakridge, ZZ 72660",
+      "bbox": [
+        77,
+        407,
+        412,
+        426
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        77,
+        490,
+        177,
+        509
+      ]
+    }
+  ],
+  "synthetic": true
+}

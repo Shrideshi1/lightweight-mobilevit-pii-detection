@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0218",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-192159",
+      "bbox": [
+        67,
+        157,
+        201,
+        170
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.reed68@example.com",
+      "bbox": [
+        67,
+        235,
+        312,
+        253
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49607210",
+      "bbox": [
+        67,
+        404,
+        254,
+        417
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        67,
+        485,
+        185,
+        498
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/15/1992",
+      "bbox": [
+        67,
+        567,
+        162,
+        581
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Reed",
+      "bbox": [
+        67,
+        819,
+        170,
+        837
+      ]
+    }
+  ],
+  "synthetic": true
+}

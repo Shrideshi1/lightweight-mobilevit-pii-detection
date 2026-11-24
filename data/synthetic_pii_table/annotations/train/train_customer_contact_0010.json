@@ -1,0 +1,70 @@
+{
+  "image_id": "train_customer_contact_0010",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "597 Oak Avenue, Fairview, ZZ 37624",
+      "bbox": [
+        260,
+        210,
+        537,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1194",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        306,
+        351,
+        320
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.turner@sample.org",
+      "bbox": [
+        260,
+        354,
+        441,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/25/1997",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-32463978",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0033",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.brooks73@example.com",
+      "bbox": [
+        300,
+        179,
+        595,
+        198
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-177797",
+      "bbox": [
+        300,
+        280,
+        441,
+        294
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11435355",
+      "bbox": [
+        300,
+        380,
+        497,
+        394
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        300,
+        480,
+        425,
+        494
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1964",
+      "bbox": [
+        300,
+        579,
+        400,
+        594
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "692 Birch Street, Brookfield, ZZ 95069",
+      "bbox": [
+        300,
+        679,
+        659,
+        697
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Brooks",
+      "bbox": [
+        300,
+        779,
+        432,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

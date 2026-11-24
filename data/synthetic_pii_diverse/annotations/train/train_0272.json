@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0272",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "451 Pine Street, Riverton, ZZ 43330",
+      "bbox": [
+        75,
+        182,
+        443,
+        202
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera82@example.com",
+      "bbox": [
+        73,
+        298,
+        377,
+        320
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        66,
+        424,
+        197,
+        446
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34796323",
+      "bbox": [
+        68,
+        555,
+        294,
+        571
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/18/1974",
+      "bbox": [
+        113,
+        669,
+        228,
+        686
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        80,
+        787,
+        223,
+        803
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-137177",
+      "bbox": [
+        100,
+        904,
+        262,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,100 @@
+{
+  "image_id": "train_colored_forms_0030",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/04/1999",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8127",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes@sample.org",
+      "bbox": [
+        60,
+        389,
+        239,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-18257135",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        59,
+        634,
+        157,
+        648
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/23/1995",
+      "bbox": [
+        60,
+        710,
+        146,
+        722
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-760124",
+      "bbox": [
+        60,
+        786,
+        174,
+        797
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "54 Birch Street, Riverton, ZZ 66251",
+      "bbox": [
+        60,
+        862,
+        328,
+        875
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@example.com",
+      "bbox": [
+        59,
+        938,
+        275,
+        952
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

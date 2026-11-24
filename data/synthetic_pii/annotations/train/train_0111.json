@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0111",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-312556",
+      "bbox": [
+        63,
+        157,
+        178,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95235369",
+      "bbox": [
+        63,
+        245,
+        223,
+        256
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        63,
+        410,
+        166,
+        426
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "211 Elm Street, Brookfield, ZZ 54910",
+      "bbox": [
+        63,
+        586,
+        333,
+        600
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0136",
+      "bbox": [
+        63,
+        752,
+        159,
+        763
+      ]
+    }
+  ],
+  "synthetic": true
+}

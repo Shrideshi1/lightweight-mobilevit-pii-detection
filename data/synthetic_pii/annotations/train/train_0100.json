@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0100",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/04/2000",
+      "bbox": [
+        56,
+        156,
+        170,
+        173
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25847589",
+      "bbox": [
+        56,
+        244,
+        284,
+        260
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker53@example.com",
+      "bbox": [
+        56,
+        414,
+        389,
+        436
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        56,
+        501,
+        202,
+        523
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-687683",
+      "bbox": [
+        56,
+        582,
+        219,
+        598
+      ]
+    }
+  ],
+  "synthetic": true
+}

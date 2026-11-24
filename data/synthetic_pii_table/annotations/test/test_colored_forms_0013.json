@@ -1,0 +1,70 @@
+{
+  "image_id": "test_colored_forms_0013",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-4361",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        60,
+        313,
+        141,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "82 Willow Court, Brookfield, ZZ 39879",
+      "bbox": [
+        60,
+        389,
+        346,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@example.com",
+      "bbox": [
+        60,
+        465,
+        263,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-62411497",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-899270",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

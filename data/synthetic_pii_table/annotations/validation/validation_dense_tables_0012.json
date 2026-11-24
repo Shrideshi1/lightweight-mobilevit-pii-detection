@@ -1,0 +1,160 @@
+{
+  "image_id": "validation_dense_tables_0012",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-208766",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2868",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@sample.org",
+      "bbox": [
+        310,
+        339,
+        504,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-53015397",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "997 Birch Street, Lakewood, ZZ 23835",
+      "bbox": [
+        310,
+        425,
+        599,
+        438
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80093381",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/04/2000",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "581 Cedar Lane, Riverton, ZZ 22210",
+      "bbox": [
+        310,
+        647,
+        585,
+        660
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-969391",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        309,
+        826,
+        409,
+        840
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "432 Willow Court, Franklin, ZZ 27771",
+      "bbox": [
+        310,
+        869,
+        589,
+        882
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/09/1961",
+      "bbox": [
+        310,
+        912,
+        396,
+        924
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-388949",
+      "bbox": [
+        310,
+        955,
+        424,
+        966
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3973",
+      "bbox": [
+        310,
+        998,
+        416,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

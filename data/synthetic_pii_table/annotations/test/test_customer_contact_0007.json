@@ -1,0 +1,140 @@
+{
+  "image_id": "test_customer_contact_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-300576",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/28/2002",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "619 Oak Avenue, Fairview, ZZ 23522",
+      "bbox": [
+        260,
+        306,
+        537,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-41146652",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2334",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@demo.net",
+      "bbox": [
+        260,
+        450,
+        442,
+        464
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2219",
+      "bbox": [
+        260,
+        561,
+        366,
+        572
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-825692",
+      "bbox": [
+        260,
+        609,
+        374,
+        620
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54501891",
+      "bbox": [
+        260,
+        657,
+        381,
+        668
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "390 Maple Drive, Lakewood, ZZ 71782",
+      "bbox": [
+        260,
+        705,
+        550,
+        719
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Bennett",
+      "bbox": [
+        260,
+        753,
+        392,
+        764
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/28/1961",
+      "bbox": [
+        260,
+        801,
+        346,
+        813
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@sample.org",
+      "bbox": [
+        260,
+        849,
+        463,
+        863
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

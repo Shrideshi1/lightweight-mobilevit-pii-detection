@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0017",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "alex.turner@example.com",
+      "bbox": [
+        260,
+        210,
+        459,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7416",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/2000",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-90985221",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9936",
+      "bbox": [
+        260,
+        495,
+        366,
+        506
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-399752",
+      "bbox": [
+        260,
+        543,
+        374,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "294 Maple Drive, Franklin, ZZ 46445",
+      "bbox": [
+        260,
+        591,
+        534,
+        605
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@sample.org",
+      "bbox": [
+        259,
+        639,
+        463,
+        653
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/08/1997",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36941159",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        260,
+        783,
+        353,
+        797
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

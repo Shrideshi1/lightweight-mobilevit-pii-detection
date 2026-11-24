@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0387",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "585 Maple Street, Oakridge, ZZ 60341",
+      "bbox": [
+        300,
+        179,
+        607,
+        196
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-829122",
+      "bbox": [
+        300,
+        280,
+        427,
+        292
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1982",
+      "bbox": [
+        300,
+        379,
+        389,
+        392
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        300,
+        480,
+        412,
+        492
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        300,
+        579,
+        419,
+        596
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker79@example.com",
+      "bbox": [
+        300,
+        679,
+        562,
+        696
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11322979",
+      "bbox": [
+        300,
+        780,
+        476,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

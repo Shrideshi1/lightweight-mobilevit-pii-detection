@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_customer_contact_0000",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        260,
+        210,
+        364,
+        224
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@demo.net",
+      "bbox": [
+        259,
+        258,
+        445,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-270357",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9640",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91950008",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

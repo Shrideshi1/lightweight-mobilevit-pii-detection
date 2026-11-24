@@ -1,0 +1,60 @@
+{
+  "image_id": "test_account_statement_0001",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-41640925",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-651395",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9823",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        260,
+        354,
+        366,
+        368
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "594 Willow Court, Brookfield, ZZ 51904",
+      "bbox": [
+        260,
+        402,
+        555,
+        415
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

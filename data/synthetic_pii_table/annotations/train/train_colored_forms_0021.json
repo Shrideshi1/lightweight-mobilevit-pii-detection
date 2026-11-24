@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/17/1990",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5367",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.morgan@sample.org",
+      "bbox": [
+        60,
+        389,
+        253,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28865203",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-468822",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@sample.org",
+      "bbox": [
+        60,
+        680,
+        254,
+        694
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/03/1977",
+      "bbox": [
+        60,
+        756,
+        146,
+        768
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        60,
+        832,
+        148,
+        846
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7534",
+      "bbox": [
+        60,
+        908,
+        166,
+        919
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-895063",
+      "bbox": [
+        60,
+        984,
+        174,
+        995
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

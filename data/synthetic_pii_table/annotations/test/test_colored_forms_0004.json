@@ -1,0 +1,110 @@
+{
+  "image_id": "test_colored_forms_0004",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9053",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/14/1962",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-938145",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "191 Oak Avenue, Lakewood, ZZ 34171",
+      "bbox": [
+        60,
+        465,
+        351,
+        478
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91901023",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        60,
+        710,
+        152,
+        721
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-660684",
+      "bbox": [
+        60,
+        786,
+        174,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22304488",
+      "bbox": [
+        60,
+        862,
+        181,
+        873
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/11/1993",
+      "bbox": [
+        60,
+        938,
+        146,
+        950
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "245 Cedar Lane, Lakewood, ZZ 12743",
+      "bbox": [
+        60,
+        1014,
+        346,
+        1027
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

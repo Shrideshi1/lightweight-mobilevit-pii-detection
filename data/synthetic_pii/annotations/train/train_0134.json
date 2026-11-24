@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0134",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/04/1963",
+      "bbox": [
+        71,
+        156,
+        158,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        71,
+        240,
+        178,
+        253
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-94030452",
+      "bbox": [
+        71,
+        325,
+        239,
+        338
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-769612",
+      "bbox": [
+        71,
+        496,
+        194,
+        510
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        70,
+        581,
+        169,
+        595
+      ]
+    }
+  ],
+  "synthetic": true
+}

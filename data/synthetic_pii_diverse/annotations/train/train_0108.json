@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0108",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks35@example.com",
+      "bbox": [
+        300,
+        180,
+        644,
+        202
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/06/1993",
+      "bbox": [
+        300,
+        280,
+        420,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-838914",
+      "bbox": [
+        300,
+        380,
+        470,
+        397
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        300,
+        480,
+        448,
+        497
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "797 Maple Street, Riverton, ZZ 56421",
+      "bbox": [
+        300,
+        580,
+        716,
+        602
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        300,
+        680,
+        449,
+        697
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66656280",
+      "bbox": [
+        300,
+        780,
+        537,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0117",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-704524",
+      "bbox": [
+        300,
+        180,
+        427,
+        192
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster79@example.com",
+      "bbox": [
+        300,
+        279,
+        573,
+        296
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "327 Elm Street, Riverton, ZZ 79317",
+      "bbox": [
+        300,
+        379,
+        594,
+        395
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1979",
+      "bbox": [
+        300,
+        479,
+        390,
+        492
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0173",
+      "bbox": [
+        300,
+        580,
+        412,
+        592
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        300,
+        680,
+        425,
+        696
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87773427",
+      "bbox": [
+        300,
+        780,
+        478,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

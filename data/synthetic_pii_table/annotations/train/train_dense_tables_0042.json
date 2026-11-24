@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0042",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-99770017",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.turner@example.com",
+      "bbox": [
+        310,
+        253,
+        509,
+        267
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8118",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        309,
+        339,
+        410,
+        353
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/27/1987",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "238 Cedar Lane, Lakewood, ZZ 22287",
+      "bbox": [
+        310,
+        518,
+        596,
+        531
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-134669",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        309,
+        604,
+        414,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-52166828",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/16/1973",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2867",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

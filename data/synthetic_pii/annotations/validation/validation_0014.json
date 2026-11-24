@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/05/1987",
+      "bbox": [
+        92,
+        155,
+        224,
+        171
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "732 Pine Street, Fairview, ZZ 80026",
+      "bbox": [
+        92,
+        321,
+        554,
+        341
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        92,
+        409,
+        277,
+        429
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-667296",
+      "bbox": [
+        92,
+        501,
+        264,
+        515
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41226042",
+      "bbox": [
+        92,
+        585,
+        316,
+        599
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett50@example.com",
+      "bbox": [
+        92,
+        669,
+        462,
+        690
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0110",
+      "bbox": [
+        92,
+        750,
+        250,
+        764
+      ]
+    }
+  ],
+  "synthetic": true
+}

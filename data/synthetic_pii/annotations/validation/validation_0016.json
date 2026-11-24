@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0016",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.carter12@example.com",
+      "bbox": [
+        69,
+        247,
+        298,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        68,
+        336,
+        170,
+        349
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-802905",
+      "bbox": [
+        69,
+        591,
+        196,
+        605
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/13/1997",
+      "bbox": [
+        69,
+        676,
+        157,
+        689
+      ]
+    }
+  ],
+  "synthetic": true
+}

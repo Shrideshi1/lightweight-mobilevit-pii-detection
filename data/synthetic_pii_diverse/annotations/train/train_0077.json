@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0077",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-598588",
+      "bbox": [
+        105,
+        176,
+        239,
+        189
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73136741",
+      "bbox": [
+        102,
+        305,
+        287,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Rivera",
+      "bbox": [
+        115,
+        428,
+        217,
+        446
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/07/1969",
+      "bbox": [
+        98,
+        552,
+        189,
+        565
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0164",
+      "bbox": [
+        70,
+        679,
+        183,
+        692
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.rivera10@example.com",
+      "bbox": [
+        113,
+        801,
+        346,
+        819
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "302 Lake Street, Oakridge, ZZ 45350",
+      "bbox": [
+        85,
+        932,
+        385,
+        950
+      ]
+    }
+  ],
+  "synthetic": true
+}

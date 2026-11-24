@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0030",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-75144233",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "835 Maple Drive, Greenville, ZZ 99651",
+      "bbox": [
+        310,
+        253,
+        601,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-851062",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4104",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@sample.org",
+      "bbox": [
+        310,
+        382,
+        514,
+        396
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/22/1993",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@example.com",
+      "bbox": [
+        310,
+        561,
+        531,
+        575
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19589485",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        310,
+        647,
+        413,
+        658
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "372 Willow Court, Lakewood, ZZ 56853",
+      "bbox": [
+        310,
+        690,
+        605,
+        703
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9648",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

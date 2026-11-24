@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0333",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        300,
+        182,
+        474,
+        201
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84421406",
+      "bbox": [
+        300,
+        282,
+        576,
+        301
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/10/1992",
+      "bbox": [
+        300,
+        381,
+        438,
+        401
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker98@example.com",
+      "bbox": [
+        300,
+        481,
+        684,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        300,
+        581,
+        470,
+        607
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "454 Elm Street, Riverton, ZZ 24687",
+      "bbox": [
+        300,
+        681,
+        741,
+        705
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-833672",
+      "bbox": [
+        300,
+        782,
+        498,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

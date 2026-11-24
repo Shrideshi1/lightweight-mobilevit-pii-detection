@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0215",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        87,
+        176,
+        211,
+        192
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter10@example.com",
+      "bbox": [
+        98,
+        310,
+        398,
+        332
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/10/1963",
+      "bbox": [
+        111,
+        430,
+        226,
+        447
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-135027",
+      "bbox": [
+        77,
+        546,
+        239,
+        562
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        104,
+        666,
+        247,
+        682
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25563482",
+      "bbox": [
+        109,
+        786,
+        335,
+        802
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "859 Elm Street, Oakridge, ZZ 10117",
+      "bbox": [
+        101,
+        920,
+        469,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

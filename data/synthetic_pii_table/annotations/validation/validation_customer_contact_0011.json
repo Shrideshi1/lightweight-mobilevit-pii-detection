@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_customer_contact_0011",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-881239",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "306 Pine Road, Brookfield, ZZ 85557",
+      "bbox": [
+        260,
+        306,
+        535,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@sample.org",
+      "bbox": [
+        260,
+        354,
+        438,
+        368
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2805",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1990",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-48280140",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

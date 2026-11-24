@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0007",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/02/1982",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2869",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-77690859",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "142 Cedar Lane, Lakewood, ZZ 20352",
+      "bbox": [
+        60,
+        465,
+        346,
+        478
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

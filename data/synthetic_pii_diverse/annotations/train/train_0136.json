@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0136",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett75@example.com",
+      "bbox": [
+        60,
+        215,
+        357,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/24/1994",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-54899106",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        450,
+        390,
+        584,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "293 Birch Street, Fairview, ZZ 17305",
+      "bbox": [
+        450,
+        564,
+        775,
+        582
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-385053",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

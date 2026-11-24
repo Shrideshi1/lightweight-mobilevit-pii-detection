@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/21/2001",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "746 Oak Avenue, Lakewood, ZZ 76740",
+      "bbox": [
+        260,
+        258,
+        551,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett@example.com",
+      "bbox": [
+        260,
+        306,
+        498,
+        320
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        259,
+        354,
+        371,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65464932",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-722838",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5909",
+      "bbox": [
+        260,
+        498,
+        366,
+        509
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/24/1991",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "756 Willow Court, Brookfield, ZZ 83157",
+      "bbox": [
+        260,
+        687,
+        555,
+        700
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        260,
+        735,
+        355,
+        746
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3995",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-895440",
+      "bbox": [
+        260,
+        831,
+        374,
+        842
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@demo.net",
+      "bbox": [
+        260,
+        972,
+        438,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

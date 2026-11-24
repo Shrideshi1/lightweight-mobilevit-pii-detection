@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0284",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        90,
+        157,
+        196,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/18/1988",
+      "bbox": [
+        90,
+        412,
+        172,
+        424
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "606 Lake Street, Brookfield, ZZ 66357",
+      "bbox": [
+        90,
+        497,
+        366,
+        513
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker74@example.com",
+      "bbox": [
+        88,
+        581,
+        319,
+        597
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79367868",
+      "bbox": [
+        90,
+        662,
+        249,
+        674
+      ]
+    }
+  ],
+  "synthetic": true
+}

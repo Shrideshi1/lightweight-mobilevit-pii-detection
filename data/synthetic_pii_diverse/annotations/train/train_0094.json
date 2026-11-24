@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0094",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/08/1978",
+      "bbox": [
+        60,
+        215,
+        163,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "252 Maple Street, Riverton, ZZ 91611",
+      "bbox": [
+        450,
+        214,
+        783,
+        233
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14747413",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-908790",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        60,
+        565,
+        172,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes25@example.com",
+      "bbox": [
+        450,
+        565,
+        718,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

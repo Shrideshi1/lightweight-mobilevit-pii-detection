@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0027",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-58672080",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        259,
+        258,
+        369,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@demo.net",
+      "bbox": [
+        260,
+        306,
+        460,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-315341",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

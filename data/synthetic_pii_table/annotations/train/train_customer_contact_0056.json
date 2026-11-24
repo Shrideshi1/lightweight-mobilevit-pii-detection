@@ -1,0 +1,60 @@
+{
+  "image_id": "train_customer_contact_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/26/1968",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        259,
+        258,
+        359,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "345 Oak Avenue, Fairview, ZZ 97359",
+      "bbox": [
+        260,
+        306,
+        537,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-289422",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@example.com",
+      "bbox": [
+        260,
+        402,
+        481,
+        416
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

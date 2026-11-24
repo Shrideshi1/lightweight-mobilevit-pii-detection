@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/17/1987",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker67@example.com",
+      "bbox": [
+        450,
+        215,
+        736,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-856414",
+      "bbox": [
+        60,
+        391,
+        209,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        60,
+        565,
+        184,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "911 Maple Street, Brookfield, ZZ 37859",
+      "bbox": [
+        450,
+        564,
+        780,
+        582
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24919220",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

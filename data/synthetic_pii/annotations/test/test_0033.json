@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0033",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/06/1961",
+      "bbox": [
+        71,
+        156,
+        161,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        71,
+        322,
+        183,
+        334
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        71,
+        408,
+        176,
+        425
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "661 Maple Street, Riverton, ZZ 57113",
+      "bbox": [
+        71,
+        493,
+        371,
+        510
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins67@example.com",
+      "bbox": [
+        71,
+        577,
+        314,
+        594
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-776515",
+      "bbox": [
+        71,
+        661,
+        198,
+        673
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70458867",
+      "bbox": [
+        71,
+        922,
+        248,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

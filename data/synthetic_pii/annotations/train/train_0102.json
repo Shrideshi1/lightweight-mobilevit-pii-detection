@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0102",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/23/1970",
+      "bbox": [
+        65,
+        243,
+        165,
+        258
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "604 Birch Street, Riverton, ZZ 86410",
+      "bbox": [
+        65,
+        410,
+        406,
+        428
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-19021730",
+      "bbox": [
+        65,
+        587,
+        263,
+        601
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins78@example.com",
+      "bbox": [
+        65,
+        669,
+        357,
+        689
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0282",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-395179",
+      "bbox": [
+        300,
+        182,
+        498,
+        201
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        300,
+        281,
+        495,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        300,
+        382,
+        473,
+        401
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "657 Lake Street, Brookfield, ZZ 67929",
+      "bbox": [
+        300,
+        481,
+        795,
+        505
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera69@example.com",
+      "bbox": [
+        300,
+        581,
+        723,
+        607
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85432212",
+      "bbox": [
+        300,
+        682,
+        577,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/10/1960",
+      "bbox": [
+        300,
+        781,
+        440,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

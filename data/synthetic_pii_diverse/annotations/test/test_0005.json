@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0005",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        110,
+        181,
+        228,
+        199
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed51@example.com",
+      "bbox": [
+        79,
+        306,
+        370,
+        330
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96956870",
+      "bbox": [
+        111,
+        421,
+        351,
+        438
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/1969",
+      "bbox": [
+        98,
+        548,
+        216,
+        565
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "725 Elm Street, Riverton, ZZ 54828",
+      "bbox": [
+        89,
+        668,
+        465,
+        690
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-464129",
+      "bbox": [
+        70,
+        786,
+        245,
+        803
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0196",
+      "bbox": [
+        112,
+        903,
+        259,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

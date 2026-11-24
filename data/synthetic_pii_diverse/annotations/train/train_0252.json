@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0252",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        300,
+        180,
+        425,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "484 Pine Street, Riverton, ZZ 83123",
+      "bbox": [
+        300,
+        279,
+        620,
+        297
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1974",
+      "bbox": [
+        300,
+        379,
+        400,
+        394
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-492852",
+      "bbox": [
+        300,
+        480,
+        441,
+        494
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed19@example.com",
+      "bbox": [
+        300,
+        579,
+        575,
+        598
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        300,
+        679,
+        421,
+        698
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11166077",
+      "bbox": [
+        300,
+        780,
+        494,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,170 @@
+{
+  "image_id": "test_dense_tables_0005",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-854698",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Collins",
+      "bbox": [
+        309,
+        253,
+        406,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-49643737",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "502 Cedar Lane, Greenville, ZZ 62589",
+      "bbox": [
+        310,
+        339,
+        597,
+        352
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes@sample.org",
+      "bbox": [
+        310,
+        382,
+        498,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5724",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7077",
+      "bbox": [
+        310,
+        531,
+        416,
+        542
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/1992",
+      "bbox": [
+        310,
+        574,
+        396,
+        586
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61711443",
+      "bbox": [
+        310,
+        617,
+        431,
+        628
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        310,
+        660,
+        394,
+        674
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "726 Willow Court, Greenville, ZZ 36107",
+      "bbox": [
+        310,
+        703,
+        606,
+        716
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-903812",
+      "bbox": [
+        310,
+        809,
+        424,
+        820
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.mitchell@sample.org",
+      "bbox": [
+        310,
+        852,
+        505,
+        866
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "542 Cedar Lane, Brookfield, ZZ 62035",
+      "bbox": [
+        310,
+        895,
+        597,
+        908
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-25092911",
+      "bbox": [
+        310,
+        938,
+        431,
+        949
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4899",
+      "bbox": [
+        310,
+        981,
+        416,
+        992
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

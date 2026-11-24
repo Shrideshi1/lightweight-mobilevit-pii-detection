@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0166",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        60,
+        215,
+        181,
+        234
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster93@example.com",
+      "bbox": [
+        450,
+        215,
+        729,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "246 Maple Street, Oakridge, ZZ 30387",
+      "bbox": [
+        450,
+        389,
+        774,
+        407
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1997",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-12439838",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-803295",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

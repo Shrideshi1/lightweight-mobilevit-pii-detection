@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0091",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/28/1968",
+      "bbox": [
+        82,
+        156,
+        169,
+        169
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        80,
+        245,
+        183,
+        262
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18964872",
+      "bbox": [
+        82,
+        327,
+        250,
+        340
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker21@example.com",
+      "bbox": [
+        82,
+        498,
+        315,
+        515
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-633558",
+      "bbox": [
+        82,
+        588,
+        205,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "131 Maple Street, Oakridge, ZZ 84511",
+      "bbox": [
+        82,
+        760,
+        375,
+        777
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        82,
+        928,
+        190,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

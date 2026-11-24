@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0029",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        92,
+        182,
+        234,
+        198
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        95,
+        291,
+        247,
+        313
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/1976",
+      "bbox": [
+        93,
+        419,
+        206,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker64@example.com",
+      "bbox": [
+        83,
+        536,
+        418,
+        558
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95269099",
+      "bbox": [
+        98,
+        660,
+        324,
+        676
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-470936",
+      "bbox": [
+        108,
+        778,
+        270,
+        794
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "767 Lake Street, Oakridge, ZZ 19390",
+      "bbox": [
+        66,
+        900,
+        446,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

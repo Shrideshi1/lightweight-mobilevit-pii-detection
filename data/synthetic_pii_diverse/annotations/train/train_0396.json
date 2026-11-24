@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0396",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-38090971",
+      "bbox": [
+        300,
+        180,
+        477,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/16/1974",
+      "bbox": [
+        300,
+        279,
+        390,
+        292
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.carter49@example.com",
+      "bbox": [
+        300,
+        379,
+        540,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "732 Oak Street, Oakridge, ZZ 65818",
+      "bbox": [
+        300,
+        479,
+        591,
+        496
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0141",
+      "bbox": [
+        300,
+        580,
+        412,
+        592
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Carter",
+      "bbox": [
+        300,
+        679,
+        403,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-171780",
+      "bbox": [
+        300,
+        780,
+        427,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

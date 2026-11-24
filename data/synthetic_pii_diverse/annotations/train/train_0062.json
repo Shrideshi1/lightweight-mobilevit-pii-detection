@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0062",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes66@example.com",
+      "bbox": [
+        84,
+        175,
+        396,
+        197
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34429433",
+      "bbox": [
+        91,
+        297,
+        317,
+        313
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        104,
+        431,
+        240,
+        453
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-425506",
+      "bbox": [
+        78,
+        559,
+        240,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "252 Lake Street, Fairview, ZZ 28816",
+      "bbox": [
+        105,
+        679,
+        476,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        96,
+        796,
+        239,
+        812
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/19/1962",
+      "bbox": [
+        108,
+        922,
+        223,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

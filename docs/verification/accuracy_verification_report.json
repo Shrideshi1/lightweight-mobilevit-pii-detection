@@ -1,0 +1,30 @@
+{
+  "verified_at_utc": "2026-11-24T04:47:20.886058+00:00",
+  "generated_run": "generated_results/accuracy/20261124T043639_994761Z",
+  "subprocess_exit_code": 0,
+  "execution_outside_repository": true,
+  "documents": 195,
+  "ground_truth_regions": 1455,
+  "inference_executions": 780,
+  "prediction_records_independently_verified": 780,
+  "document_metric_mismatches": 0,
+  "portable_file_references_verified": 1560,
+  "exact_historical_count_matches": 4,
+  "exact_historical_count_reproduction": true,
+  "evaluation_elapsed_seconds": 623.544953826,
+  "subprocess_elapsed_seconds": 647.4912225580001,
+  "verified_manifest_artifacts": 2970,
+  "all_manifest_artifacts_unchanged": true,
+  "protected_application_files_unchanged": true,
+  "final_model_unchanged": true,
+  "historical_results_unchanged": true,
+  "fresh_environment_execution_verified": false,
+  "generated_file_checksums": {
+    "accuracy_per_document.csv": "54cc91c7c407ac8e9cd8581ce980882e08931b9a349a38b7f95826dd136284eb",
+    "accuracy_per_class.csv": "f9a2076a07d886915eba2d3043ee12f78efc59126c06d12301d8291bb890d3e5",
+    "accuracy_summary.csv": "a2735a4fb7d402a40460fd043b35a88d37cd7a16284f9f0dd2063c91b2f68826",
+    "accuracy_predictions.json": "364b4aa78646624b4ffcf8ce48b41abd2c95ee9fdd1b9113a6b2f27182904477",
+    "accuracy_reproduction.csv": "c1ad185c87fc6320fae25701d4c17e5c1ffe3095e39b80a5e9fbfea24f69c59b",
+    "evaluation_report.json": "1a6b9dab5335ea590a7d28fdbd44a8318cdda0e5ae8fe658ba4814ee2d6db2df"
+  }
+}

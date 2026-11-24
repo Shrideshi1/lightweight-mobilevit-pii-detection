@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0446",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Collins",
+      "bbox": [
+        66,
+        180,
+        164,
+        196
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "255 Oak Street, Brookfield, ZZ 29515",
+      "bbox": [
+        84,
+        300,
+        344,
+        314
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/22/1964",
+      "bbox": [
+        70,
+        425,
+        148,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.collins42@example.com",
+      "bbox": [
+        76,
+        555,
+        290,
+        571
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-710027",
+      "bbox": [
+        76,
+        670,
+        191,
+        681
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68106013",
+      "bbox": [
+        71,
+        795,
+        228,
+        806
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        99,
+        917,
+        196,
+        928
+      ]
+    }
+  ],
+  "synthetic": true
+}

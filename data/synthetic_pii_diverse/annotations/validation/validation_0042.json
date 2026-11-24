@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0042",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "453 Cedar Street, Oakridge, ZZ 36872",
+      "bbox": [
+        300,
+        181,
+        793,
+        207
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.carter69@example.com",
+      "bbox": [
+        300,
+        281,
+        693,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/25/1991",
+      "bbox": [
+        300,
+        381,
+        440,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51267305",
+      "bbox": [
+        300,
+        482,
+        577,
+        501
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-113390",
+      "bbox": [
+        300,
+        582,
+        496,
+        601
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        300,
+        682,
+        467,
+        707
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        300,
+        782,
+        474,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

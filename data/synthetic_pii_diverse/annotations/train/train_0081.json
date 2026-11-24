@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0081",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/12/1973",
+      "bbox": [
+        300,
+        180,
+        420,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        300,
+        280,
+        452,
+        302
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34090853",
+      "bbox": [
+        300,
+        380,
+        537,
+        397
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "336 Willow Street, Fairview, ZZ 48410",
+      "bbox": [
+        300,
+        480,
+        722,
+        501
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker72@example.com",
+      "bbox": [
+        300,
+        580,
+        647,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-291804",
+      "bbox": [
+        300,
+        680,
+        470,
+        697
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        300,
+        780,
+        450,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

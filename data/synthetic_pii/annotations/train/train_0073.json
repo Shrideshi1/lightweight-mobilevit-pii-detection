@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0073",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        75,
+        245,
+        184,
+        260
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "280 Lake Street, Brookfield, ZZ 65089",
+      "bbox": [
+        75,
+        324,
+        362,
+        338
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        75,
+        413,
+        181,
+        425
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-63476511",
+      "bbox": [
+        75,
+        498,
+        241,
+        510
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-989186",
+      "bbox": [
+        75,
+        662,
+        195,
+        674
+      ]
+    }
+  ],
+  "synthetic": true
+}

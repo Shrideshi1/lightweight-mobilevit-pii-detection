@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0065",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/10/1969",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "558 Cedar Lane, Brookfield, ZZ 32483",
+      "bbox": [
+        60,
+        313,
+        347,
+        326
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-63762758",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        60,
+        465,
+        167,
+        479
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.turner@demo.net",
+      "bbox": [
+        60,
+        541,
+        228,
+        555
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3502",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/05/1983",
+      "bbox": [
+        60,
+        756,
+        146,
+        768
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes@demo.net",
+      "bbox": [
+        60,
+        832,
+        227,
+        846
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-780427",
+      "bbox": [
+        60,
+        908,
+        174,
+        919
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "874 Pine Road, Lakewood, ZZ 86117",
+      "bbox": [
+        60,
+        984,
+        335,
+        997
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

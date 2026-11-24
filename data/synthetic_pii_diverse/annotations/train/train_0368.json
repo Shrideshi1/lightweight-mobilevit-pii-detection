@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0368",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "318 Lake Street, Brookfield, ZZ 40339",
+      "bbox": [
+        75,
+        179,
+        482,
+        201
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        69,
+        294,
+        225,
+        318
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        86,
+        413,
+        233,
+        430
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/12/1981",
+      "bbox": [
+        86,
+        539,
+        204,
+        556
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-512746",
+      "bbox": [
+        86,
+        657,
+        261,
+        674
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32013967",
+      "bbox": [
+        103,
+        789,
+        343,
+        806
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett30@example.com",
+      "bbox": [
+        98,
+        905,
+        430,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

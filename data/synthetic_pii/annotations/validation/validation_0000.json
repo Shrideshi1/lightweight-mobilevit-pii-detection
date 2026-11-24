@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0000",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17420113",
+      "bbox": [
+        59,
+        156,
+        237,
+        170
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/15/1963",
+      "bbox": [
+        59,
+        243,
+        157,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        59,
+        325,
+        183,
+        339
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        59,
+        406,
+        215,
+        422
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-110860",
+      "bbox": [
+        59,
+        486,
+        184,
+        501
+      ]
+    }
+  ],
+  "synthetic": true
+}

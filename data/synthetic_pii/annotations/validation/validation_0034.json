@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0034",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker51@example.com",
+      "bbox": [
+        83,
+        155,
+        456,
+        177
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-186695",
+      "bbox": [
+        83,
+        240,
+        262,
+        256
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18202051",
+      "bbox": [
+        83,
+        416,
+        318,
+        431
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0192",
+      "bbox": [
+        83,
+        497,
+        249,
+        512
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "435 Cedar Street, Fairview, ZZ 16254",
+      "bbox": [
+        83,
+        660,
+        580,
+        681
+      ]
+    }
+  ],
+  "synthetic": true
+}

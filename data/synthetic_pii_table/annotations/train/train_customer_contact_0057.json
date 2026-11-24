@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-6378",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-101738",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/22/1991",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker@example.com",
+      "bbox": [
+        260,
+        354,
+        487,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-93531640",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        260,
+        450,
+        355,
+        464
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "848 Cedar Lane, Lakewood, ZZ 30213",
+      "bbox": [
+        260,
+        498,
+        546,
+        511
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-653502",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6160",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@sample.org",
+      "bbox": [
+        260,
+        735,
+        454,
+        749
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Collins",
+      "bbox": [
+        260,
+        783,
+        347,
+        794
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-25729701",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/13/1990",
+      "bbox": [
+        260,
+        879,
+        346,
+        891
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

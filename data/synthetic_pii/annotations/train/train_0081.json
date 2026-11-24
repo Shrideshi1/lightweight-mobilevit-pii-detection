@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0081",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45841939",
+      "bbox": [
+        62,
+        322,
+        235,
+        333
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan22@example.com",
+      "bbox": [
+        62,
+        405,
+        327,
+        422
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/1989",
+      "bbox": [
+        62,
+        574,
+        164,
+        586
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        61,
+        748,
+        184,
+        763
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        62,
+        836,
+        184,
+        847
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-796122",
+      "bbox": [
+        62,
+        922,
+        195,
+        933
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0153",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/21/2003",
+      "bbox": [
+        88,
+        243,
+        184,
+        257
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes67@example.com",
+      "bbox": [
+        88,
+        326,
+        346,
+        344
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "224 Oak Street, Oakridge, ZZ 96314",
+      "bbox": [
+        87,
+        503,
+        395,
+        521
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        87,
+        594,
+        205,
+        607
+      ]
+    }
+  ],
+  "synthetic": true
+}

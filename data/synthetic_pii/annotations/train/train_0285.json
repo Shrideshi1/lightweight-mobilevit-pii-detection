@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0285",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-199712",
+      "bbox": [
+        83,
+        157,
+        193,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        83,
+        332,
+        180,
+        343
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74450132",
+      "bbox": [
+        83,
+        417,
+        233,
+        428
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett35@example.com",
+      "bbox": [
+        83,
+        495,
+        296,
+        511
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        83,
+        737,
+        182,
+        752
+      ]
+    }
+  ],
+  "synthetic": true
+}

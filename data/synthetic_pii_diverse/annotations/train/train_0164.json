@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0164",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68259745",
+      "bbox": [
+        90,
+        179,
+        275,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-496637",
+      "bbox": [
+        81,
+        301,
+        215,
+        314
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter32@example.com",
+      "bbox": [
+        111,
+        421,
+        351,
+        439
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        75,
+        551,
+        188,
+        564
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/17/1974",
+      "bbox": [
+        65,
+        671,
+        156,
+        684
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "953 Cedar Street, Brookfield, ZZ 41058",
+      "bbox": [
+        81,
+        784,
+        402,
+        801
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        76,
+        904,
+        180,
+        921
+      ]
+    }
+  ],
+  "synthetic": true
+}

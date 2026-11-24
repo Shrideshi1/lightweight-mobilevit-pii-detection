@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0383",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-12710966",
+      "bbox": [
+        89,
+        177,
+        274,
+        190
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Brooks",
+      "bbox": [
+        107,
+        306,
+        222,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        81,
+        426,
+        194,
+        439
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.brooks14@example.com",
+      "bbox": [
+        77,
+        544,
+        330,
+        562
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-972941",
+      "bbox": [
+        66,
+        668,
+        200,
+        681
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/09/1984",
+      "bbox": [
+        108,
+        786,
+        199,
+        799
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "251 Elm Street, Riverton, ZZ 94408",
+      "bbox": [
+        78,
+        906,
+        367,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

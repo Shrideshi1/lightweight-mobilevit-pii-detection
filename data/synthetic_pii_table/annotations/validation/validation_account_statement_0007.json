@@ -1,0 +1,130 @@
+{
+  "image_id": "validation_account_statement_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/23/1965",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "582 Oak Avenue, Fairview, ZZ 26884",
+      "bbox": [
+        260,
+        258,
+        537,
+        271
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@demo.net",
+      "bbox": [
+        260,
+        306,
+        462,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-44812593",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-201187",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@demo.net",
+      "bbox": [
+        260,
+        543,
+        446,
+        556
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-810479",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "166 Maple Drive, Greenville, ZZ 93399",
+      "bbox": [
+        260,
+        639,
+        551,
+        653
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/1998",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        260,
+        735,
+        357,
+        749
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33065859",
+      "bbox": [
+        260,
+        783,
+        381,
+        794
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6807",
+      "bbox": [
+        260,
+        831,
+        366,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0378",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.carter92@example.com",
+      "bbox": [
+        300,
+        181,
+        624,
+        206
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-514063",
+      "bbox": [
+        300,
+        282,
+        488,
+        300
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Carter",
+      "bbox": [
+        300,
+        381,
+        438,
+        406
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/16/1983",
+      "bbox": [
+        300,
+        482,
+        428,
+        500
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "600 Maple Street, Brookfield, ZZ 10710",
+      "bbox": [
+        300,
+        581,
+        753,
+        606
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47110202",
+      "bbox": [
+        300,
+        682,
+        558,
+        700
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        300,
+        782,
+        459,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

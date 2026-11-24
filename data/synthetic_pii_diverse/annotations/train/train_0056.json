@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "619 Birch Street, Fairview, ZZ 20070",
+      "bbox": [
+        112,
+        178,
+        437,
+        196
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-376931",
+      "bbox": [
+        75,
+        294,
+        216,
+        308
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett83@example.com",
+      "bbox": [
+        73,
+        417,
+        358,
+        436
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        110,
+        546,
+        241,
+        565
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/28/1976",
+      "bbox": [
+        106,
+        671,
+        206,
+        686
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        83,
+        795,
+        208,
+        809
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47281822",
+      "bbox": [
+        66,
+        906,
+        263,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0201",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11534426",
+      "bbox": [
+        64,
+        155,
+        258,
+        168
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        64,
+        316,
+        201,
+        329
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "867 Lake Street, Brookfield, ZZ 31366",
+      "bbox": [
+        64,
+        399,
+        486,
+        416
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster72@example.com",
+      "bbox": [
+        64,
+        484,
+        361,
+        502
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0180",
+      "bbox": [
+        64,
+        568,
+        201,
+        581
+      ]
+    }
+  ],
+  "synthetic": true
+}

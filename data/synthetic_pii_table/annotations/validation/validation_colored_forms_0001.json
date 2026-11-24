@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_colored_forms_0001",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-6850",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        59,
+        313,
+        153,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "11 Cedar Lane, Fairview, ZZ 17217",
+      "bbox": [
+        60,
+        389,
+        323,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan@demo.net",
+      "bbox": [
+        60,
+        465,
+        250,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71424282",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/12/1993",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-293149",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

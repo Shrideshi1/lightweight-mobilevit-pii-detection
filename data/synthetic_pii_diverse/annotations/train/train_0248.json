@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0248",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "884 Birch Street, Riverton, ZZ 34951",
+      "bbox": [
+        110,
+        184,
+        456,
+        204
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-580413",
+      "bbox": [
+        114,
+        308,
+        269,
+        323
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster29@example.com",
+      "bbox": [
+        112,
+        425,
+        387,
+        446
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        83,
+        543,
+        202,
+        563
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        111,
+        664,
+        241,
+        679
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/11/1988",
+      "bbox": [
+        75,
+        795,
+        178,
+        810
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59570013",
+      "bbox": [
+        99,
+        912,
+        312,
+        927
+      ]
+    }
+  ],
+  "synthetic": true
+}

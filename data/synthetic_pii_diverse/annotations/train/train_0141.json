@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0141",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        300,
+        180,
+        423,
+        194
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-621327",
+      "bbox": [
+        300,
+        280,
+        441,
+        294
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        300,
+        379,
+        420,
+        398
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker51@example.com",
+      "bbox": [
+        300,
+        479,
+        575,
+        498
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "122 Maple Street, Oakridge, ZZ 18239",
+      "bbox": [
+        300,
+        579,
+        641,
+        598
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62626823",
+      "bbox": [
+        300,
+        680,
+        497,
+        694
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/16/1960",
+      "bbox": [
+        300,
+        779,
+        400,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,140 @@
+{
+  "image_id": "train_account_statement_0074",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-51448445",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "652 Cedar Lane, Franklin, ZZ 15129",
+      "bbox": [
+        260,
+        258,
+        530,
+        271
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        260,
+        306,
+        357,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-757705",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/1990",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6856",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@demo.net",
+      "bbox": [
+        260,
+        498,
+        439,
+        512
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@demo.net",
+      "bbox": [
+        260,
+        609,
+        451,
+        622
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "914 Maple Drive, Lakewood, ZZ 22802",
+      "bbox": [
+        260,
+        657,
+        550,
+        671
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84877505",
+      "bbox": [
+        260,
+        705,
+        381,
+        716
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6031",
+      "bbox": [
+        260,
+        753,
+        366,
+        764
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/17/1962",
+      "bbox": [
+        260,
+        801,
+        346,
+        813
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Turner",
+      "bbox": [
+        259,
+        849,
+        360,
+        863
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0342",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        300,
+        182,
+        474,
+        201
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        300,
+        281,
+        483,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "871 Pine Street, Fairview, ZZ 16084",
+      "bbox": [
+        300,
+        381,
+        763,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins89@example.com",
+      "bbox": [
+        300,
+        481,
+        707,
+        507
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-299992",
+      "bbox": [
+        300,
+        582,
+        498,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/01/1974",
+      "bbox": [
+        300,
+        681,
+        441,
+        702
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81983375",
+      "bbox": [
+        300,
+        782,
+        577,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

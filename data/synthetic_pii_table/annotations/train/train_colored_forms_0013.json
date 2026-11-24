@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0013",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88632330",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        59,
+        313,
+        153,
+        327
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-408297",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@demo.net",
+      "bbox": [
+        59,
+        465,
+        245,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "856 Pine Road, Riverton, ZZ 28609",
+      "bbox": [
+        60,
+        541,
+        323,
+        554
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        66,
+        242,
+        230,
+        257
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-756616",
+      "bbox": [
+        66,
+        324,
+        230,
+        338
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        66,
+        582,
+        217,
+        596
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster34@example.com",
+      "bbox": [
+        65,
+        671,
+        407,
+        691
+      ]
+    }
+  ],
+  "synthetic": true
+}

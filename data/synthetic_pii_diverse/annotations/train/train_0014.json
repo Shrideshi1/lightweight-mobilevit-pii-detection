@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0014",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        81,
+        177,
+        196,
+        196
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57991828",
+      "bbox": [
+        80,
+        290,
+        277,
+        304
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/23/1971",
+      "bbox": [
+        110,
+        408,
+        210,
+        423
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-498105",
+      "bbox": [
+        73,
+        534,
+        214,
+        548
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        79,
+        655,
+        204,
+        669
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "902 Willow Street, Oakridge, ZZ 29096",
+      "bbox": [
+        99,
+        793,
+        444,
+        812
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera97@example.com",
+      "bbox": [
+        79,
+        915,
+        343,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

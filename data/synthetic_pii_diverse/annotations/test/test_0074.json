@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0074",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/06/1985",
+      "bbox": [
+        84,
+        183,
+        202,
+        200
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-166359",
+      "bbox": [
+        73,
+        305,
+        248,
+        322
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        83,
+        431,
+        213,
+        448
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter38@example.com",
+      "bbox": [
+        65,
+        551,
+        370,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "952 Lake Street, Oakridge, ZZ 47130",
+      "bbox": [
+        98,
+        689,
+        489,
+        713
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70525708",
+      "bbox": [
+        101,
+        812,
+        341,
+        829
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0169",
+      "bbox": [
+        108,
+        943,
+        255,
+        960
+      ]
+    }
+  ],
+  "synthetic": true
+}

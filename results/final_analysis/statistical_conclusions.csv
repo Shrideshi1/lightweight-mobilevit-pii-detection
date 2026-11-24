@@ -1,0 +1,17 @@
+Model,Baseline,Metric,Observed,CI_Lower,CI_Upper,Null_Value,CI_Excludes_Null,Interpretation,Statistical_Conclusion
+MobileViT Primary,OCR+NER Optimized,Precision_Difference_pp,1.7539843268468802,-0.8919338200721607,4.336787673720821,0.0,False,Inconclusive,Inconclusive difference
+MobileViT Primary,OCR+NER Optimized,Recall_Difference_pp,3.161512027491409,1.099637475926132,5.216197666437883,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,F1_Difference_pp,2.378700782565568,0.2497656975275237,4.432404299016572,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,F2_Difference_pp,2.8265155407831366,0.8594040855561184,4.7551799937853385,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,FN_Reduction,46.0,16.0,76.02499999999964,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,Latency_Reduction_ms,319.4383825589744,288.6440256501287,356.7798716474365,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,Latency_Reduction_Percent,45.40776705309242,43.16042049399548,47.73040648140584,0.0,True,Positive difference,Evidence of improvement
+MobileViT Primary,OCR+NER Optimized,CPU_Speedup,1.831762406517658,1.759337434746673,1.9131581722894355,1.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,Precision_Difference_pp,-4.828825543994897,-7.389541422556178,-2.2954972303435506,0.0,True,Negative difference,Evidence of worse performance
+MobileViT Privacy,OCR+NER Optimized,Recall_Difference_pp,6.04810996563574,4.095471261720592,8.016175110247694,0.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,F1_Difference_pp,-0.3939356281844164,-2.49856589718419,1.6807619413533543,0.0,False,Inconclusive,Inconclusive difference
+MobileViT Privacy,OCR+NER Optimized,F2_Difference_pp,3.169832677525508,1.2536294839441091,5.0761001418733285,0.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,FN_Reduction,88.0,59.0,118.0,0.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,Latency_Reduction_ms,320.5574682,290.82535526538527,356.71256535923084,0.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,Latency_Reduction_Percent,45.56684367905415,43.44112390434552,47.72686295441338,0.0,True,Positive difference,Evidence of improvement
+MobileViT Privacy,OCR+NER Optimized,CPU_Speedup,1.8371155883444523,1.7680690796841323,1.9130284818159131,1.0,True,Positive difference,Evidence of improvement

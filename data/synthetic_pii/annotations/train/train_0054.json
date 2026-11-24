@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0054",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        70,
+        157,
+        182,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53869651",
+      "bbox": [
+        70,
+        332,
+        227,
+        343
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/01/1961",
+      "bbox": [
+        70,
+        417,
+        147,
+        428
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan38@example.com",
+      "bbox": [
+        70,
+        500,
+        301,
+        516
+      ]
+    }
+  ],
+  "synthetic": true
+}

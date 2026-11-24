@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0063",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        59,
+        156,
+        148,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-659797",
+      "bbox": [
+        59,
+        327,
+        193,
+        340
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-86823712",
+      "bbox": [
+        59,
+        498,
+        244,
+        511
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed78@example.com",
+      "bbox": [
+        59,
+        578,
+        280,
+        596
+      ]
+    }
+  ],
+  "synthetic": true
+}

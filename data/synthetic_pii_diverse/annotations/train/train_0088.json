@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0088",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera23@example.com",
+      "bbox": [
+        59,
+        215,
+        346,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95975135",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        60,
+        391,
+        189,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-158592",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/03/2001",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        450,
+        565,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "130 Oak Street, Oakridge, ZZ 98497",
+      "bbox": [
+        60,
+        740,
+        400,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

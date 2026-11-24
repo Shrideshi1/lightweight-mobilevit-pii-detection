@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0407",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "272 Willow Street, Oakridge, ZZ 48029",
+      "bbox": [
+        107,
+        176,
+        452,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.foster93@example.com",
+      "bbox": [
+        99,
+        295,
+        351,
+        314
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/16/1999",
+      "bbox": [
+        89,
+        418,
+        189,
+        433
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Foster",
+      "bbox": [
+        93,
+        534,
+        200,
+        553
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-394923",
+      "bbox": [
+        67,
+        659,
+        208,
+        673
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        94,
+        779,
+        219,
+        793
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45813614",
+      "bbox": [
+        101,
+        900,
+        298,
+        914
+      ]
+    }
+  ],
+  "synthetic": true
+}

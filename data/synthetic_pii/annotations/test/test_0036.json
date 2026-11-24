@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0036",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59460209",
+      "bbox": [
+        78,
+        244,
+        282,
+        257
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        78,
+        333,
+        222,
+        346
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster20@example.com",
+      "bbox": [
+        78,
+        416,
+        402,
+        435
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        78,
+        579,
+        234,
+        598
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "468 Cedar Street, Brookfield, ZZ 20359",
+      "bbox": [
+        78,
+        664,
+        534,
+        682
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1960",
+      "bbox": [
+        78,
+        750,
+        198,
+        765
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-359661",
+      "bbox": [
+        78,
+        925,
+        234,
+        938
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0025",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        259,
+        210,
+        356,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "629 Oak Avenue, Brookfield, ZZ 12996",
+      "bbox": [
+        260,
+        258,
+        551,
+        271
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79860212",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-209624",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/11/1992",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2807",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

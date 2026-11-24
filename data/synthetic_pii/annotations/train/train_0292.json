@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0292",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes62@example.com",
+      "bbox": [
+        75,
+        236,
+        372,
+        254
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79625486",
+      "bbox": [
+        75,
+        319,
+        269,
+        332
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "601 Maple Street, Riverton, ZZ 72517",
+      "bbox": [
+        75,
+        401,
+        486,
+        419
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-810313",
+      "bbox": [
+        75,
+        579,
+        223,
+        592
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/27/1965",
+      "bbox": [
+        75,
+        668,
+        189,
+        682
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        75,
+        756,
+        212,
+        769
+      ]
+    }
+  ],
+  "synthetic": true
+}

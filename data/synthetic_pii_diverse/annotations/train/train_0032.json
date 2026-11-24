@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0032",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        97,
+        182,
+        244,
+        199
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "447 Birch Street, Oakridge, ZZ 48038",
+      "bbox": [
+        109,
+        294,
+        505,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18655220",
+      "bbox": [
+        84,
+        418,
+        324,
+        435
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed39@example.com",
+      "bbox": [
+        66,
+        536,
+        366,
+        560
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        89,
+        662,
+        216,
+        686
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-725468",
+      "bbox": [
+        109,
+        792,
+        284,
+        809
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/09/1968",
+      "bbox": [
+        107,
+        903,
+        225,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

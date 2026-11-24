@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0070",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-765298",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        60,
+        390,
+        197,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-86372588",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Cedar Street, Oakridge, ZZ 21025",
+      "bbox": [
+        60,
+        564,
+        384,
+        582
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett89@example.com",
+      "bbox": [
+        450,
+        565,
+        749,
+        584
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/07/1982",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

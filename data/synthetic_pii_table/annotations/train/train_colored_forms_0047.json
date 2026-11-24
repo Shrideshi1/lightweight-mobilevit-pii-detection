@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "661 Oak Avenue, Franklin, ZZ 29782",
+      "bbox": [
+        60,
+        237,
+        335,
+        250
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-804999",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        59,
+        389,
+        165,
+        403
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker@sample.org",
+      "bbox": [
+        60,
+        465,
+        253,
+        479
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1155",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/08/2004",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96551530",
+      "bbox": [
+        60,
+        693,
+        181,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

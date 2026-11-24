@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-911101",
+      "bbox": [
+        60,
+        216,
+        205,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "722 Willow Street, Brookfield, ZZ 12371",
+      "bbox": [
+        450,
+        214,
+        785,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-20129317",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.foster35@example.com",
+      "bbox": [
+        450,
+        390,
+        728,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1988",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Foster",
+      "bbox": [
+        450,
+        565,
+        571,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

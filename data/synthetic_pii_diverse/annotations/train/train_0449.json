@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0449",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0136",
+      "bbox": [
+        99,
+        184,
+        195,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster68@example.com",
+      "bbox": [
+        114,
+        296,
+        332,
+        312
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24626877",
+      "bbox": [
+        106,
+        419,
+        264,
+        430
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/21/1964",
+      "bbox": [
+        102,
+        533,
+        180,
+        544
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "972 Willow Street, Oakridge, ZZ 31132",
+      "bbox": [
+        92,
+        649,
+        363,
+        665
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-639258",
+      "bbox": [
+        112,
+        766,
+        226,
+        777
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        88,
+        878,
+        189,
+        893
+      ]
+    }
+  ],
+  "synthetic": true
+}

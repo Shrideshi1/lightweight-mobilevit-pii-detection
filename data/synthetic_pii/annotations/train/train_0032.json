@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0032",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/03/1968",
+      "bbox": [
+        75,
+        329,
+        162,
+        342
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-61142328",
+      "bbox": [
+        75,
+        420,
+        253,
+        433
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        75,
+        506,
+        179,
+        524
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-269575",
+      "bbox": [
+        75,
+        682,
+        204,
+        696
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        75,
+        765,
+        183,
+        778
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "371 Lake Street, Brookfield, ZZ 15341",
+      "bbox": [
+        75,
+        843,
+        385,
+        860
+      ]
+    }
+  ],
+  "synthetic": true
+}

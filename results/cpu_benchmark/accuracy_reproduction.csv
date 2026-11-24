@@ -1,0 +1,5 @@
+Model,TP,FP,FN,Expected_TP,Expected_FP,Expected_FN,Exact_Match
+OCR+NER Original,1069,473,386,1069,473,386,True
+OCR+NER Optimized,1256,384,199,1256,384,199,True
+MobileViT Primary,1302,360,153,1302,360,153,True
+MobileViT Privacy,1344,529,111,1344,529,111,True

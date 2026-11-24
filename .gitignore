@@ -1,0 +1,38 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+
+# Locally generated experiment outputs
+runs/
+generated_results/
+checkpoints/
+
+# Preserve final trained model and reference results
+!app/mobilevit_pii_final.pth

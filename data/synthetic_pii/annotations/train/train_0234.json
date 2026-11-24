@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0234",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/09/1974",
+      "bbox": [
+        59,
+        156,
+        149,
+        169
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "333 Birch Street, Riverton, ZZ 60717",
+      "bbox": [
+        59,
+        236,
+        366,
+        252
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        59,
+        409,
+        171,
+        421
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Collins",
+      "bbox": [
+        59,
+        488,
+        178,
+        505
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23975702",
+      "bbox": [
+        59,
+        839,
+        237,
+        851
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.collins79@example.com",
+      "bbox": [
+        59,
+        925,
+        324,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

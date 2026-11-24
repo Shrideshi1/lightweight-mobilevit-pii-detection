@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0151",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-940249",
+      "bbox": [
+        55,
+        157,
+        182,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36549015",
+      "bbox": [
+        55,
+        330,
+        234,
+        342
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster85@example.com",
+      "bbox": [
+        53,
+        497,
+        317,
+        514
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0127",
+      "bbox": [
+        54,
+        587,
+        168,
+        599
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        55,
+        762,
+        176,
+        775
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/12/1983",
+      "bbox": [
+        55,
+        853,
+        144,
+        866
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,170 @@
+{
+  "image_id": "validation_dense_tables_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@example.com",
+      "bbox": [
+        310,
+        210,
+        547,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38670519",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        310,
+        296,
+        400,
+        310
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/14/1988",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6952",
+      "bbox": [
+        310,
+        475,
+        416,
+        486
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/14/1960",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        310,
+        561,
+        405,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes@sample.org",
+      "bbox": [
+        310,
+        604,
+        498,
+        618
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-544819",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61837220",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.hayes@example.com",
+      "bbox": [
+        309,
+        796,
+        517,
+        810
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "997 Birch Street, Lakewood, ZZ 10309",
+      "bbox": [
+        310,
+        839,
+        599,
+        852
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        310,
+        882,
+        416,
+        896
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36823827",
+      "bbox": [
+        310,
+        925,
+        431,
+        936
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/21/1965",
+      "bbox": [
+        310,
+        968,
+        396,
+        980
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-670148",
+      "bbox": [
+        310,
+        1011,
+        424,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

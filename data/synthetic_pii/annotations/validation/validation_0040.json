@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0040",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        78,
+        157,
+        174,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/25/2000",
+      "bbox": [
+        79,
+        417,
+        161,
+        429
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "660 Maple Street, Brookfield, ZZ 26139",
+      "bbox": [
+        79,
+        502,
+        373,
+        518
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        78,
+        583,
+        181,
+        595
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-367746",
+      "bbox": [
+        79,
+        746,
+        199,
+        759
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed76@example.com",
+      "bbox": [
+        76,
+        828,
+        295,
+        844
+      ]
+    }
+  ],
+  "synthetic": true
+}

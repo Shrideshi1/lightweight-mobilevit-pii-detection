@@ -1,0 +1,39 @@
+{
+  "updated_at_utc": "2026-11-24T04:26:06.306420+00:00",
+  "path_reference_base": "Repository root",
+  "metadata_files_updated": [
+    {
+      "path": "results/mobilevit/final_test_metrics.json",
+      "original_sha256": "d4c4be673586b9752d0f3bd1117671f12fc2372f647ad94b78ff8764e63b44a5",
+      "updated_sha256": "95778b6579d4a778e448b9074b69e9dfc0c356bc93bca98350bc65eea179d995",
+      "change_type": "Repository-relative path substitution"
+    },
+    {
+      "path": "results/mobilevit/mobilevit_final_report.md",
+      "original_sha256": "6fed89627e41fc319a20477bad0e67aad63296068c498c6c83c5fe16ac5f7ba8",
+      "updated_sha256": "3fb057e929cd0a855bcc5d35bd028adbdeb75bf52ae6fdf3a9d3bf4927159972",
+      "change_type": "Repository-relative path substitution"
+    },
+    {
+      "path": "results/ocr_ner/configuration/ocr_model_config.json",
+      "original_sha256": "674bc7e5239d6b0a5b962b4b926bafadad7ce4271656eee0f978f04629f9ff68",
+      "updated_sha256": "9bcb5095c87f45abe867b7ae6aaa733c73e53363f1ffcf2df87052ab18045f14",
+      "change_type": "Repository-relative path substitution"
+    },
+    {
+      "path": "results/robustness/test_document_manifest.csv",
+      "original_sha256": "3109f77d165ca89bd95c025220a994bd12cf5eb57051cba3a8b8bd98a96272bc",
+      "updated_sha256": "7b3b69a7066a44992b318df4ca4c410c841807c68c6e8d16671f0951ef1b6084",
+      "change_type": "Repository-relative path substitution"
+    }
+  ],
+  "original_ocr_baseline_added": "scripts/ocr_ner_baseline.py",
+  "original_ocr_baseline_sha256": "6e069ef5c091dbcc75fa4b2f1489d693ec174324687aac4f5383b3f2b16bde46",
+  "verified_document_paths": 390,
+  "test_document_records": 195,
+  "experimental_measurements_preserved": true,
+  "protected_application_files_unchanged": true,
+  "all_manifest_checksums_verified": true,
+  "verified_artifact_files": 2957,
+  "original_research_files_modified": false
+}

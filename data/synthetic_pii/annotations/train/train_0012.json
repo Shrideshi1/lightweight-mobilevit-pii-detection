@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0012",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        58,
+        157,
+        172,
+        169
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "751 Birch Street, Oakridge, ZZ 98686",
+      "bbox": [
+        58,
+        244,
+        371,
+        261
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/26/1967",
+      "bbox": [
+        58,
+        415,
+        149,
+        428
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-752552",
+      "bbox": [
+        58,
+        578,
+        185,
+        590
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53705876",
+      "bbox": [
+        58,
+        667,
+        237,
+        679
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        57,
+        758,
+        170,
+        770
+      ]
+    }
+  ],
+  "synthetic": true
+}

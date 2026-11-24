@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0014",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/19/2003",
+      "bbox": [
+        63,
+        241,
+        201,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        63,
+        328,
+        229,
+        343
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "527 Cedar Street, Oakridge, ZZ 38652",
+      "bbox": [
+        63,
+        410,
+        560,
+        432
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78672751",
+      "bbox": [
+        63,
+        584,
+        298,
+        599
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        63,
+        663,
+        201,
+        683
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes54@example.com",
+      "bbox": [
+        63,
+        830,
+        394,
+        852
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0071",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/11/1987",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "884 Oak Avenue, Lakewood, ZZ 38698",
+      "bbox": [
+        310,
+        253,
+        601,
+        266
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50185887",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-742384",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        309,
+        382,
+        407,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3852",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@sample.org",
+      "bbox": [
+        310,
+        561,
+        513,
+        575
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/11/1995",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Mitchell",
+      "bbox": [
+        310,
+        647,
+        412,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6428",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "532 Willow Court, Fairview, ZZ 85608",
+      "bbox": [
+        310,
+        733,
+        591,
+        746
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-15139963",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4197",
+      "bbox": [
+        310,
+        912,
+        416,
+        923
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-717896",
+      "bbox": [
+        310,
+        955,
+        424,
+        966
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/06/1998",
+      "bbox": [
+        310,
+        998,
+        396,
+        1010
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

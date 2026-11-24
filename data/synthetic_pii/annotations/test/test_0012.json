@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0012",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/09/2002",
+      "bbox": [
+        70,
+        245,
+        160,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        70,
+        411,
+        182,
+        423
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera57@example.com",
+      "bbox": [
+        70,
+        495,
+        311,
+        512
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-199953",
+      "bbox": [
+        70,
+        585,
+        197,
+        597
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        70,
+        759,
+        179,
+        776
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "645 Maple Street, Fairview, ZZ 11719",
+      "bbox": [
+        70,
+        933,
+        369,
+        950
+      ]
+    }
+  ],
+  "synthetic": true
+}

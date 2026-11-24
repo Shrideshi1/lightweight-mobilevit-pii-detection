@@ -1,0 +1,100 @@
+{
+  "image_id": "test_customer_contact_0001",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-48674210",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        258,
+        377,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8917",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "469 Cedar Lane, Franklin, ZZ 10601",
+      "bbox": [
+        260,
+        354,
+        530,
+        367
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85712537",
+      "bbox": [
+        260,
+        465,
+        381,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        260,
+        513,
+        369,
+        527
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-621690",
+      "bbox": [
+        260,
+        561,
+        374,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@example.com",
+      "bbox": [
+        259,
+        609,
+        475,
+        623
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/24/2001",
+      "bbox": [
+        260,
+        657,
+        346,
+        669
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

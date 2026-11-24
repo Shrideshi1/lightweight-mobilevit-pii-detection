@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0020",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-161520",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "305 Willow Court, Greenville, ZZ 25965",
+      "bbox": [
+        260,
+        258,
+        556,
+        271
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69826129",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@example.com",
+      "bbox": [
+        260,
+        354,
+        481,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1982",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Mitchell",
+      "bbox": [
+        260,
+        450,
+        391,
+        461
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5104",
+      "bbox": [
+        260,
+        498,
+        366,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

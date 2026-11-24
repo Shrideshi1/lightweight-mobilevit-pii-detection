@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0208",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/26/1986",
+      "bbox": [
+        87,
+        154,
+        195,
+        167
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "876 Pine Street, Oakridge, ZZ 50521",
+      "bbox": [
+        87,
+        242,
+        465,
+        259
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0146",
+      "bbox": [
+        87,
+        581,
+        217,
+        593
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-351509",
+      "bbox": [
+        87,
+        671,
+        227,
+        683
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44722585",
+      "bbox": [
+        87,
+        755,
+        271,
+        767
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Collins",
+      "bbox": [
+        87,
+        843,
+        227,
+        857
+      ]
+    }
+  ],
+  "synthetic": true
+}

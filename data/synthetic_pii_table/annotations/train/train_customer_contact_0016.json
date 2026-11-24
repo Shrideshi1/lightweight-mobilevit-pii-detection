@@ -1,0 +1,60 @@
+{
+  "image_id": "train_customer_contact_0016",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/27/1977",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40581347",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-791018",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        260,
+        354,
+        352,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "615 Cedar Lane, Riverton, ZZ 12640",
+      "bbox": [
+        260,
+        402,
+        535,
+        415
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

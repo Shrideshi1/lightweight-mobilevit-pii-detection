@@ -1,0 +1,150 @@
+{
+  "image_id": "train_customer_contact_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/09/1967",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "700 Birch Street, Fairview, ZZ 54845",
+      "bbox": [
+        260,
+        258,
+        535,
+        271
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Brooks",
+      "bbox": [
+        259,
+        306,
+        358,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1736",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@example.com",
+      "bbox": [
+        260,
+        402,
+        457,
+        416
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-73234263",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-962272",
+      "bbox": [
+        260,
+        498,
+        374,
+        509
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@sample.org",
+      "bbox": [
+        260,
+        609,
+        439,
+        623
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1778",
+      "bbox": [
+        260,
+        657,
+        366,
+        668
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-663507",
+      "bbox": [
+        260,
+        705,
+        374,
+        716
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        260,
+        753,
+        352,
+        764
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "279 Maple Drive, Fairview, ZZ 26614",
+      "bbox": [
+        260,
+        801,
+        537,
+        815
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35416574",
+      "bbox": [
+        260,
+        942,
+        381,
+        953
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-761228",
+      "bbox": [
+        260,
+        990,
+        374,
+        1001
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

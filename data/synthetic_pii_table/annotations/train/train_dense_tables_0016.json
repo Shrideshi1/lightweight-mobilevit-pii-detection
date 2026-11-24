@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0016",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-16220659",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/17/1973",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@example.com",
+      "bbox": [
+        310,
+        296,
+        519,
+        310
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1274",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-410403",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "878 Cedar Lane, Franklin, ZZ 65796",
+      "bbox": [
+        310,
+        425,
+        580,
+        438
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        310,
+        561,
+        395,
+        575
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-87848148",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "718 Birch Street, Greenville, ZZ 83350",
+      "bbox": [
+        310,
+        647,
+        600,
+        660
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-616924",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.parker@demo.net",
+      "bbox": [
+        310,
+        733,
+        481,
+        747
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

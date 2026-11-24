@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0043",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        450,
+        215,
+        587,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "171 Pine Street, Fairview, ZZ 65100",
+      "bbox": [
+        60,
+        390,
+        395,
+        408
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett69@example.com",
+      "bbox": [
+        450,
+        390,
+        749,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67361049",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-552472",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1996",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

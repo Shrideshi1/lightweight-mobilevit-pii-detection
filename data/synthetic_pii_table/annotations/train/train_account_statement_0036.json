@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0036",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@example.com",
+      "bbox": [
+        260,
+        210,
+        507,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6212",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        259,
+        306,
+        356,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38416424",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-413155",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Willow Court, Greenville, ZZ 38232",
+      "bbox": [
+        260,
+        450,
+        556,
+        463
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2291",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/06/2004",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-662142",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-70391383",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

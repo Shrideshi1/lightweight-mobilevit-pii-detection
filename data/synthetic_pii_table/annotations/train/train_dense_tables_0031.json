@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0031",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/09/1988",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4550",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-90981546",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@example.com",
+      "bbox": [
+        310,
+        339,
+        513,
+        353
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-867762",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        310,
+        425,
+        403,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "22 Oak Avenue, Fairview, ZZ 62881",
+      "bbox": [
+        310,
+        468,
+        578,
+        481
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-377547",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed@demo.net",
+      "bbox": [
+        310,
+        647,
+        493,
+        661
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Parker",
+      "bbox": [
+        309,
+        690,
+        405,
+        704
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "94 Oak Avenue, Fairview, ZZ 26303",
+      "bbox": [
+        310,
+        733,
+        578,
+        746
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4908",
+      "bbox": [
+        310,
+        776,
+        416,
+        787
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85273439",
+      "bbox": [
+        310,
+        819,
+        431,
+        830
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

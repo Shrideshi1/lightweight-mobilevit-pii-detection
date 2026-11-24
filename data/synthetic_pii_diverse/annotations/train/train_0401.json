@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0401",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-690827",
+      "bbox": [
+        84,
+        176,
+        218,
+        189
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "829 Birch Street, Oakridge, ZZ 18260",
+      "bbox": [
+        85,
+        298,
+        390,
+        316
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        74,
+        418,
+        187,
+        431
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        112,
+        542,
+        229,
+        559
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52458378",
+      "bbox": [
+        107,
+        663,
+        292,
+        676
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/09/1961",
+      "bbox": [
+        112,
+        790,
+        203,
+        803
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan64@example.com",
+      "bbox": [
+        111,
+        901,
+        366,
+        919
+      ]
+    }
+  ],
+  "synthetic": true
+}

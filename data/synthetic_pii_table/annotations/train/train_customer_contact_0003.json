@@ -1,0 +1,120 @@
+{
+  "image_id": "train_customer_contact_0003",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-762975",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/10/1966",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7686",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        260,
+        354,
+        366,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/17/1983",
+      "bbox": [
+        260,
+        495,
+        346,
+        507
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5263",
+      "bbox": [
+        260,
+        543,
+        366,
+        554
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-14891300",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "436 Maple Drive, Riverton, ZZ 33207",
+      "bbox": [
+        260,
+        639,
+        539,
+        653
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-581267",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@example.com",
+      "bbox": [
+        260,
+        735,
+        470,
+        749
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        259,
+        783,
+        371,
+        797
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

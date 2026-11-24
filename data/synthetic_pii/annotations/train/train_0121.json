@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0121",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15121917",
+      "bbox": [
+        76,
+        156,
+        290,
+        170
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-642963",
+      "bbox": [
+        76,
+        245,
+        240,
+        259
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        76,
+        325,
+        227,
+        339
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/06/1967",
+      "bbox": [
+        76,
+        501,
+        202,
+        516
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "591 Elm Street, Riverton, ZZ 30195",
+      "bbox": [
+        76,
+        755,
+        505,
+        775
+      ]
+    }
+  ],
+  "synthetic": true
+}

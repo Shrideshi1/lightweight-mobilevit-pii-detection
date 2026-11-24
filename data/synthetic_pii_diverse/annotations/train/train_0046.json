@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0046",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        60,
+        215,
+        172,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "588 Oak Street, Riverton, ZZ 85711",
+      "bbox": [
+        450,
+        215,
+        781,
+        233
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed30@example.com",
+      "bbox": [
+        60,
+        390,
+        328,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41709118",
+      "bbox": [
+        450,
+        391,
+        655,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/05/2001",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-872535",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

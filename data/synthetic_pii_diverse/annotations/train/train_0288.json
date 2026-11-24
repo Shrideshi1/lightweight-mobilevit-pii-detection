@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0288",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks28@example.com",
+      "bbox": [
+        300,
+        179,
+        606,
+        200
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        300,
+        279,
+        437,
+        300
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17275983",
+      "bbox": [
+        300,
+        380,
+        516,
+        395
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/25/1979",
+      "bbox": [
+        300,
+        479,
+        410,
+        495
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "242 Willow Street, Fairview, ZZ 18983",
+      "bbox": [
+        300,
+        579,
+        670,
+        598
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        300,
+        680,
+        437,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-850992",
+      "bbox": [
+        300,
+        780,
+        455,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0433",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.carter79@example.com",
+      "bbox": [
+        59,
+        215,
+        347,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-130689",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        60,
+        390,
+        188,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/01/1969",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-61289235",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "929 Willow Street, Brookfield, ZZ 53947",
+      "bbox": [
+        60,
+        739,
+        395,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

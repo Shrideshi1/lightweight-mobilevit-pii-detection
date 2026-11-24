@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0001",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-67445104",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9785",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "108 Cedar Lane, Greenville, ZZ 22198",
+      "bbox": [
+        60,
+        389,
+        347,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.parker@demo.net",
+      "bbox": [
+        59,
+        465,
+        241,
+        479
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        59,
+        541,
+        169,
+        555
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

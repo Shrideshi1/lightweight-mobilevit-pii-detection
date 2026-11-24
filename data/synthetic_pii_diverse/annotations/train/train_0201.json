@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0201",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0127",
+      "bbox": [
+        300,
+        180,
+        412,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79635867",
+      "bbox": [
+        300,
+        280,
+        478,
+        292
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/09/1984",
+      "bbox": [
+        300,
+        379,
+        390,
+        392
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-145770",
+      "bbox": [
+        300,
+        480,
+        427,
+        492
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan36@example.com",
+      "bbox": [
+        300,
+        579,
+        558,
+        596
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        300,
+        679,
+        413,
+        696
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "753 Birch Street, Brookfield, ZZ 29041",
+      "bbox": [
+        300,
+        779,
+        623,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

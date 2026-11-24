@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0218",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        107,
+        174,
+        255,
+        191
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/2003",
+      "bbox": [
+        85,
+        309,
+        198,
+        326
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks56@example.com",
+      "bbox": [
+        67,
+        426,
+        393,
+        448
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        108,
+        551,
+        251,
+        567
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-493500",
+      "bbox": [
+        73,
+        668,
+        235,
+        684
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "184 Willow Street, Brookfield, ZZ 61329",
+      "bbox": [
+        72,
+        785,
+        477,
+        805
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29692697",
+      "bbox": [
+        114,
+        907,
+        340,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0071",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "976 Pine Road, Riverton, ZZ 97030",
+      "bbox": [
+        60,
+        237,
+        323,
+        250
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        59,
+        313,
+        169,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1092",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-876784",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@sample.org",
+      "bbox": [
+        60,
+        541,
+        251,
+        555
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/25/1981",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.mitchell@example.com",
+      "bbox": [
+        60,
+        786,
+        281,
+        800
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Morgan",
+      "bbox": [
+        59,
+        862,
+        163,
+        876
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/22/1967",
+      "bbox": [
+        60,
+        938,
+        146,
+        950
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5307",
+      "bbox": [
+        60,
+        1014,
+        166,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0145",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett84@example.com",
+      "bbox": [
+        60,
+        215,
+        342,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/18/1962",
+      "bbox": [
+        450,
+        215,
+        553,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-998894",
+      "bbox": [
+        450,
+        391,
+        599,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "680 Cedar Street, Riverton, ZZ 75486",
+      "bbox": [
+        60,
+        564,
+        395,
+        582
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        450,
+        565,
+        575,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-43556062",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

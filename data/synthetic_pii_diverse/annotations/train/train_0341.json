@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0341",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-699893",
+      "bbox": [
+        75,
+        181,
+        195,
+        193
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1985",
+      "bbox": [
+        67,
+        296,
+        152,
+        308
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        110,
+        418,
+        216,
+        430
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91263540",
+      "bbox": [
+        72,
+        543,
+        239,
+        555
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        86,
+        672,
+        191,
+        684
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "446 Birch Street, Riverton, ZZ 21946",
+      "bbox": [
+        77,
+        792,
+        354,
+        806
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster79@example.com",
+      "bbox": [
+        90,
+        920,
+        323,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

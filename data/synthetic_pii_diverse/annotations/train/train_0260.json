@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0260",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        86,
+        185,
+        204,
+        203
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-689992",
+      "bbox": [
+        65,
+        306,
+        206,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        78,
+        423,
+        203,
+        437
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "439 Lake Street, Fairview, ZZ 39814",
+      "bbox": [
+        84,
+        553,
+        406,
+        571
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter73@example.com",
+      "bbox": [
+        94,
+        673,
+        363,
+        692
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/26/1986",
+      "bbox": [
+        96,
+        806,
+        196,
+        821
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50885933",
+      "bbox": [
+        92,
+        925,
+        289,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

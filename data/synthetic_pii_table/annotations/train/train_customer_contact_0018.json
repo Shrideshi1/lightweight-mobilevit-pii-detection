@@ -1,0 +1,80 @@
+{
+  "image_id": "train_customer_contact_0018",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        259,
+        210,
+        364,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-59698237",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "705 Maple Drive, Franklin, ZZ 92134",
+      "bbox": [
+        260,
+        306,
+        534,
+        320
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@demo.net",
+      "bbox": [
+        259,
+        354,
+        446,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-498122",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1830",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/27/1989",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

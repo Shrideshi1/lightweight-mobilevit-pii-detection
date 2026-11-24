@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0162",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        300,
+        181,
+        425,
+        195
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/09/1970",
+      "bbox": [
+        300,
+        281,
+        400,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        300,
+        380,
+        417,
+        395
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "785 Maple Street, Riverton, ZZ 14849",
+      "bbox": [
+        300,
+        480,
+        638,
+        500
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.rivera63@example.com",
+      "bbox": [
+        300,
+        580,
+        562,
+        600
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-547282",
+      "bbox": [
+        300,
+        681,
+        448,
+        695
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23369909",
+      "bbox": [
+        300,
+        781,
+        503,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0009",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-773710",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-14658888",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/26/1982",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8810",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "590 Willow Court, Greenville, ZZ 28066",
+      "bbox": [
+        260,
+        402,
+        556,
+        415
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

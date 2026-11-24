@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0025",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8925",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/09/1960",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "821 Oak Avenue, Greenville, ZZ 30512",
+      "bbox": [
+        60,
+        389,
+        352,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46320369",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        60,
+        541,
+        177,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "936 Pine Road, Lakewood, ZZ 32944",
+      "bbox": [
+        60,
+        710,
+        335,
+        723
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/24/1992",
+      "bbox": [
+        60,
+        786,
+        146,
+        798
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-268365",
+      "bbox": [
+        60,
+        862,
+        174,
+        873
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7430",
+      "bbox": [
+        60,
+        938,
+        166,
+        949
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@demo.net",
+      "bbox": [
+        60,
+        1014,
+        242,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0018",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-521697",
+      "bbox": [
+        300,
+        180,
+        455,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0173",
+      "bbox": [
+        300,
+        280,
+        437,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        300,
+        379,
+        430,
+        399
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-58816488",
+      "bbox": [
+        300,
+        480,
+        516,
+        495
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker92@example.com",
+      "bbox": [
+        300,
+        579,
+        600,
+        600
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "926 Birch Street, Brookfield, ZZ 11313",
+      "bbox": [
+        300,
+        679,
+        673,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/21/1976",
+      "bbox": [
+        300,
+        779,
+        410,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0103",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        80,
+        317,
+        212,
+        331
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11441066",
+      "bbox": [
+        81,
+        407,
+        288,
+        421
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "276 Pine Street, Riverton, ZZ 93685",
+      "bbox": [
+        80,
+        492,
+        430,
+        510
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes79@example.com",
+      "bbox": [
+        81,
+        577,
+        380,
+        597
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        81,
+        661,
+        209,
+        681
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1984",
+      "bbox": [
+        81,
+        838,
+        186,
+        853
+      ]
+    }
+  ],
+  "synthetic": true
+}

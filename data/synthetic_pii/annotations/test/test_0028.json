@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0028",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-724064",
+      "bbox": [
+        67,
+        333,
+        201,
+        346
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "494 Cedar Street, Riverton, ZZ 71841",
+      "bbox": [
+        67,
+        511,
+        371,
+        528
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1984",
+      "bbox": [
+        67,
+        592,
+        158,
+        605
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76066028",
+      "bbox": [
+        67,
+        678,
+        252,
+        691
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        67,
+        757,
+        175,
+        775
+      ]
+    }
+  ],
+  "synthetic": true
+}

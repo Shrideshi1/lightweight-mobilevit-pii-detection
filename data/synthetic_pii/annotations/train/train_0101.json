@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0101",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/18/1996",
+      "bbox": [
+        80,
+        157,
+        185,
+        172
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "583 Willow Street, Fairview, ZZ 11421",
+      "bbox": [
+        80,
+        241,
+        432,
+        259
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        80,
+        413,
+        222,
+        432
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-797097",
+      "bbox": [
+        80,
+        495,
+        228,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13820790",
+      "bbox": [
+        80,
+        662,
+        287,
+        676
+      ]
+    }
+  ],
+  "synthetic": true
+}

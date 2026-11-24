@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0099",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-637598",
+      "bbox": [
+        63,
+        157,
+        192,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan46@example.com",
+      "bbox": [
+        63,
+        497,
+        316,
+        515
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        61,
+        581,
+        177,
+        598
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74355907",
+      "bbox": [
+        63,
+        668,
+        240,
+        681
+      ]
+    }
+  ],
+  "synthetic": true
+}

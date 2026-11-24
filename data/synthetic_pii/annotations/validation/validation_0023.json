@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0023",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        70,
+        242,
+        200,
+        254
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50047935",
+      "bbox": [
+        70,
+        328,
+        254,
+        340
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-823928",
+      "bbox": [
+        70,
+        669,
+        210,
+        681
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "266 Lake Street, Brookfield, ZZ 16813",
+      "bbox": [
+        70,
+        752,
+        469,
+        770
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,100 @@
+{
+  "image_id": "test_account_statement_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes@sample.org",
+      "bbox": [
+        260,
+        210,
+        448,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        259,
+        258,
+        359,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1998",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "606 Pine Road, Riverton, ZZ 82156",
+      "bbox": [
+        260,
+        354,
+        523,
+        367
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80323478",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/20/1995",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Bennett",
+      "bbox": [
+        260,
+        591,
+        392,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-549227",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes@sample.org",
+      "bbox": [
+        260,
+        687,
+        466,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

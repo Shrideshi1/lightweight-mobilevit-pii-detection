@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_colored_forms_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "88 Willow Court, Fairview, ZZ 50544",
+      "bbox": [
+        60,
+        237,
+        332,
+        250
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        60,
+        313,
+        157,
+        327
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/17/1974",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60313129",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8746",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

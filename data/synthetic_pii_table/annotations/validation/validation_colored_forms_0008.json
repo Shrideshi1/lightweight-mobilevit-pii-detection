@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_colored_forms_0008",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jamie Reed",
+      "bbox": [
+        59,
+        237,
+        144,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-866643",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "990 Oak Avenue, Franklin, ZZ 50855",
+      "bbox": [
+        60,
+        389,
+        335,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@sample.org",
+      "bbox": [
+        60,
+        465,
+        240,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/27/1961",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

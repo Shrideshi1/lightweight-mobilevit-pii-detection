@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0068",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-966675",
+      "bbox": [
+        111,
+        181,
+        225,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71388138",
+      "bbox": [
+        84,
+        300,
+        241,
+        311
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Carter",
+      "bbox": [
+        91,
+        424,
+        175,
+        440
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.carter52@example.com",
+      "bbox": [
+        115,
+        551,
+        312,
+        567
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1977",
+      "bbox": [
+        105,
+        680,
+        183,
+        691
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        85,
+        806,
+        182,
+        817
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "100 Willow Street, Fairview, ZZ 86855",
+      "bbox": [
+        86,
+        926,
+        353,
+        940
+      ]
+    }
+  ],
+  "synthetic": true
+}

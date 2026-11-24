@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0191",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/26/1980",
+      "bbox": [
+        73,
+        176,
+        203,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.bennett34@example.com",
+      "bbox": [
+        80,
+        306,
+        449,
+        330
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-455667",
+      "bbox": [
+        71,
+        432,
+        255,
+        450
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0159",
+      "bbox": [
+        95,
+        561,
+        257,
+        579
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "173 Cedar Street, Oakridge, ZZ 86700",
+      "bbox": [
+        83,
+        683,
+        527,
+        707
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80222873",
+      "bbox": [
+        67,
+        801,
+        323,
+        819
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Bennett",
+      "bbox": [
+        71,
+        932,
+        244,
+        950
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0030",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "491 Birch Street, Riverton, ZZ 13462",
+      "bbox": [
+        300,
+        180,
+        710,
+        201
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-218923",
+      "bbox": [
+        300,
+        280,
+        469,
+        297
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.rivera59@example.com",
+      "bbox": [
+        300,
+        380,
+        637,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96305012",
+      "bbox": [
+        300,
+        480,
+        537,
+        497
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        300,
+        580,
+        449,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/03/1996",
+      "bbox": [
+        300,
+        680,
+        420,
+        697
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        300,
+        780,
+        451,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

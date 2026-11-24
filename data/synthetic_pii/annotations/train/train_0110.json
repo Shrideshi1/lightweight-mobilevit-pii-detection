@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0110",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        88,
+        157,
+        214,
+        173
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        87,
+        322,
+        200,
+        334
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster98@example.com",
+      "bbox": [
+        88,
+        405,
+        361,
+        422
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80926116",
+      "bbox": [
+        88,
+        493,
+        266,
+        505
+      ]
+    }
+  ],
+  "synthetic": true
+}

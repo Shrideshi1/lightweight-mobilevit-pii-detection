@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0022",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90707524",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "590 Elm Street, Fairview, ZZ 57408",
+      "bbox": [
+        450,
+        215,
+        779,
+        233
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-538509",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker72@example.com",
+      "bbox": [
+        60,
+        565,
+        346,
+        584
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/02/1972",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        60,
+        740,
+        184,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

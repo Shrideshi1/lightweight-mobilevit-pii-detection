@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0093",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks26@example.com",
+      "bbox": [
+        300,
+        180,
+        633,
+        202
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        300,
+        280,
+        449,
+        302
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        300,
+        380,
+        449,
+        397
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/07/1989",
+      "bbox": [
+        300,
+        480,
+        420,
+        497
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-921543",
+      "bbox": [
+        300,
+        580,
+        469,
+        597
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29255227",
+      "bbox": [
+        300,
+        680,
+        536,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "778 Maple Street, Fairview, ZZ 14332",
+      "bbox": [
+        300,
+        780,
+        700,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

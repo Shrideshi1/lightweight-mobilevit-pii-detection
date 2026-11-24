@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0229",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88820149",
+      "bbox": [
+        69,
+        155,
+        236,
+        169
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "736 Oak Street, Riverton, ZZ 77226",
+      "bbox": [
+        69,
+        417,
+        405,
+        432
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan96@example.com",
+      "bbox": [
+        69,
+        505,
+        327,
+        520
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        69,
+        674,
+        182,
+        688
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-537249",
+      "bbox": [
+        69,
+        842,
+        193,
+        856
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        69,
+        932,
+        195,
+        947
+      ]
+    }
+  ],
+  "synthetic": true
+}

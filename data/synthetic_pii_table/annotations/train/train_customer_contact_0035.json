@@ -1,0 +1,130 @@
+{
+  "image_id": "train_customer_contact_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5787",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/10/1987",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-433838",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins@sample.org",
+      "bbox": [
+        260,
+        354,
+        441,
+        368
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "52 Oak Avenue, Greenville, ZZ 14152",
+      "bbox": [
+        260,
+        402,
+        542,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        259,
+        450,
+        347,
+        464
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "777 Oak Avenue, Brookfield, ZZ 17404",
+      "bbox": [
+        260,
+        591,
+        551,
+        604
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-459836",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        260,
+        687,
+        348,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-25394550",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/1973",
+      "bbox": [
+        260,
+        783,
+        346,
+        795
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker@demo.net",
+      "bbox": [
+        260,
+        831,
+        440,
+        845
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

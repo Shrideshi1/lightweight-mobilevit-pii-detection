@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0447",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        300,
+        180,
+        419,
+        200
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21180889",
+      "bbox": [
+        300,
+        281,
+        503,
+        295
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/07/1987",
+      "bbox": [
+        300,
+        381,
+        400,
+        395
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "393 Pine Street, Brookfield, ZZ 22647",
+      "bbox": [
+        300,
+        480,
+        639,
+        499
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-211042",
+      "bbox": [
+        300,
+        581,
+        447,
+        595
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        300,
+        681,
+        425,
+        695
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster43@example.com",
+      "bbox": [
+        300,
+        780,
+        568,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

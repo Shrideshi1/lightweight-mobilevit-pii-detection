@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0161",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        69,
+        247,
+        176,
+        267
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/04/1978",
+      "bbox": [
+        70,
+        417,
+        170,
+        431
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes33@example.com",
+      "bbox": [
+        70,
+        576,
+        322,
+        596
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-272117",
+      "bbox": [
+        70,
+        664,
+        211,
+        679
+      ]
+    }
+  ],
+  "synthetic": true
+}

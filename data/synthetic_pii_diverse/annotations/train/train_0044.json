@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Foster",
+      "bbox": [
+        96,
+        175,
+        203,
+        194
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92375633",
+      "bbox": [
+        77,
+        302,
+        274,
+        316
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-743137",
+      "bbox": [
+        100,
+        416,
+        241,
+        430
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/16/1963",
+      "bbox": [
+        105,
+        547,
+        205,
+        562
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "289 Elm Street, Oakridge, ZZ 54980",
+      "bbox": [
+        95,
+        676,
+        416,
+        695
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.foster53@example.com",
+      "bbox": [
+        94,
+        803,
+        346,
+        822
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        102,
+        924,
+        225,
+        938
+      ]
+    }
+  ],
+  "synthetic": true
+}

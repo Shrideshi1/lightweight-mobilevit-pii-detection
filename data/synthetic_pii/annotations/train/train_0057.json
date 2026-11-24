@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-864884",
+      "bbox": [
+        89,
+        238,
+        216,
+        250
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/24/2003",
+      "bbox": [
+        89,
+        319,
+        179,
+        332
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "184 Willow Street, Fairview, ZZ 22310",
+      "bbox": [
+        89,
+        399,
+        392,
+        414
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        88,
+        483,
+        201,
+        495
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28556952",
+      "bbox": [
+        89,
+        646,
+        265,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins20@example.com",
+      "bbox": [
+        89,
+        810,
+        335,
+        827
+      ]
+    }
+  ],
+  "synthetic": true
+}

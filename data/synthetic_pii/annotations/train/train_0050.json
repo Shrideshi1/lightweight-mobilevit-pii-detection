@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        65,
+        158,
+        191,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/2003",
+      "bbox": [
+        66,
+        242,
+        166,
+        256
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "906 Birch Street, Riverton, ZZ 63996",
+      "bbox": [
+        66,
+        490,
+        401,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26770546",
+      "bbox": [
+        66,
+        655,
+        266,
+        669
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-553485",
+      "bbox": [
+        66,
+        744,
+        213,
+        759
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        65,
+        834,
+        193,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

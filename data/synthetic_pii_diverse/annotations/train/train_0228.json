@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0228",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-836467",
+      "bbox": [
+        300,
+        180,
+        441,
+        194
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23239352",
+      "bbox": [
+        300,
+        280,
+        497,
+        294
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "353 Elm Street, Oakridge, ZZ 37668",
+      "bbox": [
+        300,
+        379,
+        621,
+        398
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/13/2001",
+      "bbox": [
+        300,
+        479,
+        400,
+        494
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        300,
+        580,
+        425,
+        594
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins51@example.com",
+      "bbox": [
+        300,
+        679,
+        570,
+        698
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        300,
+        779,
+        419,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

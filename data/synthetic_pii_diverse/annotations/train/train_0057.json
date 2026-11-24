@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-391270",
+      "bbox": [
+        300,
+        180,
+        469,
+        197
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "989 Pine Street, Riverton, ZZ 33073",
+      "bbox": [
+        300,
+        280,
+        699,
+        301
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0162",
+      "bbox": [
+        300,
+        380,
+        449,
+        397
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker53@example.com",
+      "bbox": [
+        300,
+        480,
+        647,
+        502
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        300,
+        580,
+        452,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24235648",
+      "bbox": [
+        300,
+        680,
+        537,
+        697
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/1972",
+      "bbox": [
+        300,
+        780,
+        420,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

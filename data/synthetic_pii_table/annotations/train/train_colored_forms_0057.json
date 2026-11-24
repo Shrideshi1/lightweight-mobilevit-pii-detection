@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-43510736",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        60,
+        313,
+        170,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4351",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@example.com",
+      "bbox": [
+        60,
+        465,
+        305,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "915 Pine Road, Lakewood, ZZ 37399",
+      "bbox": [
+        60,
+        634,
+        335,
+        647
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-312182",
+      "bbox": [
+        60,
+        710,
+        174,
+        721
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Bennett",
+      "bbox": [
+        60,
+        786,
+        192,
+        797
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6492",
+      "bbox": [
+        60,
+        862,
+        166,
+        873
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/06/1989",
+      "bbox": [
+        60,
+        938,
+        146,
+        950
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-49502633",
+      "bbox": [
+        60,
+        1014,
+        181,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "439 Birch Street, Brookfield, ZZ 89576",
+      "bbox": [
+        66,
+        156,
+        347,
+        170
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        66,
+        248,
+        162,
+        259
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        66,
+        421,
+        177,
+        437
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1978",
+      "bbox": [
+        66,
+        512,
+        143,
+        523
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan76@example.com",
+      "bbox": [
+        66,
+        590,
+        296,
+        606
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29494541",
+      "bbox": [
+        66,
+        674,
+        226,
+        685
+      ]
+    }
+  ],
+  "synthetic": true
+}

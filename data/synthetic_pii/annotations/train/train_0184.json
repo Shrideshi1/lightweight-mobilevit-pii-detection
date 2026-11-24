@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0184",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        57,
+        156,
+        195,
+        175
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34147674",
+      "bbox": [
+        58,
+        247,
+        249,
+        261
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan15@example.com",
+      "bbox": [
+        55,
+        329,
+        340,
+        348
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-843503",
+      "bbox": [
+        58,
+        495,
+        198,
+        510
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "662 Pine Street, Riverton, ZZ 87320",
+      "bbox": [
+        58,
+        576,
+        369,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/27/1998",
+      "bbox": [
+        58,
+        747,
+        154,
+        761
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0130",
+      "bbox": [
+        57,
+        837,
+        178,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

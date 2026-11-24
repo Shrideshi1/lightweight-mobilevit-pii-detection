@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0118",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/08/1976",
+      "bbox": [
+        58,
+        158,
+        158,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        57,
+        249,
+        183,
+        263
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        58,
+        332,
+        193,
+        352
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett81@example.com",
+      "bbox": [
+        57,
+        504,
+        343,
+        524
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96492361",
+      "bbox": [
+        58,
+        590,
+        258,
+        604
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "294 Pine Street, Riverton, ZZ 20741",
+      "bbox": [
+        57,
+        676,
+        384,
+        695
+      ]
+    }
+  ],
+  "synthetic": true
+}

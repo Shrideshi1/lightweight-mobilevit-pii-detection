@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0057",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.reed46@example.com",
+      "bbox": [
+        77,
+        155,
+        340,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48955222",
+      "bbox": [
+        77,
+        586,
+        255,
+        601
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "450 Maple Street, Oakridge, ZZ 14693",
+      "bbox": [
+        77,
+        671,
+        444,
+        687
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-354842",
+      "bbox": [
+        77,
+        762,
+        206,
+        776
+      ]
+    }
+  ],
+  "synthetic": true
+}

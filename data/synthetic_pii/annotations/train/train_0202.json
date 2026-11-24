@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0202",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39013116",
+      "bbox": [
+        93,
+        157,
+        318,
+        173
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera45@example.com",
+      "bbox": [
+        93,
+        245,
+        397,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-840293",
+      "bbox": [
+        93,
+        332,
+        255,
+        348
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        93,
+        497,
+        236,
+        513
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "944 Maple Street, Fairview, ZZ 94469",
+      "bbox": [
+        93,
+        585,
+        477,
+        607
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        93,
+        664,
+        224,
+        686
+      ]
+    }
+  ],
+  "synthetic": true
+}

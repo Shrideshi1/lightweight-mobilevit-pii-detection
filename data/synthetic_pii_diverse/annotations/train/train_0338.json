@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0338",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67905643",
+      "bbox": [
+        105,
+        176,
+        331,
+        192
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "748 Willow Street, Brookfield, ZZ 41863",
+      "bbox": [
+        84,
+        297,
+        489,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker66@example.com",
+      "bbox": [
+        102,
+        422,
+        414,
+        444
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        65,
+        533,
+        208,
+        549
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/07/1992",
+      "bbox": [
+        75,
+        650,
+        190,
+        667
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-455339",
+      "bbox": [
+        115,
+        775,
+        277,
+        791
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        97,
+        887,
+        230,
+        909
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0048",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-812562",
+      "bbox": [
+        59,
+        156,
+        215,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/26/1997",
+      "bbox": [
+        59,
+        243,
+        179,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        59,
+        416,
+        203,
+        429
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks11@example.com",
+      "bbox": [
+        58,
+        495,
+        383,
+        514
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        582,
+        215,
+        597
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "169 Elm Street, Oakridge, ZZ 92942",
+      "bbox": [
+        59,
+        759,
+        467,
+        778
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57935481",
+      "bbox": [
+        59,
+        841,
+        263,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

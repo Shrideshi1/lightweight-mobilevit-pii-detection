@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0303",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90209662",
+      "bbox": [
+        300,
+        180,
+        485,
+        193
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/10/1972",
+      "bbox": [
+        300,
+        280,
+        391,
+        293
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        300,
+        380,
+        413,
+        393
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-666437",
+      "bbox": [
+        300,
+        480,
+        434,
+        493
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "446 Elm Street, Oakridge, ZZ 28489",
+      "bbox": [
+        300,
+        579,
+        594,
+        597
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        300,
+        679,
+        405,
+        697
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes91@example.com",
+      "bbox": [
+        300,
+        779,
+        542,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

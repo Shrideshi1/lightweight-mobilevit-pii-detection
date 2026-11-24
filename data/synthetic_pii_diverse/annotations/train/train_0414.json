@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0414",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-889211",
+      "bbox": [
+        300,
+        180,
+        426,
+        192
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0182",
+      "bbox": [
+        300,
+        280,
+        412,
+        292
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed90@example.com",
+      "bbox": [
+        300,
+        379,
+        524,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39272318",
+      "bbox": [
+        300,
+        480,
+        477,
+        492
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        300,
+        579,
+        390,
+        592
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/13/1995",
+      "bbox": [
+        300,
+        679,
+        390,
+        692
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "781 Willow Street, Fairview, ZZ 33553",
+      "bbox": [
+        300,
+        779,
+        603,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

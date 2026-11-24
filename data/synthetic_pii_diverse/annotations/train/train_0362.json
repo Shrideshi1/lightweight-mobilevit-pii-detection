@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0362",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-191106",
+      "bbox": [
+        113,
+        182,
+        253,
+        196
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/13/2003",
+      "bbox": [
+        97,
+        299,
+        197,
+        314
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80729389",
+      "bbox": [
+        86,
+        422,
+        283,
+        436
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "511 Oak Street, Brookfield, ZZ 54333",
+      "bbox": [
+        91,
+        540,
+        421,
+        558
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Carter",
+      "bbox": [
+        94,
+        658,
+        209,
+        677
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.carter14@example.com",
+      "bbox": [
+        103,
+        771,
+        369,
+        790
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0159",
+      "bbox": [
+        101,
+        908,
+        226,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

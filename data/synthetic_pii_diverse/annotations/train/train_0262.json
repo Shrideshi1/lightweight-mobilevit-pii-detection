@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0262",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0170",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks66@example.com",
+      "bbox": [
+        449,
+        215,
+        747,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "973 Elm Street, Riverton, ZZ 23269",
+      "bbox": [
+        60,
+        390,
+        390,
+        408
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        450,
+        390,
+        585,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-995686",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/11/1984",
+      "bbox": [
+        450,
+        565,
+        554,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-86827035",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

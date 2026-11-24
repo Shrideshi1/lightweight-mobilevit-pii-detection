@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0011",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        91,
+        246,
+        189,
+        257
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "728 Pine Street, Brookfield, ZZ 56936",
+      "bbox": [
+        92,
+        330,
+        358,
+        346
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        91,
+        421,
+        182,
+        433
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1966",
+      "bbox": [
+        92,
+        504,
+        170,
+        515
+      ]
+    }
+  ],
+  "synthetic": true
+}

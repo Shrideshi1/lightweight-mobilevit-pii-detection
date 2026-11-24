@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0015",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-235044",
+      "bbox": [
+        300,
+        180,
+        456,
+        195
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-42151019",
+      "bbox": [
+        300,
+        280,
+        518,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        300,
+        380,
+        428,
+        395
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster65@example.com",
+      "bbox": [
+        300,
+        479,
+        603,
+        500
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        300,
+        580,
+        437,
+        595
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "798 Pine Street, Oakridge, ZZ 92132",
+      "bbox": [
+        300,
+        679,
+        672,
+        700
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1984",
+      "bbox": [
+        300,
+        779,
+        411,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

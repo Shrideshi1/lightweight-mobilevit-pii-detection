@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0022",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "130 Pine Road, Franklin, ZZ 25535",
+      "bbox": [
+        60,
+        237,
+        318,
+        250
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33671860",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks@sample.org",
+      "bbox": [
+        60,
+        389,
+        244,
+        403
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6690",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-100482",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/20/1984",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        59,
+        693,
+        162,
+        707
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1230",
+      "bbox": [
+        60,
+        832,
+        166,
+        843
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19615601",
+      "bbox": [
+        60,
+        908,
+        181,
+        919
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/08/1983",
+      "bbox": [
+        60,
+        984,
+        146,
+        996
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

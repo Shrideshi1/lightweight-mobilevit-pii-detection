@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0029",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        93,
+        156,
+        221,
+        175
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "893 Lake Street, Fairview, ZZ 68572",
+      "bbox": [
+        93,
+        324,
+        427,
+        342
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74034921",
+      "bbox": [
+        93,
+        490,
+        291,
+        504
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        93,
+        569,
+        216,
+        583
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/12/2002",
+      "bbox": [
+        93,
+        656,
+        193,
+        671
+      ]
+    }
+  ],
+  "synthetic": true
+}

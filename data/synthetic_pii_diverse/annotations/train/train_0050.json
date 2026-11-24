@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32001887",
+      "bbox": [
+        76,
+        183,
+        261,
+        196
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "599 Birch Street, Brookfield, ZZ 45309",
+      "bbox": [
+        75,
+        298,
+        392,
+        315
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes83@example.com",
+      "bbox": [
+        94,
+        428,
+        336,
+        446
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        104,
+        548,
+        217,
+        561
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/26/1995",
+      "bbox": [
+        72,
+        671,
+        163,
+        684
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-763354",
+      "bbox": [
+        83,
+        803,
+        217,
+        816
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        82,
+        935,
+        187,
+        953
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0069",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-133846",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes@example.com",
+      "bbox": [
+        260,
+        258,
+        467,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91083916",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7257",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/24/1984",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "881 Pine Road, Brookfield, ZZ 84939",
+      "bbox": [
+        260,
+        543,
+        535,
+        556
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-305366",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40048139",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan@example.com",
+      "bbox": [
+        260,
+        687,
+        479,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        259,
+        735,
+        356,
+        749
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1426",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

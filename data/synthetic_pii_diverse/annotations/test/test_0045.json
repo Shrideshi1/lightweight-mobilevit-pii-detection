@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0045",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        300,
+        180,
+        425,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "447 Elm Street, Brookfield, ZZ 88525",
+      "bbox": [
+        300,
+        279,
+        629,
+        297
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.carter97@example.com",
+      "bbox": [
+        300,
+        379,
+        566,
+        398
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Carter",
+      "bbox": [
+        300,
+        479,
+        415,
+        498
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-693736",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/14/2003",
+      "bbox": [
+        300,
+        679,
+        400,
+        694
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77088852",
+      "bbox": [
+        300,
+        780,
+        497,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

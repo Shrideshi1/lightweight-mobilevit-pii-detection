@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0242",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        114,
+        177,
+        239,
+        191
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan73@example.com",
+      "bbox": [
+        82,
+        298,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-61213345",
+      "bbox": [
+        67,
+        421,
+        264,
+        435
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        95,
+        550,
+        222,
+        569
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-171773",
+      "bbox": [
+        111,
+        676,
+        252,
+        690
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "710 Cedar Street, Oakridge, ZZ 70482",
+      "bbox": [
+        70,
+        794,
+        411,
+        813
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/15/1963",
+      "bbox": [
+        104,
+        919,
+        203,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

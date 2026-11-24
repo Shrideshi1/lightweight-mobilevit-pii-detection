@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan38@example.com",
+      "bbox": [
+        76,
+        157,
+        371,
+        178
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/04/2001",
+      "bbox": [
+        76,
+        506,
+        181,
+        521
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "612 Elm Street, Fairview, ZZ 17875",
+      "bbox": [
+        76,
+        586,
+        414,
+        605
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        75,
+        755,
+        207,
+        770
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90050601",
+      "bbox": [
+        76,
+        843,
+        285,
+        858
+      ]
+    }
+  ],
+  "synthetic": true
+}

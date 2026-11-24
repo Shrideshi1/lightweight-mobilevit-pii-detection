@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0239",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster63@example.com",
+      "bbox": [
+        97,
+        184,
+        315,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "564 Maple Street, Riverton, ZZ 25692",
+      "bbox": [
+        77,
+        294,
+        338,
+        310
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        90,
+        423,
+        187,
+        434
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/25/1991",
+      "bbox": [
+        76,
+        556,
+        153,
+        567
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        113,
+        664,
+        214,
+        679
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-830153",
+      "bbox": [
+        86,
+        781,
+        200,
+        792
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99451439",
+      "bbox": [
+        73,
+        906,
+        230,
+        917
+      ]
+    }
+  ],
+  "synthetic": true
+}

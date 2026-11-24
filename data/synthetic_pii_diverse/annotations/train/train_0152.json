@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0152",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44676155",
+      "bbox": [
+        95,
+        183,
+        321,
+        199
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        102,
+        304,
+        237,
+        326
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "223 Pine Street, Fairview, ZZ 99517",
+      "bbox": [
+        98,
+        413,
+        465,
+        433
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter50@example.com",
+      "bbox": [
+        111,
+        544,
+        421,
+        566
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/22/1998",
+      "bbox": [
+        69,
+        664,
+        184,
+        681
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-527966",
+      "bbox": [
+        89,
+        786,
+        251,
+        802
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        69,
+        909,
+        212,
+        925
+      ]
+    }
+  ],
+  "synthetic": true
+}

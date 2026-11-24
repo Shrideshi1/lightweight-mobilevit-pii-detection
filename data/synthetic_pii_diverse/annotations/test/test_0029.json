@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0029",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed22@example.com",
+      "bbox": [
+        77,
+        184,
+        342,
+        205
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        100,
+        303,
+        230,
+        318
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/28/1994",
+      "bbox": [
+        80,
+        422,
+        185,
+        437
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68422843",
+      "bbox": [
+        78,
+        552,
+        291,
+        567
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-700685",
+      "bbox": [
+        111,
+        668,
+        266,
+        683
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "584 Maple Street, Oakridge, ZZ 64825",
+      "bbox": [
+        104,
+        791,
+        462,
+        812
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        109,
+        914,
+        222,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

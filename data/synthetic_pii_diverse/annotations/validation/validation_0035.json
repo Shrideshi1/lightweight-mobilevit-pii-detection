@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0035",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.reed15@example.com",
+      "bbox": [
+        101,
+        177,
+        319,
+        193
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-479056",
+      "bbox": [
+        93,
+        300,
+        213,
+        312
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81760905",
+      "bbox": [
+        105,
+        431,
+        272,
+        443
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        89,
+        547,
+        184,
+        559
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        91,
+        667,
+        197,
+        679
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/07/2005",
+      "bbox": [
+        110,
+        785,
+        195,
+        797
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "527 Lake Street, Oakridge, ZZ 26071",
+      "bbox": [
+        103,
+        912,
+        384,
+        928
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0064",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes16@example.com",
+      "bbox": [
+        450,
+        215,
+        731,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "345 Pine Street, Brookfield, ZZ 26206",
+      "bbox": [
+        60,
+        389,
+        395,
+        407
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62281458",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        60,
+        566,
+        179,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-695650",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/26/1995",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

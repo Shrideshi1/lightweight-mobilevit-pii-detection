@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0015",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/27/1995",
+      "bbox": [
+        83,
+        247,
+        160,
+        258
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-461372",
+      "bbox": [
+        83,
+        329,
+        198,
+        341
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        83,
+        498,
+        179,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68079072",
+      "bbox": [
+        83,
+        579,
+        243,
+        590
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        83,
+        659,
+        171,
+        674
+      ]
+    }
+  ],
+  "synthetic": true
+}

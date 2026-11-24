@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0000",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85809712",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/17/1968",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks@sample.org",
+      "bbox": [
+        60,
+        389,
+        244,
+        403
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        60,
+        465,
+        155,
+        476
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "668 Oak Avenue, Brookfield, ZZ 63249",
+      "bbox": [
+        60,
+        541,
+        351,
+        554
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9274",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9954",
+      "bbox": [
+        60,
+        786,
+        166,
+        797
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Mitchell",
+      "bbox": [
+        59,
+        862,
+        167,
+        876
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@sample.org",
+      "bbox": [
+        60,
+        938,
+        282,
+        952
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-129655",
+      "bbox": [
+        60,
+        1014,
+        174,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

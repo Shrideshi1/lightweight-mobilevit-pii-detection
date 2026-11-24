@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        309,
+        210,
+        407,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "204 Maple Drive, Franklin, ZZ 41414",
+      "bbox": [
+        310,
+        253,
+        584,
+        267
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/13/1997",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-430171",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85941240",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5102",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/22/1968",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-72700938",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@sample.org",
+      "bbox": [
+        309,
+        647,
+        514,
+        661
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-123124",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/23/1987",
+      "bbox": [
+        310,
+        796,
+        396,
+        808
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-151286",
+      "bbox": [
+        310,
+        839,
+        424,
+        850
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94961011",
+      "bbox": [
+        310,
+        882,
+        431,
+        893
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        310,
+        925,
+        413,
+        936
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2505",
+      "bbox": [
+        310,
+        968,
+        416,
+        979
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@example.com",
+      "bbox": [
+        310,
+        1011,
+        514,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

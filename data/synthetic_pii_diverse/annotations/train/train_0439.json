@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0439",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-802971",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70617987",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/01/1985",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan65@example.com",
+      "bbox": [
+        60,
+        565,
+        360,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "883 Maple Street, Oakridge, ZZ 68804",
+      "bbox": [
+        450,
+        564,
+        775,
+        582
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        60,
+        741,
+        197,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

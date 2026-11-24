@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0125",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-669949",
+      "bbox": [
+        93,
+        334,
+        229,
+        348
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        93,
+        419,
+        205,
+        432
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        93,
+        588,
+        208,
+        603
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "797 Lake Street, Brookfield, ZZ 81682",
+      "bbox": [
+        93,
+        672,
+        420,
+        689
+      ]
+    }
+  ],
+  "synthetic": true
+}

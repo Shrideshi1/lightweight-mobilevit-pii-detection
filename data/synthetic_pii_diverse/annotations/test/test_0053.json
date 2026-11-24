@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0053",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/08/2003",
+      "bbox": [
+        90,
+        178,
+        195,
+        193
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36568488",
+      "bbox": [
+        73,
+        311,
+        286,
+        326
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks44@example.com",
+      "bbox": [
+        88,
+        437,
+        394,
+        458
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "172 Maple Street, Riverton, ZZ 84408",
+      "bbox": [
+        91,
+        556,
+        444,
+        577
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-852612",
+      "bbox": [
+        74,
+        686,
+        229,
+        701
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        82,
+        802,
+        213,
+        817
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        110,
+        927,
+        255,
+        948
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0036",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        300,
+        180,
+        429,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter90@example.com",
+      "bbox": [
+        300,
+        280,
+        612,
+        302
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0169",
+      "bbox": [
+        300,
+        380,
+        449,
+        397
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-923002",
+      "bbox": [
+        300,
+        480,
+        469,
+        497
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/21/2003",
+      "bbox": [
+        300,
+        580,
+        420,
+        597
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68871624",
+      "bbox": [
+        300,
+        680,
+        536,
+        697
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "559 Elm Street, Riverton, ZZ 67448",
+      "bbox": [
+        300,
+        780,
+        678,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

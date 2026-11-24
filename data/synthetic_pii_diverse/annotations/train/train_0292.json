@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0292",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "574 Maple Street, Brookfield, ZZ 58873",
+      "bbox": [
+        60,
+        214,
+        392,
+        232
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.parker46@example.com",
+      "bbox": [
+        450,
+        215,
+        737,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51495041",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Parker",
+      "bbox": [
+        450,
+        390,
+        578,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-321916",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1988",
+      "bbox": [
+        60,
+        740,
+        163,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

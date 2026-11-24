@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0015",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "630 Cedar Lane, Lakewood, ZZ 56592",
+      "bbox": [
+        310,
+        210,
+        596,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6733",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35587160",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@sample.org",
+      "bbox": [
+        310,
+        339,
+        513,
+        353
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/25/1995",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-74399408",
+      "bbox": [
+        310,
+        488,
+        431,
+        499
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2645",
+      "bbox": [
+        310,
+        531,
+        416,
+        542
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/27/2004",
+      "bbox": [
+        310,
+        574,
+        396,
+        586
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        310,
+        617,
+        408,
+        631
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed@sample.org",
+      "bbox": [
+        310,
+        660,
+        505,
+        674
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-629216",
+      "bbox": [
+        310,
+        703,
+        424,
+        714
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "886 Pine Road, Franklin, ZZ 41393",
+      "bbox": [
+        310,
+        839,
+        568,
+        852
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-526854",
+      "bbox": [
+        310,
+        882,
+        424,
+        893
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65168815",
+      "bbox": [
+        310,
+        925,
+        431,
+        936
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@sample.org",
+      "bbox": [
+        310,
+        968,
+        539,
+        982
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7203",
+      "bbox": [
+        310,
+        1011,
+        416,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

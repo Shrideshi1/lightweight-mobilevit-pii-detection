@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0269",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-283984",
+      "bbox": [
+        53,
+        157,
+        216,
+        173
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "722 Birch Street, Fairview, ZZ 36248",
+      "bbox": [
+        53,
+        246,
+        426,
+        266
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0198",
+      "bbox": [
+        53,
+        417,
+        196,
+        433
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59741415",
+      "bbox": [
+        53,
+        508,
+        279,
+        524
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        53,
+        590,
+        186,
+        612
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/05/2004",
+      "bbox": [
+        53,
+        670,
+        168,
+        687
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes67@example.com",
+      "bbox": [
+        53,
+        923,
+        362,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

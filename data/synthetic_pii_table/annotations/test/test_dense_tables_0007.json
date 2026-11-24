@@ -1,0 +1,120 @@
+{
+  "image_id": "test_dense_tables_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8709",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@demo.net",
+      "bbox": [
+        310,
+        253,
+        525,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-737531",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        309,
+        339,
+        407,
+        353
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "147 Pine Road, Lakewood, ZZ 40499",
+      "bbox": [
+        310,
+        382,
+        585,
+        395
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61695551",
+      "bbox": [
+        310,
+        425,
+        431,
+        436
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        310,
+        561,
+        416,
+        575
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6498",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/20/1994",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "373 Maple Drive, Lakewood, ZZ 20375",
+      "bbox": [
+        310,
+        690,
+        600,
+        704
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@sample.org",
+      "bbox": [
+        310,
+        733,
+        506,
+        747
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

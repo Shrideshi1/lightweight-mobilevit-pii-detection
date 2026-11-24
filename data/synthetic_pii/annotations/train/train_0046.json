@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0046",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87435574",
+      "bbox": [
+        93,
+        242,
+        292,
+        256
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett39@example.com",
+      "bbox": [
+        93,
+        327,
+        390,
+        346
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-970260",
+      "bbox": [
+        93,
+        416,
+        234,
+        430
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        93,
+        592,
+        228,
+        610
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "850 Oak Street, Brookfield, ZZ 11366",
+      "bbox": [
+        93,
+        846,
+        438,
+        864
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        93,
+        931,
+        218,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

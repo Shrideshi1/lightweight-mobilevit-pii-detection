@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0165",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85571962",
+      "bbox": [
+        300,
+        181,
+        503,
+        195
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/25/1994",
+      "bbox": [
+        300,
+        281,
+        400,
+        295
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-458690",
+      "bbox": [
+        300,
+        381,
+        448,
+        395
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed20@example.com",
+      "bbox": [
+        300,
+        480,
+        549,
+        500
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "900 Birch Street, Fairview, ZZ 73681",
+      "bbox": [
+        300,
+        580,
+        630,
+        599
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        300,
+        681,
+        425,
+        695
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        300,
+        780,
+        403,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

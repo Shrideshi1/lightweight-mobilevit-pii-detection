@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0194",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53262461",
+      "bbox": [
+        106,
+        185,
+        319,
+        200
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes50@example.com",
+      "bbox": [
+        68,
+        300,
+        346,
+        321
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-246988",
+      "bbox": [
+        94,
+        422,
+        249,
+        437
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        102,
+        542,
+        232,
+        557
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        75,
+        665,
+        198,
+        686
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/15/1987",
+      "bbox": [
+        96,
+        786,
+        201,
+        801
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "403 Birch Street, Oakridge, ZZ 45372",
+      "bbox": [
+        108,
+        905,
+        459,
+        926
+      ]
+    }
+  ],
+  "synthetic": true
+}

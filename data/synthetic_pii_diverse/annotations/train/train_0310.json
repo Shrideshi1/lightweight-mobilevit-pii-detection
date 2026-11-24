@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0310",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "498 Birch Street, Oakridge, ZZ 71968",
+      "bbox": [
+        60,
+        214,
+        392,
+        233
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-149835",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67182475",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1979",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        60,
+        566,
+        177,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.carter87@example.com",
+      "bbox": [
+        450,
+        565,
+        729,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0104",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

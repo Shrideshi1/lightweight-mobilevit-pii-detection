@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0228",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/15/2001",
+      "bbox": [
+        64,
+        156,
+        151,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-19367769",
+      "bbox": [
+        64,
+        333,
+        240,
+        346
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        64,
+        584,
+        172,
+        597
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "364 Cedar Street, Oakridge, ZZ 19786",
+      "bbox": [
+        64,
+        672,
+        357,
+        690
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera59@example.com",
+      "bbox": [
+        64,
+        761,
+        295,
+        779
+      ]
+    }
+  ],
+  "synthetic": true
+}

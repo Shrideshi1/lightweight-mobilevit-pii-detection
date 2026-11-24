@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0041",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-371853",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.turner@demo.net",
+      "bbox": [
+        60,
+        313,
+        233,
+        326
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-86432054",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "631 Oak Avenue, Riverton, ZZ 40506",
+      "bbox": [
+        60,
+        465,
+        339,
+        478
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/05/1964",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2288",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

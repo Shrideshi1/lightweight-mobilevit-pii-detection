@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0103",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-383465",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0196",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-42743874",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1961",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "757 Elm Street, Riverton, ZZ 78991",
+      "bbox": [
+        60,
+        565,
+        390,
+        583
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        450,
+        565,
+        570,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera30@example.com",
+      "bbox": [
+        60,
+        740,
+        338,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

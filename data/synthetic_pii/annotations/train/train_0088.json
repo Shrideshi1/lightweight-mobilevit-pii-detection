@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0088",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        71,
+        157,
+        192,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-54008717",
+      "bbox": [
+        72,
+        237,
+        264,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/07/1988",
+      "bbox": [
+        72,
+        410,
+        168,
+        424
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        72,
+        585,
+        186,
+        604
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Cedar Street, Oakridge, ZZ 36937",
+      "bbox": [
+        72,
+        665,
+        403,
+        684
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-372539",
+      "bbox": [
+        72,
+        757,
+        213,
+        772
+      ]
+    }
+  ],
+  "synthetic": true
+}

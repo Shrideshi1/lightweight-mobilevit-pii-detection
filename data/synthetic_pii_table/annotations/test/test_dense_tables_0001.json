@@ -1,0 +1,170 @@
+{
+  "image_id": "test_dense_tables_0001",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "168 Oak Avenue, Lakewood, ZZ 37122",
+      "bbox": [
+        310,
+        210,
+        601,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/09/1989",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Turner",
+      "bbox": [
+        310,
+        296,
+        400,
+        310
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-429952",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61793003",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@demo.net",
+      "bbox": [
+        310,
+        425,
+        518,
+        438
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        310,
+        561,
+        412,
+        575
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-52836358",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-756386",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.mitchell@demo.net",
+      "bbox": [
+        310,
+        690,
+        502,
+        704
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2521",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "329 Willow Court, Riverton, ZZ 18335",
+      "bbox": [
+        310,
+        776,
+        593,
+        789
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/23/2002",
+      "bbox": [
+        310,
+        819,
+        396,
+        831
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "567 Cedar Lane, Greenville, ZZ 51335",
+      "bbox": [
+        310,
+        925,
+        597,
+        938
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9138",
+      "bbox": [
+        310,
+        968,
+        416,
+        979
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/10/1977",
+      "bbox": [
+        310,
+        1011,
+        396,
+        1023
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

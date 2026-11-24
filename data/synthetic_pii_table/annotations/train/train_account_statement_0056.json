@@ -1,0 +1,100 @@
+{
+  "image_id": "train_account_statement_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-481178",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "914 Maple Drive, Greenville, ZZ 89112",
+      "bbox": [
+        260,
+        258,
+        551,
+        272
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        260,
+        306,
+        358,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1966",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-47358133",
+      "bbox": [
+        260,
+        465,
+        381,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        260,
+        513,
+        345,
+        524
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8314",
+      "bbox": [
+        260,
+        561,
+        366,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/05/1999",
+      "bbox": [
+        260,
+        609,
+        346,
+        621
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-771411",
+      "bbox": [
+        260,
+        657,
+        374,
+        668
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

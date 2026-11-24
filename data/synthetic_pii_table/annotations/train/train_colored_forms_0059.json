@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/21/1969",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-82976053",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8145",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@demo.net",
+      "bbox": [
+        60,
+        465,
+        238,
+        479
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-491248",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        59,
+        617,
+        150,
+        631
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

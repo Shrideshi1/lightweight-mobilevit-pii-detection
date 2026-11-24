@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0212",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        69,
+        157,
+        189,
+        170
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        70,
+        330,
+        183,
+        347
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "828 Willow Street, Fairview, ZZ 79469",
+      "bbox": [
+        70,
+        409,
+        390,
+        425
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter55@example.com",
+      "bbox": [
+        70,
+        663,
+        325,
+        681
+      ]
+    }
+  ],
+  "synthetic": true
+}

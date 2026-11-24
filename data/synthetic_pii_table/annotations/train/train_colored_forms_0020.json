@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0020",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-200523",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-56964935",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "76 Cedar Lane, Fairview, ZZ 74724",
+      "bbox": [
+        60,
+        389,
+        323,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@sample.org",
+      "bbox": [
+        59,
+        465,
+        251,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/14/2003",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0317",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50782193",
+      "bbox": [
+        100,
+        183,
+        257,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/24/1994",
+      "bbox": [
+        104,
+        311,
+        182,
+        322
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0185",
+      "bbox": [
+        69,
+        435,
+        165,
+        446
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster50@example.com",
+      "bbox": [
+        78,
+        558,
+        281,
+        574
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "214 Pine Street, Brookfield, ZZ 87323",
+      "bbox": [
+        92,
+        670,
+        354,
+        684
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-287242",
+      "bbox": [
+        73,
+        796,
+        187,
+        807
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        107,
+        928,
+        195,
+        943
+      ]
+    }
+  ],
+  "synthetic": true
+}

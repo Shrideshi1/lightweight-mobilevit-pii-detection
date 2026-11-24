@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0063",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Mitchell",
+      "bbox": [
+        259,
+        210,
+        367,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/19/1981",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "711 Cedar Lane, Greenville, ZZ 12110",
+      "bbox": [
+        260,
+        306,
+        547,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.brooks@example.com",
+      "bbox": [
+        259,
+        354,
+        473,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

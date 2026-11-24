@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0052",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "533 Willow Street, Brookfield, ZZ 42958",
+      "bbox": [
+        60,
+        214,
+        395,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34605216",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/13/1960",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan20@example.com",
+      "bbox": [
+        60,
+        565,
+        343,
+        584
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        450,
+        565,
+        574,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-588613",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

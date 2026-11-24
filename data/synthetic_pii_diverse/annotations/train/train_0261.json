@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0261",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        300,
+        180,
+        412,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-780162",
+      "bbox": [
+        300,
+        280,
+        427,
+        292
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        300,
+        379,
+        420,
+        392
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks60@example.com",
+      "bbox": [
+        300,
+        479,
+        564,
+        496
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "829 Pine Street, Fairview, ZZ 33038",
+      "bbox": [
+        300,
+        579,
+        598,
+        595
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36443973",
+      "bbox": [
+        300,
+        680,
+        478,
+        692
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1971",
+      "bbox": [
+        300,
+        779,
+        390,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

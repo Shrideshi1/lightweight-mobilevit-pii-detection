@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0157",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "634 Elm Street, Riverton, ZZ 76682",
+      "bbox": [
+        66,
+        239,
+        535,
+        260
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-419894",
+      "bbox": [
+        66,
+        328,
+        245,
+        343
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        66,
+        418,
+        232,
+        433
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1969",
+      "bbox": [
+        66,
+        678,
+        204,
+        695
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55519743",
+      "bbox": [
+        66,
+        855,
+        301,
+        870
+      ]
+    }
+  ],
+  "synthetic": true
+}

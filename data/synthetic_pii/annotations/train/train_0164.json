@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0164",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks90@example.com",
+      "bbox": [
+        73,
+        237,
+        308,
+        254
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/01/1984",
+      "bbox": [
+        73,
+        403,
+        160,
+        416
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        72,
+        490,
+        179,
+        504
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        72,
+        578,
+        181,
+        591
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-229328",
+      "bbox": [
+        73,
+        658,
+        200,
+        672
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39345088",
+      "bbox": [
+        73,
+        746,
+        246,
+        759
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "667 Elm Street, Fairview, ZZ 26388",
+      "bbox": [
+        73,
+        825,
+        353,
+        841
+      ]
+    }
+  ],
+  "synthetic": true
+}

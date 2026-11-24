@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0044",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "120 Oak Street, Riverton, ZZ 26056",
+      "bbox": [
+        83,
+        185,
+        416,
+        205
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        65,
+        301,
+        191,
+        322
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        95,
+        420,
+        225,
+        435
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13301228",
+      "bbox": [
+        69,
+        539,
+        282,
+        554
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/28/1976",
+      "bbox": [
+        115,
+        653,
+        220,
+        668
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker74@example.com",
+      "bbox": [
+        112,
+        768,
+        399,
+        789
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-201836",
+      "bbox": [
+        104,
+        897,
+        259,
+        912
+      ]
+    }
+  ],
+  "synthetic": true
+}

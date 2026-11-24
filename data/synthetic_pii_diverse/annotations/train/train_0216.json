@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0216",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/24/1988",
+      "bbox": [
+        300,
+        181,
+        440,
+        202
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "397 Cedar Street, Oakridge, ZZ 61235",
+      "bbox": [
+        300,
+        281,
+        793,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57367876",
+      "bbox": [
+        300,
+        382,
+        577,
+        401
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-658974",
+      "bbox": [
+        300,
+        482,
+        498,
+        501
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        300,
+        582,
+        474,
+        601
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        300,
+        682,
+        473,
+        707
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter31@example.com",
+      "bbox": [
+        300,
+        781,
+        697,
+        807
+      ]
+    }
+  ],
+  "synthetic": true
+}

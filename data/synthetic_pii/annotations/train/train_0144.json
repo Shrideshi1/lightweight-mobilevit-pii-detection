@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0144",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "460 Birch Street, Oakridge, ZZ 14256",
+      "bbox": [
+        71,
+        156,
+        353,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/12/1975",
+      "bbox": [
+        71,
+        243,
+        156,
+        255
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-365637",
+      "bbox": [
+        71,
+        409,
+        191,
+        421
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-38435356",
+      "bbox": [
+        71,
+        498,
+        238,
+        510
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        71,
+        669,
+        173,
+        681
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster85@example.com",
+      "bbox": [
+        71,
+        757,
+        298,
+        773
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0180",
+      "bbox": [
+        71,
+        843,
+        177,
+        855
+      ]
+    }
+  ],
+  "synthetic": true
+}

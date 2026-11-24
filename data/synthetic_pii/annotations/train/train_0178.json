@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0178",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        66,
+        156,
+        174,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/25/1967",
+      "bbox": [
+        66,
+        413,
+        152,
+        426
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        66,
+        494,
+        164,
+        511
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes93@example.com",
+      "bbox": [
+        66,
+        581,
+        294,
+        598
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55562588",
+      "bbox": [
+        66,
+        666,
+        242,
+        679
+      ]
+    }
+  ],
+  "synthetic": true
+}

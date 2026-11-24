@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "428 Maple Street, Fairview, ZZ 56061",
+      "bbox": [
+        300,
+        179,
+        667,
+        200
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Hayes",
+      "bbox": [
+        300,
+        280,
+        431,
+        300
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36191455",
+      "bbox": [
+        300,
+        380,
+        516,
+        395
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes23@example.com",
+      "bbox": [
+        300,
+        479,
+        598,
+        500
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0114",
+      "bbox": [
+        300,
+        580,
+        435,
+        595
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-695637",
+      "bbox": [
+        300,
+        680,
+        455,
+        695
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/21/1967",
+      "bbox": [
+        300,
+        779,
+        410,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

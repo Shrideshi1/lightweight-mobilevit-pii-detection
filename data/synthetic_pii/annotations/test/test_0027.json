@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0027",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "868 Willow Street, Brookfield, ZZ 71939",
+      "bbox": [
+        77,
+        153,
+        498,
+        170
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/19/1973",
+      "bbox": [
+        77,
+        402,
+        185,
+        415
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-239970",
+      "bbox": [
+        77,
+        490,
+        217,
+        502
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-16693220",
+      "bbox": [
+        77,
+        659,
+        261,
+        671
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        77,
+        831,
+        228,
+        844
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        77,
+        913,
+        207,
+        925
+      ]
+    }
+  ],
+  "synthetic": true
+}

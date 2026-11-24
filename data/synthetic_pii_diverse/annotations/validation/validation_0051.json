@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0051",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        300,
+        180,
+        425,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/01/1973",
+      "bbox": [
+        300,
+        279,
+        400,
+        294
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera31@example.com",
+      "bbox": [
+        300,
+        379,
+        583,
+        398
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-525165",
+      "bbox": [
+        300,
+        480,
+        441,
+        494
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56850845",
+      "bbox": [
+        300,
+        580,
+        498,
+        594
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "991 Oak Street, Oakridge, ZZ 88001",
+      "bbox": [
+        300,
+        679,
+        634,
+        698
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        300,
+        779,
+        425,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

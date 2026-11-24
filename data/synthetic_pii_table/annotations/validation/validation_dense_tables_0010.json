@@ -1,0 +1,120 @@
+{
+  "image_id": "validation_dense_tables_0010",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-1489",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Brooks",
+      "bbox": [
+        310,
+        253,
+        398,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/08/1968",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "175 Pine Road, Riverton, ZZ 53550",
+      "bbox": [
+        310,
+        339,
+        573,
+        352
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "639 Maple Drive, Fairview, ZZ 13664",
+      "bbox": [
+        310,
+        445,
+        587,
+        459
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3693",
+      "bbox": [
+        310,
+        488,
+        416,
+        499
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-417899",
+      "bbox": [
+        310,
+        531,
+        424,
+        542
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        310,
+        574,
+        408,
+        588
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/08/1974",
+      "bbox": [
+        310,
+        617,
+        396,
+        629
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45110388",
+      "bbox": [
+        310,
+        660,
+        431,
+        671
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@example.com",
+      "bbox": [
+        310,
+        703,
+        518,
+        717
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

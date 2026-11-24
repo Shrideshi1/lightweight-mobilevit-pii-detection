@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0041",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/07/1960",
+      "bbox": [
+        80,
+        154,
+        188,
+        167
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-176746",
+      "bbox": [
+        80,
+        235,
+        221,
+        247
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80469877",
+      "bbox": [
+        80,
+        414,
+        264,
+        426
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera67@example.com",
+      "bbox": [
+        80,
+        500,
+        372,
+        518
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "809 Willow Street, Brookfield, ZZ 26506",
+      "bbox": [
+        80,
+        584,
+        501,
+        601
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0180",
+      "bbox": [
+        80,
+        665,
+        210,
+        677
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Rivera",
+      "bbox": [
+        80,
+        745,
+        220,
+        763
+      ]
+    }
+  ],
+  "synthetic": true
+}

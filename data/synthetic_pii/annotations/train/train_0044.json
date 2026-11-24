@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-685101",
+      "bbox": [
+        65,
+        156,
+        221,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins74@example.com",
+      "bbox": [
+        65,
+        328,
+        389,
+        347
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        65,
+        508,
+        209,
+        521
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/09/1985",
+      "bbox": [
+        65,
+        585,
+        185,
+        600
+      ]
+    }
+  ],
+  "synthetic": true
+}

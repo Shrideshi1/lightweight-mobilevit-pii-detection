@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0186",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker31@example.com",
+      "bbox": [
+        68,
+        155,
+        425,
+        176
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        69,
+        241,
+        241,
+        257
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/1968",
+      "bbox": [
+        69,
+        329,
+        201,
+        345
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "817 Maple Street, Brookfield, ZZ 57137",
+      "bbox": [
+        69,
+        499,
+        572,
+        520
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-197506",
+      "bbox": [
+        69,
+        672,
+        241,
+        686
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18345188",
+      "bbox": [
+        69,
+        836,
+        293,
+        850
+      ]
+    }
+  ],
+  "synthetic": true
+}

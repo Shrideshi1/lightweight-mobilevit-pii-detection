@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0179",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/20/1977",
+      "bbox": [
+        65,
+        184,
+        165,
+        199
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-814372",
+      "bbox": [
+        94,
+        299,
+        235,
+        313
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "708 Elm Street, Riverton, ZZ 34933",
+      "bbox": [
+        110,
+        414,
+        425,
+        432
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter40@example.com",
+      "bbox": [
+        67,
+        541,
+        335,
+        560
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29475533",
+      "bbox": [
+        69,
+        661,
+        266,
+        675
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        110,
+        780,
+        235,
+        794
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        111,
+        904,
+        230,
+        918
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0230",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-344140",
+      "bbox": [
+        106,
+        176,
+        226,
+        188
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        103,
+        295,
+        209,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        108,
+        414,
+        208,
+        430
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes22@example.com",
+      "bbox": [
+        77,
+        542,
+        308,
+        558
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/10/1970",
+      "bbox": [
+        112,
+        677,
+        197,
+        689
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88168428",
+      "bbox": [
+        72,
+        792,
+        239,
+        804
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "280 Cedar Street, Brookfield, ZZ 35354",
+      "bbox": [
+        70,
+        912,
+        367,
+        926
+      ]
+    }
+  ],
+  "synthetic": true
+}

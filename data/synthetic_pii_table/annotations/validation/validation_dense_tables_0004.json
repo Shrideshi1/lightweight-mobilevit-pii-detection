@@ -1,0 +1,170 @@
+{
+  "image_id": "validation_dense_tables_0004",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@sample.org",
+      "bbox": [
+        310,
+        210,
+        513,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-59440438",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/1981",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-507772",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2306",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-441751",
+      "bbox": [
+        310,
+        488,
+        424,
+        499
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "797 Pine Road, Lakewood, ZZ 63261",
+      "bbox": [
+        310,
+        531,
+        585,
+        544
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/20/1964",
+      "bbox": [
+        310,
+        574,
+        396,
+        586
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.turner@example.com",
+      "bbox": [
+        310,
+        617,
+        513,
+        631
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5315",
+      "bbox": [
+        310,
+        660,
+        416,
+        671
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        310,
+        703,
+        414,
+        717
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66771657",
+      "bbox": [
+        310,
+        839,
+        431,
+        850
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@demo.net",
+      "bbox": [
+        310,
+        882,
+        477,
+        896
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-749786",
+      "bbox": [
+        310,
+        925,
+        424,
+        936
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "521 Birch Street, Brookfield, ZZ 47078",
+      "bbox": [
+        310,
+        968,
+        599,
+        981
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9147",
+      "bbox": [
+        310,
+        1011,
+        416,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

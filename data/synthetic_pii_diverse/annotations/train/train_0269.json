@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0269",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.foster20@example.com",
+      "bbox": [
+        113,
+        183,
+        460,
+        207
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        89,
+        307,
+        251,
+        325
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        91,
+        428,
+        247,
+        446
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/05/1990",
+      "bbox": [
+        84,
+        560,
+        214,
+        579
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "126 Maple Street, Riverton, ZZ 94253",
+      "bbox": [
+        87,
+        684,
+        522,
+        708
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-900269",
+      "bbox": [
+        83,
+        800,
+        267,
+        818
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-58632963",
+      "bbox": [
+        98,
+        927,
+        354,
+        945
+      ]
+    }
+  ],
+  "synthetic": true
+}

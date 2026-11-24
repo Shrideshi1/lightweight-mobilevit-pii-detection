@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0083",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        68,
+        178,
+        215,
+        195
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77156862",
+      "bbox": [
+        112,
+        311,
+        352,
+        328
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-586364",
+      "bbox": [
+        72,
+        440,
+        247,
+        457
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        83,
+        562,
+        234,
+        585
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "420 Elm Street, Riverton, ZZ 25896",
+      "bbox": [
+        95,
+        683,
+        471,
+        705
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/04/1984",
+      "bbox": [
+        90,
+        811,
+        208,
+        828
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan32@example.com",
+      "bbox": [
+        91,
+        926,
+        422,
+        950
+      ]
+    }
+  ],
+  "synthetic": true
+}

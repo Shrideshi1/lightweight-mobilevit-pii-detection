@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0036",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/16/2000",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-31599368",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.collins@demo.net",
+      "bbox": [
+        260,
+        306,
+        430,
+        319
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3756",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "178 Birch Street, Brookfield, ZZ 26752",
+      "bbox": [
+        260,
+        402,
+        549,
+        415
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-732831",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79932368",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/23/1977",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "372 Pine Road, Fairview, ZZ 72392",
+      "bbox": [
+        260,
+        687,
+        521,
+        700
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        259,
+        735,
+        369,
+        749
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1588",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/11/1999",
+      "bbox": [
+        260,
+        924,
+        346,
+        936
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@sample.org",
+      "bbox": [
+        259,
+        972,
+        458,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

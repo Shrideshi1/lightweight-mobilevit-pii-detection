@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0053",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed66@example.com",
+      "bbox": [
+        89,
+        155,
+        328,
+        173
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0173",
+      "bbox": [
+        90,
+        242,
+        198,
+        255
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/11/2004",
+      "bbox": [
+        90,
+        414,
+        176,
+        427
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "828 Pine Street, Oakridge, ZZ 45759",
+      "bbox": [
+        90,
+        500,
+        386,
+        518
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-359180",
+      "bbox": [
+        90,
+        589,
+        219,
+        603
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10166956",
+      "bbox": [
+        90,
+        680,
+        269,
+        693
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        90,
+        765,
+        194,
+        778
+      ]
+    }
+  ],
+  "synthetic": true
+}

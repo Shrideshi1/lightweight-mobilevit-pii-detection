@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes97@example.com",
+      "bbox": [
+        60,
+        215,
+        363,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/07/2001",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "599 Oak Street, Fairview, ZZ 10725",
+      "bbox": [
+        450,
+        390,
+        781,
+        408
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-206465",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17290610",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        60,
+        741,
+        197,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

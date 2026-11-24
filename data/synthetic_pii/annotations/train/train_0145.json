@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0145",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "572 Maple Street, Oakridge, ZZ 74904",
+      "bbox": [
+        83,
+        241,
+        348,
+        257
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92276603",
+      "bbox": [
+        83,
+        324,
+        240,
+        335
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        83,
+        407,
+        179,
+        418
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        83,
+        496,
+        177,
+        508
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-538051",
+      "bbox": [
+        83,
+        578,
+        197,
+        589
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/2002",
+      "bbox": [
+        83,
+        750,
+        160,
+        761
+      ]
+    }
+  ],
+  "synthetic": true
+}

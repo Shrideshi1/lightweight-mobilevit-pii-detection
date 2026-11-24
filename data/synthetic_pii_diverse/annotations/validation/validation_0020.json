@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0020",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Brooks",
+      "bbox": [
+        84,
+        177,
+        226,
+        199
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-566330",
+      "bbox": [
+        83,
+        303,
+        245,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/22/1997",
+      "bbox": [
+        85,
+        429,
+        200,
+        446
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.brooks32@example.com",
+      "bbox": [
+        75,
+        552,
+        395,
+        574
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0170",
+      "bbox": [
+        76,
+        684,
+        219,
+        700
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93598906",
+      "bbox": [
+        115,
+        810,
+        341,
+        826
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "639 Lake Street, Brookfield, ZZ 49941",
+      "bbox": [
+        69,
+        931,
+        458,
+        951
+      ]
+    }
+  ],
+  "synthetic": true
+}

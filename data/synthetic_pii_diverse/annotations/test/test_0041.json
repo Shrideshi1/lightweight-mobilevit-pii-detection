@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0041",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44096999",
+      "bbox": [
+        78,
+        182,
+        334,
+        200
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/09/1997",
+      "bbox": [
+        99,
+        304,
+        229,
+        323
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed39@example.com",
+      "bbox": [
+        115,
+        415,
+        430,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        93,
+        539,
+        220,
+        563
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "249 Lake Street, Brookfield, ZZ 95577",
+      "bbox": [
+        84,
+        663,
+        523,
+        685
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-635038",
+      "bbox": [
+        111,
+        773,
+        295,
+        791
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        96,
+        897,
+        258,
+        915
+      ]
+    }
+  ],
+  "synthetic": true
+}

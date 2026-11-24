@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0200",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77434884",
+      "bbox": [
+        66,
+        178,
+        263,
+        192
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        83,
+        295,
+        211,
+        314
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-662630",
+      "bbox": [
+        75,
+        415,
+        216,
+        429
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "419 Birch Street, Brookfield, ZZ 42038",
+      "bbox": [
+        96,
+        536,
+        436,
+        554
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett82@example.com",
+      "bbox": [
+        111,
+        668,
+        393,
+        687
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/2000",
+      "bbox": [
+        115,
+        795,
+        215,
+        810
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        91,
+        911,
+        216,
+        925
+      ]
+    }
+  ],
+  "synthetic": true
+}

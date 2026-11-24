@@ -1,0 +1,120 @@
+{
+  "image_id": "train_customer_contact_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-6104",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-950315",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1965",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "310 Willow Court, Brookfield, ZZ 87008",
+      "bbox": [
+        260,
+        354,
+        555,
+        367
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        260,
+        402,
+        353,
+        413
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-56919684",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@example.com",
+      "bbox": [
+        259,
+        498,
+        482,
+        512
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-428941",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3350",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-32747443",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        260,
+        783,
+        355,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

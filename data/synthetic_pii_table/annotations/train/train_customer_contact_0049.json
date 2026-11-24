@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0049",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/01/1962",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        260,
+        258,
+        499,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "932 Cedar Lane, Fairview, ZZ 27787",
+      "bbox": [
+        260,
+        306,
+        532,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-187175",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        402,
+        351,
+        416
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-14487083",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "38 Maple Drive, Brookfield, ZZ 36081",
+      "bbox": [
+        260,
+        591,
+        541,
+        605
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60676396",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Brooks",
+      "bbox": [
+        260,
+        687,
+        384,
+        698
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6927",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-453676",
+      "bbox": [
+        260,
+        783,
+        374,
+        794
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/08/1966",
+      "bbox": [
+        260,
+        831,
+        346,
+        843
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@sample.org",
+      "bbox": [
+        260,
+        879,
+        463,
+        893
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

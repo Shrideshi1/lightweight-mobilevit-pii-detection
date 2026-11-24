@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0071",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-2118",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-738808",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/1997",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "313 Willow Court, Riverton, ZZ 51757",
+      "bbox": [
+        260,
+        354,
+        543,
+        367
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/19/1975",
+      "bbox": [
+        260,
+        495,
+        346,
+        507
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85650241",
+      "bbox": [
+        260,
+        543,
+        381,
+        554
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "899 Willow Court, Franklin, ZZ 81300",
+      "bbox": [
+        260,
+        591,
+        539,
+        604
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-768746",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Turner",
+      "bbox": [
+        259,
+        687,
+        354,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@demo.net",
+      "bbox": [
+        260,
+        735,
+        445,
+        749
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4575",
+      "bbox": [
+        260,
+        783,
+        366,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

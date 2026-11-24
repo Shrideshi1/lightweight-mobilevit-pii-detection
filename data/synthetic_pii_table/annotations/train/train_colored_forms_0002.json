@@ -1,0 +1,100 @@
+{
+  "image_id": "train_colored_forms_0002",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8515",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        60,
+        313,
+        160,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "234 Cedar Lane, Brookfield, ZZ 15214",
+      "bbox": [
+        60,
+        389,
+        347,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.parker@demo.net",
+      "bbox": [
+        59,
+        465,
+        241,
+        479
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8614",
+      "bbox": [
+        60,
+        634,
+        166,
+        645
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-45253769",
+      "bbox": [
+        60,
+        710,
+        181,
+        721
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan@sample.org",
+      "bbox": [
+        60,
+        786,
+        252,
+        800
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-919699",
+      "bbox": [
+        60,
+        862,
+        174,
+        873
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "40 Pine Road, Fairview, ZZ 77188",
+      "bbox": [
+        60,
+        938,
+        311,
+        951
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

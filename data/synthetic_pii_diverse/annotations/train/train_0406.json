@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0406",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "339 Willow Street, Oakridge, ZZ 40569",
+      "bbox": [
+        60,
+        214,
+        387,
+        232
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/15/1961",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed93@example.com",
+      "bbox": [
+        60,
+        390,
+        328,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-347297",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85080792",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        60,
+        740,
+        172,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

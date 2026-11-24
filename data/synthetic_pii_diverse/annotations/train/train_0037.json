@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0037",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "972 Elm Street, Brookfield, ZZ 93611",
+      "bbox": [
+        60,
+        214,
+        388,
+        232
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/1971",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18746217",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-612599",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Rivera",
+      "bbox": [
+        60,
+        565,
+        183,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0182",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera81@example.com",
+      "bbox": [
+        60,
+        740,
+        338,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

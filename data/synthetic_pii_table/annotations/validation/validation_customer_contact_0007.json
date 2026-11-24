@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_customer_contact_0007",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/15/1960",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26715725",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2057",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "767 Oak Avenue, Greenville, ZZ 14975",
+      "bbox": [
+        260,
+        354,
+        552,
+        367
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-978742",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@sample.org",
+      "bbox": [
+        260,
+        450,
+        482,
+        464
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        259,
+        498,
+        369,
+        512
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

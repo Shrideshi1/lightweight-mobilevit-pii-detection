@@ -1,0 +1,150 @@
+{
+  "image_id": "train_customer_contact_0054",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Alex Turner",
+      "bbox": [
+        260,
+        210,
+        345,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-467098",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/03/1970",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-97487215",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2718",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "617 Maple Drive, Fairview, ZZ 82969",
+      "bbox": [
+        260,
+        450,
+        537,
+        464
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.collins@sample.org",
+      "bbox": [
+        260,
+        498,
+        442,
+        512
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6512",
+      "bbox": [
+        260,
+        639,
+        366,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/07/1962",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-390357",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Morgan",
+      "bbox": [
+        259,
+        783,
+        363,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-62425609",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "139 Willow Court, Lakewood, ZZ 33696",
+      "bbox": [
+        260,
+        879,
+        555,
+        892
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@sample.org",
+      "bbox": [
+        260,
+        927,
+        450,
+        941
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

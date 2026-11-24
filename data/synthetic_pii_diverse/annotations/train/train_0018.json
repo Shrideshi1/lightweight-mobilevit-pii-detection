@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0018",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10576347",
+      "bbox": [
+        300,
+        180,
+        536,
+        197
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/02/1971",
+      "bbox": [
+        300,
+        280,
+        420,
+        297
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0112",
+      "bbox": [
+        300,
+        380,
+        448,
+        397
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins63@example.com",
+      "bbox": [
+        300,
+        480,
+        648,
+        502
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        300,
+        580,
+        460,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "766 Willow Street, Riverton, ZZ 52417",
+      "bbox": [
+        300,
+        680,
+        705,
+        700
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-993319",
+      "bbox": [
+        300,
+        780,
+        469,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

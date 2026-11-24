@@ -1,0 +1,414 @@
+# Lightweight MobileViT vs OCR+NER for Document PII Detection
+
+## Project Overview
+
+The main objective of this project is to investigate whether a
+lightweight deep learning model can detect personally identifiable
+information (PII) in document images more efficiently than a
+traditional OCR-based approach.
+
+Traditional approaches extract text using Optical Character
+Recognition (OCR) and identify sensitive information using Named
+Entity Recognition (NER) and rule-based methods.
+
+In this project, I developed a MobileViT-based model to detect
+and localize PII directly from document images without performing OCR.
+
+I compared both approaches based on detection accuracy, CPU
+inference time, privacy-related performance, and robustness.
+
+## Dataset
+
+I generated three synthetic document datasets with different
+document layouts.
+
+| Dataset | Training | Validation | Testing | Total |
+|---|---:|---:|---:|---:|
+| Original | 300 | 60 | 60 | 420 |
+| Diverse | 450 | 75 | 75 | 600 |
+| Table | 300 | 60 | 60 | 420 |
+| Total | 1050 | 195 | 195 | 1440 |
+
+The datasets contain 10,595 annotated PII regions, including
+1,455 regions in the final test datasets.
+
+The following seven PII categories are supported:
+
+- PERSON
+- EMAIL
+- PHONE
+- ADDRESS
+- DOB
+- ID_NUMBER
+- ACCOUNT_NUMBER
+
+## Methodology
+
+### OCR+NER Approach
+
+The OCR-based approach uses:
+
+- Tesseract OCR for text extraction.
+- spaCy for named entity recognition.
+- Regular expressions for structured PII categories.
+- Field-label rules for additional PII detection.
+
+The original configuration used Tesseract page segmentation
+mode 6 (PSM 6). During validation, I identified text extraction
+issues with certain document layouts.
+
+After evaluating alternative configurations, I selected
+PSM 11 as the optimized OCR configuration.
+
+### MobileViT Approach
+
+The deep learning model uses a pretrained MobileViT-XXS
+backbone with a custom multi-scale feature fusion module
+and a PII detection head.
+
+The model predicts object confidence, PII category, and
+bounding box coordinates.
+
+- Model parameters: 1,112,124
+- Input image size: 512 x 512
+- Primary confidence threshold: 0.80
+- Privacy confidence threshold: 0.75
+- NMS IoU threshold: 0.50
+
+I initially trained the model using the original dataset
+and gradually introduced more diverse document layouts.
+
+Training only on table documents reduced performance on
+previously learned layouts. Therefore, I used combined
+layout fine-tuning to improve performance across all three
+datasets.
+
+Both final MobileViT configurations use the same trained
+model with different confidence thresholds selected using
+validation data.
+
+## Evaluation
+
+The final evaluation was performed using 195 test documents
+containing 1,455 annotated PII regions.
+
+A prediction was considered correct when the predicted
+category matched the ground truth category and the
+Intersection over Union (IoU) was at least 0.50.
+
+One-to-one matching was used between predicted and ground
+truth regions.
+
+### Detection Accuracy
+
+| Configuration | Precision | Recall | F1 | F2 | False Negatives |
+|---|---:|---:|---:|---:|---:|
+| MobileViT Primary | 0.7834 | 0.8948 | 0.8354 | 0.8701 | 153 |
+| MobileViT Privacy | 0.7176 | 0.9237 | 0.8077 | 0.8735 | 111 |
+| OCR Original | 0.6933 | 0.7347 | 0.7134 | 0.7260 | 386 |
+| OCR Optimized | 0.7659 | 0.8632 | 0.8116 | 0.8418 | 199 |
+
+![Detection accuracy](results/accuracy_comparison/combined_detection_metrics.png)
+
+The MobileViT Primary configuration achieved the highest
+overall F1 score.
+
+The MobileViT Privacy configuration achieved the highest
+recall and F2 score. It reduced missed PII regions by
+approximately 44.2% compared with optimized OCR.
+
+However, the higher recall also resulted in more false
+positive detections.
+
+### CPU Performance
+
+| Configuration | Mean Latency (ms) |
+|---|---:|
+| MobileViT Primary | 384.05 |
+| MobileViT Privacy | 382.93 |
+| OCR Original | 598.81 |
+| OCR Optimized | 703.49 |
+
+![CPU performance](results/cpu_benchmark/cpu_latency_comparison.png)
+
+Both MobileViT configurations reduced mean CPU inference
+latency by approximately 45% compared with optimized OCR.
+
+The benchmark used single-threaded CPU execution.
+Model loading, disk access, and visualization were excluded
+from the measured inference time.
+
+These results are specific to the experimental environment.
+
+### Statistical Analysis
+
+I used paired bootstrap resampling with 10,000 iterations
+to estimate 95% confidence intervals.
+
+The results supported improvements in recall and CPU
+inference time for both MobileViT configurations compared
+with optimized OCR.
+
+The MobileViT Primary configuration also showed an
+improvement in F1 score. However, the F1 difference between
+MobileViT Privacy and optimized OCR was inconclusive.
+
+The confidence intervals were not adjusted for multiple
+comparisons.
+
+### Robustness Evaluation
+
+| Condition | MobileViT Primary F1 | MobileViT Privacy F1 | Optimized OCR F1 |
+|---|---:|---:|---:|
+| Clean | 0.8354 | 0.8077 | 0.8116 |
+| Gaussian Blur | 0.7495 | 0.7271 | 0.5748 |
+| Gaussian Noise | 0.5711 | 0.5713 | 0.7698 |
+| Reduced Contrast | 0.5665 | 0.5860 | 0.8105 |
+
+![Robustness evaluation](results/robustness/analysis/robustness_f1_comparison.png)
+
+MobileViT performed better under Gaussian blur, while
+optimized OCR performed better under Gaussian noise
+and reduced contrast.
+
+This shows that neither approach performs better under
+every image condition.
+
+## Installation
+
+### Requirements
+
+- Python 3.12 or 3.13
+- Tesseract OCR with English language support
+- Internet access for initial setup
+- CPU execution is supported without a GPU
+
+### Step 1: Install Tesseract
+
+For Ubuntu:
+
+~~~bash
+sudo apt-get update
+sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+~~~
+
+For other operating systems, install Tesseract separately
+and make sure it is available in the system PATH.
+
+### Step 2: Create a Python Environment
+
+~~~bash
+python -m venv .venv
+~~~
+
+Activate on Linux or macOS:
+
+~~~bash
+source .venv/bin/activate
+~~~
+
+Activate on Windows:
+
+~~~powershell
+.venv\Scripts\activate
+~~~
+
+If venv is unavailable, virtualenv can be used instead.
+
+### Step 3: Install Dependencies
+
+Install CPU PyTorch:
+
+~~~bash
+python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.6,<3.0"
+~~~
+
+Install the remaining dependencies:
+
+~~~bash
+python -m pip install -r requirements.txt
+python -m pip check
+~~~
+
+## Running the Project
+
+The run.py file is the main entry point.
+
+### Interactive Application
+
+~~~bash
+python run.py --mode demo
+~~~
+
+The application allows users to upload document images,
+select sample documents, compare detection results,
+preview redaction, and compare inference times.
+
+Only synthetic or non-sensitive documents should be used.
+
+### Quick Evaluation
+
+~~~bash
+python run.py --mode evaluate --limit-per-dataset 1
+~~~
+
+This evaluates one document from each dataset using all
+four configurations.
+
+### Full Accuracy Evaluation
+
+~~~bash
+python run.py --mode evaluate
+~~~
+
+This evaluates all 195 test documents using four
+configurations, resulting in 780 inference executions.
+
+The full evaluation took approximately 11 minutes in
+the verification CPU environment.
+
+Results are saved under generated_results/accuracy/.
+
+### Generate Tables and Figures
+
+~~~bash
+python run.py --mode results
+~~~
+
+This command generates key accuracy tables and figures
+from recorded detection counts and exports the saved
+benchmark, statistical, and robustness results.
+
+Results are saved under generated_results/figures/.
+
+This command does not rerun model inference, CPU benchmarks,
+bootstrap experiments, or robustness experiments.
+
+The original experimental results are not overwritten.
+
+## Repository Structure
+
+~~~text
+lightweight-mobilevit-pii-detection/
+|-- app/
+|   |-- app.py
+|   |-- mobilevit_model.py
+|   |-- mobilevit_inference.py
+|   |-- mobilevit_pii_final.pth
+|   |-- model_config.json
+|   |-- ocr_ner_optimized.py
+|   |-- samples/
+|-- data/
+|   |-- synthetic_pii/
+|   |-- synthetic_pii_diverse/
+|   |-- synthetic_pii_table/
+|-- scripts/
+|   |-- common.py
+|   |-- model_inference.py
+|   |-- ocr_ner_baseline.py
+|   |-- evaluate.py
+|   |-- generate_results.py
+|-- results/
+|-- notebooks/
+|-- docs/
+|-- run.py
+|-- requirements.txt
+|-- packages.txt
+|-- environment_reference.json
+|-- README.md
+~~~
+
+The notebooks directory contains historical research
+references documenting the development process.
+These are not fully executable training notebooks.
+
+The final trained model is included in the repository.
+Retraining is not required for the final accuracy evaluation.
+
+## Reproducibility
+
+I independently executed the full accuracy evaluation
+using the packaged project.
+
+All four configurations reproduced the original true
+positive, false positive, and false negative counts exactly.
+
+I also created an isolated Python environment and installed
+the required Python dependencies from scratch.
+
+The following checks passed:
+
+- Dependency installation and compatibility.
+- CPU inference using all four configurations.
+- Result generation.
+- Final model checksum verification.
+
+The isolated Python environment reused the existing
+Colab system installation of Tesseract.
+
+Verification reports are available in docs/verification/.
+
+The source_checkpoint and test_evaluation_completed fields
+in model_config.json preserve historical model selection
+metadata. The source checkpoint is not required for
+inference. Completed test evaluation is documented in
+the separate evaluation and verification reports.
+
+## Limitations
+
+- The datasets are synthetic and may not represent all
+  real-world document variations.
+- Earlier model development included evaluation on some
+  of the same held-out test datasets.
+- MobileViT performance decreased under Gaussian noise
+  and reduced contrast.
+- Only seven PII categories are supported.
+- CPU benchmarking was performed in one hardware environment.
+- Robustness testing used limited degradation types and
+  severity levels.
+- Correct detection based on IoU does not guarantee
+  complete redaction of sensitive information.
+- The application is a research prototype and is not
+  intended for production use.
+
+## Future Work
+
+- Evaluate the model using real-world annotated documents.
+- Improve robustness using image degradation augmentation.
+- Support additional PII categories.
+- Investigate a hybrid MobileViT and OCR-based approach.
+- Improve bounding box localization and redaction reliability.
+- Evaluate performance on different CPU and GPU environments.
+
+## Conclusion
+
+Through this project, I investigated the possibility of
+using a lightweight deep learning model as an alternative
+to traditional OCR-based PII detection.
+
+The results show that MobileViT can achieve competitive
+detection accuracy while reducing CPU inference time.
+
+The privacy-focused configuration reduced missed PII
+regions, although it produced more false positive detections.
+
+The robustness evaluation showed that the performance of
+both approaches depends on document quality and layout.
+
+Based on these findings, a hybrid approach combining
+MobileViT and OCR could be a useful direction for future work.
+
+## References
+
+- MobileViT: https://arxiv.org/abs/2110.02178
+- MobileViT-XXS: https://huggingface.co/apple/mobilevit-xx-small
+- PyTorch: https://pytorch.org/
+- Transformers: https://huggingface.co/docs/transformers/
+- Tesseract OCR: https://github.com/tesseract-ocr/tesseract
+- spaCy: https://spacy.io/
+- Gradio: https://www.gradio.app/
+
+---
+
+Developed as part of the DATA 785 Deep Learning course
+at the University of North Carolina at Chapel Hill.

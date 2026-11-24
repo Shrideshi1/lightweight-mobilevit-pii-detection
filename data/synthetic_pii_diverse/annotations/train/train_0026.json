@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0026",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-130513",
+      "bbox": [
+        111,
+        177,
+        286,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/04/1966",
+      "bbox": [
+        94,
+        303,
+        212,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67156408",
+      "bbox": [
+        88,
+        436,
+        328,
+        453
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera76@example.com",
+      "bbox": [
+        115,
+        550,
+        431,
+        574
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        71,
+        668,
+        218,
+        685
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        67,
+        786,
+        208,
+        808
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "385 Cedar Street, Riverton, ZZ 84451",
+      "bbox": [
+        70,
+        919,
+        465,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

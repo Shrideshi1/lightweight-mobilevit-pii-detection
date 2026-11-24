@@ -1,0 +1,50 @@
+{
+  "image_id": "validation_customer_contact_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/15/1988",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@example.com",
+      "bbox": [
+        260,
+        258,
+        469,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96128831",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

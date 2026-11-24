@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0019",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/12/1961",
+      "bbox": [
+        58,
+        157,
+        149,
+        170
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        56,
+        501,
+        166,
+        519
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "271 Elm Street, Fairview, ZZ 88843",
+      "bbox": [
+        57,
+        580,
+        352,
+        597
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker40@example.com",
+      "bbox": [
+        58,
+        662,
+        306,
+        680
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81233827",
+      "bbox": [
+        58,
+        838,
+        241,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0074",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@demo.net",
+      "bbox": [
+        310,
+        210,
+        525,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        310,
+        253,
+        408,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-89578344",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/18/1986",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-652788",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "249 Maple Drive, Riverton, ZZ 44230",
+      "bbox": [
+        310,
+        425,
+        589,
+        439
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2996",
+      "bbox": [
+        310,
+        468,
+        416,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-92310392",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        310,
+        647,
+        407,
+        661
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8594",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/07/1969",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker@example.com",
+      "bbox": [
+        310,
+        776,
+        510,
+        790
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-352356",
+      "bbox": [
+        310,
+        819,
+        424,
+        830
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

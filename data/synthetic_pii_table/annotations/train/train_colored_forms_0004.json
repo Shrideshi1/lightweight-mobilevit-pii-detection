@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0004",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-20004530",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.collins@example.com",
+      "bbox": [
+        60,
+        313,
+        260,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "287 Oak Avenue, Franklin, ZZ 14023",
+      "bbox": [
+        60,
+        389,
+        335,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7768",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1990",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-356752",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        60,
+        693,
+        160,
+        707
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@sample.org",
+      "bbox": [
+        60,
+        832,
+        250,
+        846
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69286316",
+      "bbox": [
+        60,
+        908,
+        181,
+        919
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "942 Willow Court, Franklin, ZZ 72011",
+      "bbox": [
+        60,
+        984,
+        339,
+        997
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

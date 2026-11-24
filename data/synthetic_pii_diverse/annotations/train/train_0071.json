@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0071",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        65,
+        179,
+        186,
+        197
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/10/1974",
+      "bbox": [
+        103,
+        310,
+        194,
+        323
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        86,
+        432,
+        199,
+        445
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84826694",
+      "bbox": [
+        85,
+        551,
+        270,
+        564
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-133142",
+      "bbox": [
+        108,
+        679,
+        242,
+        692
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "581 Lake Street, Riverton, ZZ 26450",
+      "bbox": [
+        106,
+        800,
+        402,
+        817
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan31@example.com",
+      "bbox": [
+        69,
+        916,
+        333,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "test_0037",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85619616",
+      "bbox": [
+        93,
+        157,
+        290,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera69@example.com",
+      "bbox": [
+        92,
+        243,
+        366,
+        262
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        93,
+        334,
+        218,
+        349
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/05/2005",
+      "bbox": [
+        93,
+        677,
+        193,
+        692
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-237395",
+      "bbox": [
+        93,
+        760,
+        234,
+        774
+      ]
+    }
+  ],
+  "synthetic": true
+}

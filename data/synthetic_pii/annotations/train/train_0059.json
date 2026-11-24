@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-415073",
+      "bbox": [
+        59,
+        157,
+        186,
+        169
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "695 Elm Street, Oakridge, ZZ 58823",
+      "bbox": [
+        59,
+        323,
+        348,
+        340
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        59,
+        409,
+        171,
+        421
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-33450101",
+      "bbox": [
+        59,
+        744,
+        236,
+        756
+      ]
+    }
+  ],
+  "synthetic": true
+}

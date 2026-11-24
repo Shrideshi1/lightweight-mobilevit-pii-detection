@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0032",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        76,
+        186,
+        225,
+        210
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins86@example.com",
+      "bbox": [
+        101,
+        313,
+        425,
+        337
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-789577",
+      "bbox": [
+        92,
+        425,
+        267,
+        442
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53073895",
+      "bbox": [
+        106,
+        556,
+        346,
+        573
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        99,
+        678,
+        246,
+        695
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "717 Birch Street, Oakridge, ZZ 45150",
+      "bbox": [
+        93,
+        814,
+        489,
+        838
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/02/1989",
+      "bbox": [
+        77,
+        932,
+        195,
+        949
+      ]
+    }
+  ],
+  "synthetic": true
+}

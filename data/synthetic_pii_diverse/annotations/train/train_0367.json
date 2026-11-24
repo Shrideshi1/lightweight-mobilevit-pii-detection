@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0367",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "804 Lake Street, Fairview, ZZ 33184",
+      "bbox": [
+        450,
+        215,
+        789,
+        233
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Carter",
+      "bbox": [
+        60,
+        391,
+        177,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-721232",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49561887",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.carter92@example.com",
+      "bbox": [
+        450,
+        565,
+        729,
+        584
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/23/1995",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

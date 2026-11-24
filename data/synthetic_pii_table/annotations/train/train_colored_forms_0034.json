@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0034",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/22/1988",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        60,
+        313,
+        166,
+        327
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@sample.org",
+      "bbox": [
+        59,
+        389,
+        264,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24360636",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-437592",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "217 Cedar Lane, Lakewood, ZZ 57512",
+      "bbox": [
+        60,
+        617,
+        346,
+        630
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

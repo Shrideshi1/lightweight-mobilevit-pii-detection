@@ -1,0 +1,130 @@
+{
+  "image_id": "train_account_statement_0014",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-335329",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2821",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "250 Willow Court, Fairview, ZZ 81476",
+      "bbox": [
+        260,
+        306,
+        541,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@demo.net",
+      "bbox": [
+        260,
+        354,
+        451,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        260,
+        402,
+        358,
+        416
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/03/1986",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42141613",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-260711",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "528 Maple Drive, Greenville, ZZ 99976",
+      "bbox": [
+        260,
+        687,
+        551,
+        701
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2328",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/12/1964",
+      "bbox": [
+        260,
+        783,
+        346,
+        795
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        260,
+        831,
+        355,
+        845
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0369",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0155",
+      "bbox": [
+        300,
+        182,
+        459,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "841 Maple Street, Oakridge, ZZ 15325",
+      "bbox": [
+        300,
+        281,
+        736,
+        306
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41340733",
+      "bbox": [
+        300,
+        382,
+        559,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-590368",
+      "bbox": [
+        300,
+        482,
+        488,
+        500
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan51@example.com",
+      "bbox": [
+        300,
+        581,
+        650,
+        606
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        300,
+        682,
+        457,
+        706
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/23/1993",
+      "bbox": [
+        300,
+        782,
+        428,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

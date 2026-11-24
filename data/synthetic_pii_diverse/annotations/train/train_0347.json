@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0347",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "174 Willow Street, Brookfield, ZZ 44419",
+      "bbox": [
+        89,
+        183,
+        389,
+        197
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44966867",
+      "bbox": [
+        70,
+        293,
+        237,
+        305
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        68,
+        419,
+        174,
+        431
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/16/2003",
+      "bbox": [
+        114,
+        544,
+        199,
+        556
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-156553",
+      "bbox": [
+        85,
+        671,
+        205,
+        683
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        85,
+        782,
+        189,
+        794
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.carter56@example.com",
+      "bbox": [
+        74,
+        908,
+        308,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

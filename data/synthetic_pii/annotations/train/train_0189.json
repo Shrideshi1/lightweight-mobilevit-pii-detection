@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0189",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        92,
+        317,
+        223,
+        331
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "390 Elm Street, Oakridge, ZZ 19381",
+      "bbox": [
+        92,
+        407,
+        429,
+        426
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/20/2001",
+      "bbox": [
+        92,
+        656,
+        197,
+        671
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        92,
+        745,
+        213,
+        764
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-388613",
+      "bbox": [
+        92,
+        835,
+        240,
+        849
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0061",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett32@example.com",
+      "bbox": [
+        60,
+        215,
+        356,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/1993",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "350 Maple Street, Oakridge, ZZ 17247",
+      "bbox": [
+        60,
+        389,
+        384,
+        407
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-531538",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10309227",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        60,
+        740,
+        194,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

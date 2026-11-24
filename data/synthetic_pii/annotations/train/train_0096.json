@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0096",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        81,
+        157,
+        233,
+        177
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-755146",
+      "bbox": [
+        81,
+        504,
+        261,
+        519
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0136",
+      "bbox": [
+        81,
+        589,
+        247,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14845383",
+      "bbox": [
+        81,
+        669,
+        316,
+        684
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1993",
+      "bbox": [
+        81,
+        752,
+        219,
+        769
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan81@example.com",
+      "bbox": [
+        81,
+        839,
+        426,
+        861
+      ]
+    }
+  ],
+  "synthetic": true
+}

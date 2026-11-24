@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0143",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-572805",
+      "bbox": [
+        72,
+        177,
+        227,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/04/1988",
+      "bbox": [
+        73,
+        301,
+        178,
+        316
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        73,
+        428,
+        212,
+        444
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        97,
+        558,
+        228,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26556355",
+      "bbox": [
+        115,
+        681,
+        328,
+        696
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett75@example.com",
+      "bbox": [
+        93,
+        816,
+        394,
+        837
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "507 Lake Street, Riverton, ZZ 22427",
+      "bbox": [
+        66,
+        935,
+        406,
+        955
+      ]
+    }
+  ],
+  "synthetic": true
+}

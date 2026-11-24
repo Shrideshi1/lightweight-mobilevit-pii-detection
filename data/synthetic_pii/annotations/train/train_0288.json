@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0288",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "531 Maple Street, Brookfield, ZZ 12377",
+      "bbox": [
+        76,
+        156,
+        348,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins14@example.com",
+      "bbox": [
+        76,
+        238,
+        280,
+        254
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        75,
+        324,
+        167,
+        337
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        76,
+        575,
+        173,
+        586
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28943493",
+      "bbox": [
+        76,
+        656,
+        226,
+        667
+      ]
+    }
+  ],
+  "synthetic": true
+}

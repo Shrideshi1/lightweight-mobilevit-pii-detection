@@ -1,0 +1,70 @@
+{
+  "image_id": "train_customer_contact_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "105 Cedar Lane, Riverton, ZZ 78372",
+      "bbox": [
+        260,
+        210,
+        535,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1692",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/21/1971",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        260,
+        354,
+        339,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-118197",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94084529",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

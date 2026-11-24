@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        259,
+        210,
+        353,
+        224
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.turner@demo.net",
+      "bbox": [
+        260,
+        258,
+        428,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "437 Cedar Lane, Brookfield, ZZ 70142",
+      "bbox": [
+        260,
+        306,
+        547,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-983033",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

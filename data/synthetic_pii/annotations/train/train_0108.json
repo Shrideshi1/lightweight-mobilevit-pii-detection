@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0108",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "298 Lake Street, Oakridge, ZZ 76413",
+      "bbox": [
+        66,
+        155,
+        351,
+        173
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        66,
+        235,
+        173,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-664152",
+      "bbox": [
+        66,
+        318,
+        194,
+        331
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker67@example.com",
+      "bbox": [
+        66,
+        486,
+        303,
+        503
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        66,
+        569,
+        171,
+        586
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-75231542",
+      "bbox": [
+        66,
+        651,
+        242,
+        664
+      ]
+    }
+  ],
+  "synthetic": true
+}

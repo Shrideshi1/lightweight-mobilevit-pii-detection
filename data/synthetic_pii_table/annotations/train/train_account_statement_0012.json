@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0012",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/28/1975",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-112825",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@sample.org",
+      "bbox": [
+        260,
+        306,
+        472,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-59585368",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        402,
+        367,
+        416
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

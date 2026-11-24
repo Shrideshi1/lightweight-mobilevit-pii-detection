@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0339",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "570 Cedar Street, Riverton, ZZ 99211",
+      "bbox": [
+        300,
+        179,
+        600,
+        194
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed18@example.com",
+      "bbox": [
+        300,
+        279,
+        529,
+        296
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80820747",
+      "bbox": [
+        300,
+        380,
+        477,
+        392
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        300,
+        479,
+        394,
+        496
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/1993",
+      "bbox": [
+        300,
+        579,
+        390,
+        592
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0195",
+      "bbox": [
+        300,
+        680,
+        412,
+        692
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-105077",
+      "bbox": [
+        300,
+        780,
+        427,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0042",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        300,
+        181,
+        419,
+        197
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-790541",
+      "bbox": [
+        300,
+        281,
+        461,
+        297
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11689500",
+      "bbox": [
+        300,
+        381,
+        521,
+        397
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        300,
+        481,
+        435,
+        497
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "681 Oak Street, Fairview, ZZ 53363",
+      "bbox": [
+        300,
+        580,
+        647,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/01/1982",
+      "bbox": [
+        300,
+        681,
+        409,
+        697
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter50@example.com",
+      "bbox": [
+        300,
+        780,
+        582,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0001",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-894088",
+      "bbox": [
+        69,
+        412,
+        202,
+        423
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes42@example.com",
+      "bbox": [
+        69,
+        493,
+        324,
+        510
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "616 Oak Street, Riverton, ZZ 33005",
+      "bbox": [
+        69,
+        665,
+        416,
+        681
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21061735",
+      "bbox": [
+        69,
+        752,
+        242,
+        763
+      ]
+    }
+  ],
+  "synthetic": true
+}

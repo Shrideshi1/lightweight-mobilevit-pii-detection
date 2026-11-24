@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0126",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "896 Lake Street, Brookfield, ZZ 18693",
+      "bbox": [
+        78,
+        410,
+        467,
+        429
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        78,
+        496,
+        204,
+        517
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-849871",
+      "bbox": [
+        78,
+        578,
+        233,
+        593
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        77,
+        669,
+        216,
+        684
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0026",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65635719",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins@demo.net",
+      "bbox": [
+        60,
+        313,
+        257,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "989 Maple Drive, Franklin, ZZ 53653",
+      "bbox": [
+        60,
+        389,
+        334,
+        403
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        59,
+        465,
+        171,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/10/2001",
+      "bbox": [
+        60,
+        541,
+        146,
+        553
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9022",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-668091",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/01/1982",
+      "bbox": [
+        60,
+        862,
+        146,
+        874
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@example.com",
+      "bbox": [
+        60,
+        938,
+        275,
+        952
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-587201",
+      "bbox": [
+        60,
+        1014,
+        174,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

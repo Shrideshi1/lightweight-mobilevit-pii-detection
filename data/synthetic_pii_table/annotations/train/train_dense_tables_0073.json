@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0073",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-3725",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-820727",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/14/1991",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "204 Maple Drive, Fairview, ZZ 78487",
+      "bbox": [
+        310,
+        339,
+        587,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61542750",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5846",
+      "bbox": [
+        310,
+        518,
+        416,
+        529
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        310,
+        561,
+        403,
+        575
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/14/1979",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27643187",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-283782",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "426 Pine Road, Fairview, ZZ 30759",
+      "bbox": [
+        310,
+        733,
+        571,
+        746
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@demo.net",
+      "bbox": [
+        310,
+        869,
+        491,
+        882
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        309,
+        912,
+        415,
+        926
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/19/1997",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-804607",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

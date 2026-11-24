@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-60109854",
+      "bbox": [
+        75,
+        156,
+        254,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster73@example.com",
+      "bbox": [
+        74,
+        237,
+        324,
+        255
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0185",
+      "bbox": [
+        75,
+        325,
+        183,
+        338
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Oak Street, Riverton, ZZ 48939",
+      "bbox": [
+        75,
+        406,
+        364,
+        423
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        75,
+        658,
+        190,
+        671
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1962",
+      "bbox": [
+        75,
+        747,
+        162,
+        760
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-946001",
+      "bbox": [
+        75,
+        922,
+        204,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

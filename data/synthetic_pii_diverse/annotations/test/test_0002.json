@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/17/1970",
+      "bbox": [
+        90,
+        180,
+        220,
+        199
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-291186",
+      "bbox": [
+        113,
+        298,
+        295,
+        316
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        84,
+        424,
+        245,
+        443
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "656 Maple Street, Brookfield, ZZ 24391",
+      "bbox": [
+        108,
+        541,
+        562,
+        565
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster30@example.com",
+      "bbox": [
+        83,
+        661,
+        438,
+        685
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        67,
+        791,
+        229,
+        809
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97050486",
+      "bbox": [
+        79,
+        912,
+        335,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

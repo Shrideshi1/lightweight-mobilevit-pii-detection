@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0043",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-78986675",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/01/1967",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Reed",
+      "bbox": [
+        310,
+        296,
+        389,
+        310
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3750",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.turner@example.com",
+      "bbox": [
+        310,
+        382,
+        513,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "659 Pine Road, Lakewood, ZZ 58350",
+      "bbox": [
+        310,
+        425,
+        585,
+        438
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-763876",
+      "bbox": [
+        310,
+        468,
+        424,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "479 Maple Drive, Greenville, ZZ 23639",
+      "bbox": [
+        310,
+        604,
+        601,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-70271666",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7390",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.hayes@sample.org",
+      "bbox": [
+        310,
+        733,
+        499,
+        747
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-520282",
+      "bbox": [
+        310,
+        776,
+        424,
+        787
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        310,
+        819,
+        422,
+        833
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/07/1974",
+      "bbox": [
+        310,
+        862,
+        396,
+        874
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-956890",
+      "bbox": [
+        310,
+        968,
+        424,
+        979
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6727",
+      "bbox": [
+        310,
+        1011,
+        416,
+        1022
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

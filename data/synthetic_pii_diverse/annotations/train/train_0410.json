@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0410",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "144 Birch Street, Fairview, ZZ 22525",
+      "bbox": [
+        103,
+        176,
+        428,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        73,
+        312,
+        198,
+        326
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        79,
+        435,
+        199,
+        449
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-260306",
+      "bbox": [
+        70,
+        542,
+        211,
+        556
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-36359991",
+      "bbox": [
+        92,
+        667,
+        289,
+        681
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/03/1974",
+      "bbox": [
+        71,
+        793,
+        171,
+        808
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster19@example.com",
+      "bbox": [
+        109,
+        916,
+        376,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

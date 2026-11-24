@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0305",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes55@example.com",
+      "bbox": [
+        76,
+        182,
+        306,
+        198
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96718912",
+      "bbox": [
+        93,
+        306,
+        260,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "429 Willow Street, Fairview, ZZ 16906",
+      "bbox": [
+        89,
+        425,
+        375,
+        439
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-231593",
+      "bbox": [
+        114,
+        546,
+        234,
+        558
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        103,
+        673,
+        205,
+        689
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        69,
+        791,
+        174,
+        803
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/23/1990",
+      "bbox": [
+        89,
+        910,
+        174,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

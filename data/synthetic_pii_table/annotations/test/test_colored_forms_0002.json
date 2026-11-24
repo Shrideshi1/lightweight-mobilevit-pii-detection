@@ -1,0 +1,50 @@
+{
+  "image_id": "test_colored_forms_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/03/1961",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-865049",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "486 Cedar Lane, Greenville, ZZ 95979",
+      "bbox": [
+        60,
+        389,
+        347,
+        402
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        60,
+        465,
+        227,
+        479
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

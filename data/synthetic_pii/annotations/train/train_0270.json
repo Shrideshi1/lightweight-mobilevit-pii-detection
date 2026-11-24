@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0270",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80545126",
+      "bbox": [
+        89,
+        155,
+        283,
+        168
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-877964",
+      "bbox": [
+        89,
+        331,
+        237,
+        344
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/22/1977",
+      "bbox": [
+        89,
+        418,
+        203,
+        432
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "786 Pine Street, Fairview, ZZ 87388",
+      "bbox": [
+        89,
+        589,
+        488,
+        606
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster64@example.com",
+      "bbox": [
+        89,
+        851,
+        386,
+        869
+      ]
+    }
+  ],
+  "synthetic": true
+}

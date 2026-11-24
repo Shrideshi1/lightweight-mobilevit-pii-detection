@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0273",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/12/1990",
+      "bbox": [
+        300,
+        179,
+        400,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "941 Cedar Street, Fairview, ZZ 38068",
+      "bbox": [
+        300,
+        279,
+        645,
+        297
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51030483",
+      "bbox": [
+        300,
+        380,
+        498,
+        394
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0113",
+      "bbox": [
+        300,
+        480,
+        423,
+        494
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Hayes",
+      "bbox": [
+        300,
+        579,
+        422,
+        598
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.hayes98@example.com",
+      "bbox": [
+        300,
+        679,
+        585,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-687920",
+      "bbox": [
+        300,
+        780,
+        441,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

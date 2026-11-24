@@ -1,0 +1,100 @@
+{
+  "image_id": "validation_colored_forms_0000",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-55352462",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "710 Maple Drive, Lakewood, ZZ 22676",
+      "bbox": [
+        60,
+        313,
+        350,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8236",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        59,
+        465,
+        162,
+        479
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-506802",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-17004004",
+      "bbox": [
+        60,
+        710,
+        181,
+        721
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/19/1996",
+      "bbox": [
+        60,
+        786,
+        146,
+        798
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "945 Cedar Lane, Lakewood, ZZ 61762",
+      "bbox": [
+        60,
+        862,
+        346,
+        875
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-841694",
+      "bbox": [
+        60,
+        938,
+        174,
+        949
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

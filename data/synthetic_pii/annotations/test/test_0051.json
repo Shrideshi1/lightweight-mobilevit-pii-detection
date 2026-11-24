@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0051",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-898417",
+      "bbox": [
+        60,
+        330,
+        193,
+        341
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        59,
+        410,
+        182,
+        426
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "419 Oak Street, Oakridge, ZZ 29196",
+      "bbox": [
+        60,
+        586,
+        407,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68747106",
+      "bbox": [
+        60,
+        676,
+        233,
+        687
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/07/1997",
+      "bbox": [
+        60,
+        754,
+        163,
+        766
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        60,
+        837,
+        182,
+        848
+      ]
+    }
+  ],
+  "synthetic": true
+}

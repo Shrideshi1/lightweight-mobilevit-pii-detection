@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0111",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/15/1974",
+      "bbox": [
+        300,
+        179,
+        390,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27565277",
+      "bbox": [
+        300,
+        280,
+        478,
+        292
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-738400",
+      "bbox": [
+        300,
+        380,
+        427,
+        392
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0155",
+      "bbox": [
+        300,
+        480,
+        412,
+        492
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Carter",
+      "bbox": [
+        300,
+        580,
+        411,
+        596
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.carter69@example.com",
+      "bbox": [
+        300,
+        679,
+        555,
+        696
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "108 Elm Street, Fairview, ZZ 77606",
+      "bbox": [
+        300,
+        779,
+        593,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

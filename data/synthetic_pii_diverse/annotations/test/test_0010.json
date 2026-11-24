@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0010",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-546562",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "404 Willow Street, Brookfield, ZZ 47068",
+      "bbox": [
+        450,
+        214,
+        785,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins88@example.com",
+      "bbox": [
+        60,
+        390,
+        331,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/11/1988",
+      "bbox": [
+        60,
+        565,
+        162,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67600861",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        60,
+        740,
+        176,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0012",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/16/1989",
+      "bbox": [
+        84,
+        154,
+        204,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        84,
+        247,
+        228,
+        260
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes91@example.com",
+      "bbox": [
+        84,
+        335,
+        396,
+        354
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37505201",
+      "bbox": [
+        84,
+        501,
+        288,
+        514
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        84,
+        590,
+        228,
+        609
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "268 Cedar Street, Oakridge, ZZ 72635",
+      "bbox": [
+        84,
+        767,
+        516,
+        786
+      ]
+    }
+  ],
+  "synthetic": true
+}

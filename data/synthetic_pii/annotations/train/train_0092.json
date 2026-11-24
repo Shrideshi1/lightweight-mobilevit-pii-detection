@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0092",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Brooks",
+      "bbox": [
+        80,
+        157,
+        212,
+        178
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        80,
+        325,
+        210,
+        340
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29242455",
+      "bbox": [
+        80,
+        413,
+        293,
+        428
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/24/1962",
+      "bbox": [
+        80,
+        502,
+        185,
+        517
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.brooks88@example.com",
+      "bbox": [
+        80,
+        589,
+        371,
+        610
+      ]
+    }
+  ],
+  "synthetic": true
+}

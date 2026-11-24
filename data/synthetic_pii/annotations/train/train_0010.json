@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0010",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83918964",
+      "bbox": [
+        63,
+        245,
+        259,
+        259
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "294 Cedar Street, Riverton, ZZ 27490",
+      "bbox": [
+        62,
+        331,
+        398,
+        349
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-313267",
+      "bbox": [
+        63,
+        411,
+        205,
+        425
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Carter",
+      "bbox": [
+        63,
+        754,
+        170,
+        773
+      ]
+    }
+  ],
+  "synthetic": true
+}

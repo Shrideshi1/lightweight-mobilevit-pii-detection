@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0335",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        88,
+        179,
+        184,
+        190
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        112,
+        305,
+        198,
+        321
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/11/1966",
+      "bbox": [
+        91,
+        431,
+        168,
+        442
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "893 Maple Street, Brookfield, ZZ 86254",
+      "bbox": [
+        93,
+        546,
+        369,
+        562
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71148544",
+      "bbox": [
+        87,
+        679,
+        244,
+        690
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-600744",
+      "bbox": [
+        83,
+        795,
+        198,
+        806
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker35@example.com",
+      "bbox": [
+        69,
+        908,
+        270,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

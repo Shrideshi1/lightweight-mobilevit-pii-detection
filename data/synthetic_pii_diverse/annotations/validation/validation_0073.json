@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0073",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-786973",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.rivera16@example.com",
+      "bbox": [
+        450,
+        215,
+        731,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "243 Elm Street, Fairview, ZZ 26174",
+      "bbox": [
+        60,
+        390,
+        389,
+        408
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Rivera",
+      "bbox": [
+        450,
+        390,
+        576,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-22513608",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/04/2001",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

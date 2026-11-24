@@ -1,0 +1,97 @@
+{
+  "verified_at_utc": "2026-11-24T04:24:19.014755+00:00",
+  "independent_of_original_workspace": true,
+  "verified_artifacts": 2956,
+  "verified_artifact_bytes": 83413638,
+  "verified_categories": {
+    "datasets": 2883,
+    "application": 9,
+    "evaluation_results": 64
+  },
+  "checksum_errors": [],
+  "missing_files": [],
+  "unexpected_files": [],
+  "total_documents": 1440,
+  "total_pii_regions": 10595,
+  "dataset_summary": [
+    {
+      "dataset": "Original",
+      "split": "train",
+      "documents": 300,
+      "pii_regions": 1650,
+      "passed": true
+    },
+    {
+      "dataset": "Original",
+      "split": "validation",
+      "documents": 60,
+      "pii_regions": 325,
+      "passed": true
+    },
+    {
+      "dataset": "Original",
+      "split": "test",
+      "documents": 60,
+      "pii_regions": 341,
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "train",
+      "documents": 450,
+      "pii_regions": 3150,
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "validation",
+      "documents": 75,
+      "pii_regions": 525,
+      "passed": true
+    },
+    {
+      "dataset": "Diverse",
+      "split": "test",
+      "documents": 75,
+      "pii_regions": 525,
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "train",
+      "documents": 300,
+      "pii_regions": 2918,
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "validation",
+      "documents": 60,
+      "pii_regions": 572,
+      "passed": true
+    },
+    {
+      "dataset": "Table",
+      "split": "test",
+      "documents": 60,
+      "pii_regions": 589,
+      "passed": true
+    }
+  ],
+  "dataset_errors": [],
+  "cross_split_exact_duplicates": 0,
+  "model_sha256": "02adbf42aa31f08bb6df1987cd05b30988abf982fd33062580ff3fde91d27ded",
+  "model_integrity_verified": true,
+  "syntax_errors": [],
+  "application_portability_findings": [],
+  "historical_metadata_path_findings": [
+    "results/mobilevit/final_test_metrics.json",
+    "results/mobilevit/mobilevit_final_report.md",
+    "results/ocr_ner/configuration/ocr_model_config.json",
+    "results/robustness/test_document_manifest.csv"
+  ],
+  "unwanted_files": [],
+  "artifact_integrity_passed": true,
+  "fresh_environment_execution_verified": false,
+  "execution_seconds": 47.22602629500011
+}

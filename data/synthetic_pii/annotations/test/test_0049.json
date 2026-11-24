@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0049",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "257 Elm Street, Oakridge, ZZ 92254",
+      "bbox": [
+        56,
+        156,
+        362,
+        174
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        56,
+        325,
+        176,
+        338
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.morgan57@example.com",
+      "bbox": [
+        57,
+        407,
+        329,
+        425
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-61029276",
+      "bbox": [
+        57,
+        487,
+        244,
+        500
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/10/1982",
+      "bbox": [
+        57,
+        745,
+        153,
+        759
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Morgan",
+      "bbox": [
+        57,
+        913,
+        179,
+        931
+      ]
+    }
+  ],
+  "synthetic": true
+}

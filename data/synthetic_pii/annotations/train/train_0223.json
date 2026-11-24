@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0223",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-608745",
+      "bbox": [
+        58,
+        157,
+        193,
+        170
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett96@example.com",
+      "bbox": [
+        58,
+        332,
+        325,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        57,
+        502,
+        178,
+        519
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29698563",
+      "bbox": [
+        58,
+        677,
+        245,
+        690
+      ]
+    }
+  ],
+  "synthetic": true
+}

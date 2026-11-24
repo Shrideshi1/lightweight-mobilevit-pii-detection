@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0062",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        66,
+        185,
+        177,
+        200
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/28/1964",
+      "bbox": [
+        96,
+        304,
+        174,
+        315
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett45@example.com",
+      "bbox": [
+        70,
+        428,
+        300,
+        444
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "719 Maple Street, Oakridge, ZZ 21578",
+      "bbox": [
+        81,
+        544,
+        346,
+        560
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        93,
+        667,
+        190,
+        678
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53289432",
+      "bbox": [
+        65,
+        790,
+        222,
+        801
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-505346",
+      "bbox": [
+        84,
+        912,
+        198,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

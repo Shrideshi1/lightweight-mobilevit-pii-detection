@@ -1,0 +1,50 @@
+{
+  "image_id": "train_customer_contact_0005",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-344158",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        258,
+        367,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/16/1972",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "504 Maple Drive, Fairview, ZZ 88708",
+      "bbox": [
+        260,
+        354,
+        537,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

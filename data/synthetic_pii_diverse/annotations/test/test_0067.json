@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0067",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62095938",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "255 Cedar Street, Brookfield, ZZ 29798",
+      "bbox": [
+        450,
+        214,
+        782,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-901361",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        450,
+        391,
+        587,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/18/1971",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster92@example.com",
+      "bbox": [
+        60,
+        740,
+        359,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

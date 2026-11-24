@@ -1,0 +1,90 @@
+{
+  "image_id": "train_customer_contact_0037",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "139 Willow Court, Riverton, ZZ 50202",
+      "bbox": [
+        260,
+        210,
+        543,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Mitchell",
+      "bbox": [
+        260,
+        258,
+        391,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1722",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        259,
+        354,
+        453,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-559838",
+      "bbox": [
+        260,
+        495,
+        374,
+        506
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        260,
+        543,
+        381,
+        554
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84023913",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "168 Birch Street, Fairview, ZZ 54476",
+      "bbox": [
+        260,
+        639,
+        535,
+        652
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

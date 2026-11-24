@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0206",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett98@example.com",
+      "bbox": [
+        64,
+        242,
+        360,
+        263
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-84652802",
+      "bbox": [
+        64,
+        333,
+        280,
+        348
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "914 Lake Street, Brookfield, ZZ 59140",
+      "bbox": [
+        64,
+        412,
+        437,
+        431
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-497391",
+      "bbox": [
+        64,
+        585,
+        219,
+        600
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        63,
+        667,
+        199,
+        682
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        64,
+        755,
+        196,
+        776
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/07/2005",
+      "bbox": [
+        64,
+        836,
+        175,
+        852
+      ]
+    }
+  ],
+  "synthetic": true
+}

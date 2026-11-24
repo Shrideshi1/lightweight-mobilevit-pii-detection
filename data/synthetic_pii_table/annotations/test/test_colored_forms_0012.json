@@ -1,0 +1,110 @@
+{
+  "image_id": "test_colored_forms_0012",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "147 Willow Court, Greenville, ZZ 63547",
+      "bbox": [
+        60,
+        237,
+        356,
+        250
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@example.com",
+      "bbox": [
+        60,
+        313,
+        257,
+        327
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-907129",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50966473",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Parker",
+      "bbox": [
+        59,
+        541,
+        155,
+        555
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/23/1980",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/20/1984",
+      "bbox": [
+        60,
+        786,
+        146,
+        798
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9116",
+      "bbox": [
+        60,
+        862,
+        166,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes@demo.net",
+      "bbox": [
+        59,
+        938,
+        244,
+        952
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        60,
+        1014,
+        163,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

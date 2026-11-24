@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0110",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-520905",
+      "bbox": [
+        67,
+        177,
+        181,
+        188
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.rivera89@example.com",
+      "bbox": [
+        95,
+        303,
+        314,
+        319
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "235 Maple Street, Riverton, ZZ 16308",
+      "bbox": [
+        89,
+        435,
+        350,
+        451
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-20212632",
+      "bbox": [
+        107,
+        559,
+        264,
+        570
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/19/1970",
+      "bbox": [
+        79,
+        688,
+        156,
+        699
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        75,
+        812,
+        171,
+        823
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        83,
+        940,
+        187,
+        956
+      ]
+    }
+  ],
+  "synthetic": true
+}

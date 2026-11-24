@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0013",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "235 Willow Street, Riverton, ZZ 49878",
+      "bbox": [
+        69,
+        157,
+        431,
+        177
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        69,
+        326,
+        198,
+        341
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70708949",
+      "bbox": [
+        69,
+        410,
+        282,
+        425
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        69,
+        490,
+        207,
+        511
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-233447",
+      "bbox": [
+        69,
+        573,
+        224,
+        588
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan73@example.com",
+      "bbox": [
+        69,
+        738,
+        364,
+        759
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/17/1964",
+      "bbox": [
+        69,
+        828,
+        174,
+        843
+      ]
+    }
+  ],
+  "synthetic": true
+}

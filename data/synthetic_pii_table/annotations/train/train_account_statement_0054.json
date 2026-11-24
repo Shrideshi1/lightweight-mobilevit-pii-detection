@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0054",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/10/2002",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-63843338",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        260,
+        306,
+        357,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "159 Cedar Lane, Greenville, ZZ 82981",
+      "bbox": [
+        260,
+        354,
+        547,
+        367
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-323175",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

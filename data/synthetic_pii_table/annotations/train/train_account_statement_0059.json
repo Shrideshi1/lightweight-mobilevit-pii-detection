@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-704849",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        260,
+        258,
+        371,
+        272
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "619 Pine Road, Greenville, ZZ 45908",
+      "bbox": [
+        260,
+        306,
+        536,
+        319
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6760",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/11/1962",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80132248",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        561,
+        351,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "911 Willow Court, Franklin, ZZ 89768",
+      "bbox": [
+        260,
+        609,
+        539,
+        622
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-36801045",
+      "bbox": [
+        260,
+        657,
+        381,
+        668
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1983",
+      "bbox": [
+        260,
+        705,
+        346,
+        717
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3995",
+      "bbox": [
+        260,
+        753,
+        366,
+        764
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

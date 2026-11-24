@@ -1,0 +1,90 @@
+{
+  "image_id": "train_dense_tables_0058",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-64429322",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-306646",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/11/1998",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-51674559",
+      "bbox": [
+        310,
+        475,
+        431,
+        486
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Turner",
+      "bbox": [
+        310,
+        518,
+        395,
+        529
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "957 Cedar Lane, Brookfield, ZZ 99748",
+      "bbox": [
+        310,
+        561,
+        597,
+        574
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9748",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

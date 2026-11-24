@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0123",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/21/1975",
+      "bbox": [
+        300,
+        181,
+        440,
+        202
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "140 Cedar Street, Oakridge, ZZ 18514",
+      "bbox": [
+        300,
+        281,
+        794,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15464273",
+      "bbox": [
+        300,
+        382,
+        577,
+        401
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster15@example.com",
+      "bbox": [
+        300,
+        481,
+        698,
+        507
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-416422",
+      "bbox": [
+        300,
+        582,
+        498,
+        601
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        300,
+        682,
+        474,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        300,
+        781,
+        474,
+        806
+      ]
+    }
+  ],
+  "synthetic": true
+}

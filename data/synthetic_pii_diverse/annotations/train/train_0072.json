@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0072",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53601545",
+      "bbox": [
+        300,
+        182,
+        577,
+        201
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker17@example.com",
+      "bbox": [
+        300,
+        281,
+        705,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "929 Maple Street, Fairview, ZZ 93515",
+      "bbox": [
+        300,
+        381,
+        783,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-887059",
+      "bbox": [
+        300,
+        482,
+        498,
+        501
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        300,
+        581,
+        478,
+        607
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        300,
+        682,
+        475,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/02/1997",
+      "bbox": [
+        300,
+        781,
+        440,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

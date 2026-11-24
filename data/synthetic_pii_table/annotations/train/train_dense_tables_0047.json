@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.collins@example.com",
+      "bbox": [
+        310,
+        210,
+        520,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        310,
+        253,
+        391,
+        264
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4779",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-536825",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-97676540",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        310,
+        518,
+        422,
+        532
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/21/1998",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "16 Maple Drive, Riverton, ZZ 20991",
+      "bbox": [
+        310,
+        604,
+        579,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-57584434",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan@demo.net",
+      "bbox": [
+        309,
+        690,
+        507,
+        704
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1533",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/13/1998",
+      "bbox": [
+        310,
+        869,
+        396,
+        881
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Reed",
+      "bbox": [
+        310,
+        912,
+        421,
+        923
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-903572",
+      "bbox": [
+        310,
+        955,
+        424,
+        966
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "997 Birch Street, Riverton, ZZ 15410",
+      "bbox": [
+        310,
+        998,
+        587,
+        1011
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

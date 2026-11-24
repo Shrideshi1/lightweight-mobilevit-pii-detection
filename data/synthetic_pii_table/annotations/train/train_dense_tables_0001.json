@@ -1,0 +1,100 @@
+{
+  "image_id": "train_dense_tables_0001",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "888 Birch Street, Franklin, ZZ 75279",
+      "bbox": [
+        310,
+        210,
+        583,
+        223
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42928587",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-759389",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/2001",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-914224",
+      "bbox": [
+        310,
+        475,
+        424,
+        486
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "49 Pine Road, Riverton, ZZ 75056",
+      "bbox": [
+        310,
+        518,
+        563,
+        531
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24772753",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/05/1984",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        309,
+        647,
+        415,
+        661
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

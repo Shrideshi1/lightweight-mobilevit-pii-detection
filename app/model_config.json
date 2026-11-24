@@ -1,0 +1,61 @@
+{
+  "model_name": "MobileViT PII Detector",
+  "backbone": "apple/mobilevit-xx-small",
+  "selected_epoch": 4,
+  "source_checkpoint": "/content/drive/MyDrive/light_vit_document_privacy/outputs/experiments/mobilevit_table_layout_finetuning/combined_layout_finetuning/epoch_04.pth",
+  "total_parameters": 1112124,
+  "input_size": 512,
+  "grid_size": 64,
+  "pii_classes": [
+    "PERSON",
+    "EMAIL",
+    "PHONE",
+    "ADDRESS",
+    "DOB",
+    "ID_NUMBER",
+    "ACCOUNT_NUMBER"
+  ],
+  "channel_order": "BGR",
+  "box_representation": "grid_relative_xywh",
+  "nms_iou_threshold": 0.5,
+  "matching_iou_threshold": 0.5,
+  "training_documents": 1050,
+  "validation_documents": 195,
+  "primary_configuration": {
+    "selection_criterion": "Maximum validation micro F1",
+    "confidence_threshold": 0.8,
+    "validation_metrics": {
+      "Epoch": 4.0,
+      "Threshold": 0.8,
+      "Original F1": 0.7829560586,
+      "Diverse F1": 0.9069124424,
+      "Table F1": 0.7569786535,
+      "Precision": 0.7640931373,
+      "Recall": 0.8769338959,
+      "Micro F1": 0.8166339227,
+      "F2": 0.8517759563,
+      "TP": 1247.0,
+      "FP": 385.0,
+      "FN": 175.0
+    }
+  },
+  "privacy_configuration": {
+    "selection_criterion": "Maximum validation F2",
+    "confidence_threshold": 0.75,
+    "validation_metrics": {
+      "Epoch": 4.0,
+      "Threshold": 0.75,
+      "Original F1": 0.7592137592,
+      "Diverse F1": 0.8906525573,
+      "Table F1": 0.7437641723,
+      "Precision": 0.7063277447,
+      "Recall": 0.9184247539,
+      "Micro F1": 0.7985325589,
+      "F2": 0.8663924638,
+      "TP": 1306.0,
+      "FP": 543.0,
+      "FN": 116.0
+    }
+  },
+  "test_evaluation_completed": false
+}

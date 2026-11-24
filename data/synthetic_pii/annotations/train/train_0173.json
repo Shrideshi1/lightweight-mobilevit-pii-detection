@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0173",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        67,
+        243,
+        181,
+        260
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster10@example.com",
+      "bbox": [
+        67,
+        325,
+        321,
+        343
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        67,
+        502,
+        180,
+        515
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79214033",
+      "bbox": [
+        67,
+        592,
+        255,
+        605
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/24/1973",
+      "bbox": [
+        67,
+        852,
+        158,
+        865
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-287331",
+      "bbox": [
+        67,
+        940,
+        203,
+        954
+      ]
+    }
+  ],
+  "synthetic": true
+}

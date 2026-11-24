@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0113",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "659 Lake Street, Fairview, ZZ 48794",
+      "bbox": [
+        73,
+        324,
+        430,
+        340
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/28/1983",
+      "bbox": [
+        73,
+        403,
+        175,
+        415
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter14@example.com",
+      "bbox": [
+        73,
+        650,
+        349,
+        667
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        73,
+        738,
+        195,
+        749
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26896508",
+      "bbox": [
+        73,
+        828,
+        246,
+        839
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-895279",
+      "bbox": [
+        73,
+        907,
+        206,
+        918
+      ]
+    }
+  ],
+  "synthetic": true
+}

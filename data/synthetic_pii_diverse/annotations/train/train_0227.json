@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0227",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        100,
+        182,
+        213,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Rivera",
+      "bbox": [
+        80,
+        305,
+        190,
+        323
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-298351",
+      "bbox": [
+        66,
+        415,
+        200,
+        428
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "773 Lake Street, Fairview, ZZ 96629",
+      "bbox": [
+        100,
+        534,
+        396,
+        551
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera20@example.com",
+      "bbox": [
+        114,
+        658,
+        357,
+        676
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74356602",
+      "bbox": [
+        80,
+        787,
+        265,
+        800
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/1979",
+      "bbox": [
+        73,
+        918,
+        164,
+        931
+      ]
+    }
+  ],
+  "synthetic": true
+}

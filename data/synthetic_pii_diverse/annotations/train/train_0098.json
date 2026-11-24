@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0098",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        112,
+        176,
+        242,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0198",
+      "bbox": [
+        90,
+        307,
+        215,
+        321
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "226 Lake Street, Oakridge, ZZ 66736",
+      "bbox": [
+        107,
+        416,
+        437,
+        435
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26315939",
+      "bbox": [
+        75,
+        538,
+        272,
+        552
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster63@example.com",
+      "bbox": [
+        81,
+        653,
+        366,
+        672
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-369539",
+      "bbox": [
+        92,
+        774,
+        233,
+        788
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1988",
+      "bbox": [
+        115,
+        900,
+        214,
+        915
+      ]
+    }
+  ],
+  "synthetic": true
+}

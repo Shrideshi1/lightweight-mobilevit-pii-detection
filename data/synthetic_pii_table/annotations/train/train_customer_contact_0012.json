@@ -1,0 +1,80 @@
+{
+  "image_id": "train_customer_contact_0012",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88233066",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-371644",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/03/1976",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.turner@example.com",
+      "bbox": [
+        260,
+        354,
+        463,
+        368
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6860",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        260,
+        450,
+        344,
+        464
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "428 Maple Drive, Fairview, ZZ 35788",
+      "bbox": [
+        260,
+        498,
+        537,
+        512
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

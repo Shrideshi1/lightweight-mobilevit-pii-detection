@@ -1,0 +1,130 @@
+{
+  "image_id": "validation_account_statement_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "67 Birch Street, Greenville, ZZ 39968",
+      "bbox": [
+        260,
+        210,
+        540,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7989",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/05/1971",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-412376",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett@demo.net",
+      "bbox": [
+        260,
+        402,
+        446,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Reed",
+      "bbox": [
+        259,
+        450,
+        344,
+        464
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-17154398",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/05/1989",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85128096",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "958 Birch Street, Brookfield, ZZ 21304",
+      "bbox": [
+        260,
+        735,
+        549,
+        748
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        783,
+        367,
+        797
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@demo.net",
+      "bbox": [
+        260,
+        831,
+        426,
+        845
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0438",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes89@example.com",
+      "bbox": [
+        300,
+        179,
+        588,
+        198
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "566 Birch Street, Fairview, ZZ 45270",
+      "bbox": [
+        300,
+        279,
+        640,
+        297
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        300,
+        379,
+        425,
+        398
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49319485",
+      "bbox": [
+        300,
+        480,
+        498,
+        494
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0181",
+      "bbox": [
+        300,
+        580,
+        425,
+        594
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-708087",
+      "bbox": [
+        300,
+        680,
+        441,
+        694
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/13/1968",
+      "bbox": [
+        300,
+        779,
+        400,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

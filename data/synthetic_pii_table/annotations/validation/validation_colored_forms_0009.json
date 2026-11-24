@@ -1,0 +1,100 @@
+{
+  "image_id": "validation_colored_forms_0009",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9781",
+      "bbox": [
+        60,
+        237,
+        166,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-129178",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.collins@sample.org",
+      "bbox": [
+        59,
+        389,
+        252,
+        403
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "841 Oak Avenue, Brookfield, ZZ 75833",
+      "bbox": [
+        60,
+        465,
+        351,
+        478
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6752",
+      "bbox": [
+        60,
+        634,
+        166,
+        645
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68525671",
+      "bbox": [
+        60,
+        710,
+        181,
+        721
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "55 Maple Drive, Fairview, ZZ 40704",
+      "bbox": [
+        60,
+        786,
+        327,
+        800
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        60,
+        862,
+        166,
+        876
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/04/1992",
+      "bbox": [
+        60,
+        938,
+        146,
+        950
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

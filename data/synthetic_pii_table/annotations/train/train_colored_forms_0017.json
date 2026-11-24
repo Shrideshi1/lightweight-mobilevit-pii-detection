@@ -1,0 +1,90 @@
+{
+  "image_id": "train_colored_forms_0017",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@example.com",
+      "bbox": [
+        59,
+        237,
+        269,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-988418",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/01/1981",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        60,
+        465,
+        155,
+        479
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@sample.org",
+      "bbox": [
+        60,
+        604,
+        238,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24969781",
+      "bbox": [
+        60,
+        680,
+        181,
+        691
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "222 Willow Court, Greenville, ZZ 56274",
+      "bbox": [
+        60,
+        756,
+        356,
+        769
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/20/1986",
+      "bbox": [
+        60,
+        832,
+        146,
+        844
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

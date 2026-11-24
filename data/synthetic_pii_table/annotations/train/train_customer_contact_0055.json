@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0055",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-758150",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "225 Maple Drive, Lakewood, ZZ 38963",
+      "bbox": [
+        260,
+        258,
+        550,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5007",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@demo.net",
+      "bbox": [
+        260,
+        354,
+        462,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Brooks",
+      "bbox": [
+        259,
+        402,
+        358,
+        416
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "303 Cedar Lane, Greenville, ZZ 45363",
+      "bbox": [
+        260,
+        543,
+        547,
+        556
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-495962",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/22/1993",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.collins@demo.net",
+      "bbox": [
+        259,
+        687,
+        440,
+        701
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6042",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        260,
+        783,
+        355,
+        794
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-48035726",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-373338",
+      "bbox": [
+        260,
+        972,
+        374,
+        983
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0004",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-12511481",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5781",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "938 Pine Road, Riverton, ZZ 12143",
+      "bbox": [
+        310,
+        296,
+        573,
+        309
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/03/2004",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins@example.com",
+      "bbox": [
+        310,
+        475,
+        520,
+        489
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        310,
+        518,
+        421,
+        532
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-73516994",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-911186",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9412",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/10/1981",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

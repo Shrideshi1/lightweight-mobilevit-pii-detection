@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0065",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/12/1971",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        260,
+        258,
+        355,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.mitchell@example.com",
+      "bbox": [
+        259,
+        306,
+        489,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1256",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-42747256",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "466 Willow Court, Fairview, ZZ 52124",
+      "bbox": [
+        260,
+        450,
+        541,
+        463
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "524 Birch Street, Fairview, ZZ 78987",
+      "bbox": [
+        260,
+        561,
+        535,
+        574
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24426565",
+      "bbox": [
+        260,
+        609,
+        381,
+        620
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Mitchell",
+      "bbox": [
+        260,
+        657,
+        369,
+        671
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-611747",
+      "bbox": [
+        260,
+        705,
+        374,
+        716
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes@example.com",
+      "bbox": [
+        260,
+        753,
+        484,
+        767
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

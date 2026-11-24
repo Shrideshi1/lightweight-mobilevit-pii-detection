@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0106",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "771 Elm Street, Riverton, ZZ 70107",
+      "bbox": [
+        60,
+        215,
+        390,
+        233
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14174422",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-512585",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        450,
+        390,
+        575,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/03/2005",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins84@example.com",
+      "bbox": [
+        60,
+        740,
+        344,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

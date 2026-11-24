@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0058",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37292199",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.foster87@example.com",
+      "bbox": [
+        60,
+        390,
+        338,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "749 Birch Street, Riverton, ZZ 13691",
+      "bbox": [
+        450,
+        389,
+        776,
+        407
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Foster",
+      "bbox": [
+        60,
+        565,
+        181,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-482558",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/26/1966",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

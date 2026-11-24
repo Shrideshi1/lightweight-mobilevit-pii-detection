@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0346",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "158 Lake Street, Oakridge, ZZ 84707",
+      "bbox": [
+        60,
+        214,
+        390,
+        233
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37372524",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0152",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-891353",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Carter",
+      "bbox": [
+        60,
+        565,
+        183,
+        584
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/01/1987",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.carter47@example.com",
+      "bbox": [
+        60,
+        740,
+        343,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

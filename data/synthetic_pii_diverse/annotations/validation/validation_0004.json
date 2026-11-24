@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0004",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Parker",
+      "bbox": [
+        60,
+        215,
+        177,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker43@example.com",
+      "bbox": [
+        450,
+        215,
+        729,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/13/1987",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "740 Cedar Street, Riverton, ZZ 96894",
+      "bbox": [
+        450,
+        389,
+        785,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-710614",
+      "bbox": [
+        60,
+        566,
+        209,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30816479",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

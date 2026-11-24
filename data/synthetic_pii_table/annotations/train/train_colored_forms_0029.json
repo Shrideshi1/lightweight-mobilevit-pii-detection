@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0029",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "570 Pine Road, Fairview, ZZ 92779",
+      "bbox": [
+        60,
+        237,
+        321,
+        250
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-11256843",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5197",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/2001",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        60,
+        541,
+        145,
+        552
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-358196",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "743 Pine Road, Fairview, ZZ 69111",
+      "bbox": [
+        60,
+        786,
+        321,
+        799
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71129037",
+      "bbox": [
+        60,
+        862,
+        181,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker@sample.org",
+      "bbox": [
+        60,
+        938,
+        270,
+        952
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        1014,
+        164,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

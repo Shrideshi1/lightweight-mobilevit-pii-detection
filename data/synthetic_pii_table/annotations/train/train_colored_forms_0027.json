@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0027",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "992 Pine Road, Lakewood, ZZ 31370",
+      "bbox": [
+        60,
+        237,
+        335,
+        250
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes@sample.org",
+      "bbox": [
+        59,
+        313,
+        256,
+        327
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        60,
+        389,
+        179,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37233545",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "683 Pine Road, Greenville, ZZ 49817",
+      "bbox": [
+        60,
+        604,
+        336,
+        617
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69070987",
+      "bbox": [
+        60,
+        680,
+        181,
+        691
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/03/1973",
+      "bbox": [
+        60,
+        756,
+        146,
+        768
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@sample.org",
+      "bbox": [
+        60,
+        832,
+        287,
+        846
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5692",
+      "bbox": [
+        60,
+        908,
+        166,
+        919
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Morgan",
+      "bbox": [
+        60,
+        984,
+        189,
+        998
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

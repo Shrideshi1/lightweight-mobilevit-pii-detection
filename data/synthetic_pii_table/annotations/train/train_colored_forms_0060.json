@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33513931",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/17/2000",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-937023",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        60,
+        465,
+        155,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-67206125",
+      "bbox": [
+        60,
+        634,
+        181,
+        645
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Brooks",
+      "bbox": [
+        60,
+        710,
+        148,
+        721
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/02/1988",
+      "bbox": [
+        60,
+        786,
+        146,
+        798
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "679 Pine Road, Greenville, ZZ 24776",
+      "bbox": [
+        60,
+        862,
+        336,
+        875
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@demo.net",
+      "bbox": [
+        60,
+        938,
+        227,
+        952
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4413",
+      "bbox": [
+        60,
+        1014,
+        166,
+        1025
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

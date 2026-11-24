@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0033",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        260,
+        210,
+        355,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "118 Oak Avenue, Fairview, ZZ 82868",
+      "bbox": [
+        260,
+        258,
+        537,
+        271
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7706",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-78338448",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/13/1995",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-403633",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed@sample.org",
+      "bbox": [
+        260,
+        498,
+        428,
+        512
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins@sample.org",
+      "bbox": [
+        260,
+        639,
+        453,
+        653
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        260,
+        687,
+        360,
+        701
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-674658",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28846109",
+      "bbox": [
+        260,
+        783,
+        381,
+        794
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "963 Maple Drive, Riverton, ZZ 78975",
+      "bbox": [
+        260,
+        924,
+        539,
+        938
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-386393",
+      "bbox": [
+        260,
+        972,
+        374,
+        983
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

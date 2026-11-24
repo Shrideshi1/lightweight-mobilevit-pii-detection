@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0036",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/12/1988",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "326 Maple Drive, Fairview, ZZ 66711",
+      "bbox": [
+        60,
+        313,
+        337,
+        327
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        60,
+        389,
+        150,
+        403
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-21569561",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-405457",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

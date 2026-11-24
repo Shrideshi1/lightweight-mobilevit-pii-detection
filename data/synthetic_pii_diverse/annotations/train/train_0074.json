@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0074",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        82,
+        178,
+        228,
+        201
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan98@example.com",
+      "bbox": [
+        66,
+        300,
+        391,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11835495",
+      "bbox": [
+        73,
+        421,
+        312,
+        438
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "879 Lake Street, Oakridge, ZZ 39536",
+      "bbox": [
+        110,
+        537,
+        501,
+        561
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-672871",
+      "bbox": [
+        76,
+        653,
+        251,
+        670
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        90,
+        770,
+        237,
+        787
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1988",
+      "bbox": [
+        112,
+        888,
+        230,
+        905
+      ]
+    }
+  ],
+  "synthetic": true
+}

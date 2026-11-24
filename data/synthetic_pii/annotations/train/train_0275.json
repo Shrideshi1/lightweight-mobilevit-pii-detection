@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0275",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28966838",
+      "bbox": [
+        55,
+        156,
+        228,
+        167
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0120",
+      "bbox": [
+        55,
+        235,
+        177,
+        246
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1961",
+      "bbox": [
+        55,
+        322,
+        157,
+        334
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "860 Birch Street, Fairview, ZZ 56925",
+      "bbox": [
+        55,
+        411,
+        422,
+        426
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker86@example.com",
+      "bbox": [
+        55,
+        582,
+        330,
+        599
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        55,
+        759,
+        188,
+        776
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-450098",
+      "bbox": [
+        55,
+        851,
+        188,
+        862
+      ]
+    }
+  ],
+  "synthetic": true
+}

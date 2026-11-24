@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-935793",
+      "bbox": [
+        72,
+        157,
+        227,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/02/2005",
+      "bbox": [
+        72,
+        239,
+        183,
+        255
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan92@example.com",
+      "bbox": [
+        72,
+        320,
+        404,
+        341
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-71988110",
+      "bbox": [
+        72,
+        485,
+        289,
+        500
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        72,
+        570,
+        221,
+        591
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "949 Maple Street, Brookfield, ZZ 32023",
+      "bbox": [
+        72,
+        732,
+        473,
+        753
+      ]
+    }
+  ],
+  "synthetic": true
+}

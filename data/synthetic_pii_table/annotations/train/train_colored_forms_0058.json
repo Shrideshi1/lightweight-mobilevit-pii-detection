@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0058",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@sample.org",
+      "bbox": [
+        60,
+        237,
+        251,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6255",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673452",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "118 Maple Drive, Fairview, ZZ 44544",
+      "bbox": [
+        60,
+        465,
+        337,
+        479
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        59,
+        541,
+        153,
+        555
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/12/1964",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "266 Birch Street, Brookfield, ZZ 49984",
+      "bbox": [
+        60,
+        756,
+        349,
+        769
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5560",
+      "bbox": [
+        60,
+        832,
+        166,
+        843
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27148241",
+      "bbox": [
+        60,
+        908,
+        181,
+        919
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.collins@example.com",
+      "bbox": [
+        59,
+        984,
+        270,
+        998
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

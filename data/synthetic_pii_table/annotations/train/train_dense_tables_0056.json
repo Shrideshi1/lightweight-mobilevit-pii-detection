@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-8059",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/16/2001",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@demo.net",
+      "bbox": [
+        310,
+        296,
+        483,
+        309
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-113619",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        309,
+        382,
+        411,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84482860",
+      "bbox": [
+        310,
+        425,
+        431,
+        436
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9864",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "93 Willow Court, Lakewood, ZZ 11332",
+      "bbox": [
+        310,
+        604,
+        595,
+        617
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.brooks@demo.net",
+      "bbox": [
+        309,
+        647,
+        499,
+        661
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        309,
+        690,
+        403,
+        704
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-364213",
+      "bbox": [
+        310,
+        733,
+        424,
+        744
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        310,
+        869,
+        418,
+        883
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/09/1983",
+      "bbox": [
+        310,
+        912,
+        396,
+        924
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "594 Birch Street, Lakewood, ZZ 61326",
+      "bbox": [
+        310,
+        955,
+        599,
+        968
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23339128",
+      "bbox": [
+        310,
+        998,
+        431,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

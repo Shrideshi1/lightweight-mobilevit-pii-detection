@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0032",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett41@example.com",
+      "bbox": [
+        93,
+        156,
+        414,
+        177
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "623 Pine Street, Fairview, ZZ 98192",
+      "bbox": [
+        93,
+        246,
+        457,
+        265
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-12364076",
+      "bbox": [
+        93,
+        335,
+        311,
+        350
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-249405",
+      "bbox": [
+        93,
+        419,
+        249,
+        434
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        93,
+        591,
+        236,
+        606
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/04/1971",
+      "bbox": [
+        93,
+        757,
+        203,
+        773
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        92,
+        841,
+        231,
+        856
+      ]
+    }
+  ],
+  "synthetic": true
+}

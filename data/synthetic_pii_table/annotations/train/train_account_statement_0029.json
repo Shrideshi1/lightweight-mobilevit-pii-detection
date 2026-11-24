@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0029",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-912842",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5954",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "488 Pine Road, Riverton, ZZ 10687",
+      "bbox": [
+        260,
+        306,
+        523,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks@sample.org",
+      "bbox": [
+        260,
+        354,
+        444,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

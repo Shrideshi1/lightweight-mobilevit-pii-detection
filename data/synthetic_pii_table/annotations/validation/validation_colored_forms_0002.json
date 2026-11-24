@@ -1,0 +1,110 @@
+{
+  "image_id": "validation_colored_forms_0002",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/23/1986",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-143378",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-35864156",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9861",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        59,
+        541,
+        171,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "429 Pine Road, Riverton, ZZ 47968",
+      "bbox": [
+        60,
+        617,
+        323,
+        630
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.mitchell@sample.org",
+      "bbox": [
+        60,
+        693,
+        264,
+        707
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85507864",
+      "bbox": [
+        60,
+        862,
+        181,
+        873
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5340",
+      "bbox": [
+        60,
+        938,
+        166,
+        949
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        60,
+        1014,
+        158,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0190",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-717810",
+      "bbox": [
+        56,
+        158,
+        198,
+        173
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47453067",
+      "bbox": [
+        56,
+        237,
+        251,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        56,
+        486,
+        181,
+        500
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker42@example.com",
+      "bbox": [
+        56,
+        569,
+        317,
+        589
+      ]
+    }
+  ],
+  "synthetic": true
+}

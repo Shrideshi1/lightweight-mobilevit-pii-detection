@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0034",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "223 Maple Street, Riverton, ZZ 15813",
+      "bbox": [
+        88,
+        155,
+        585,
+        177
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-37997463",
+      "bbox": [
+        88,
+        242,
+        323,
+        257
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        88,
+        320,
+        226,
+        342
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        88,
+        491,
+        254,
+        506
+      ]
+    }
+  ],
+  "synthetic": true
+}

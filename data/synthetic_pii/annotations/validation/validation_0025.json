@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0025",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett82@example.com",
+      "bbox": [
+        62,
+        157,
+        343,
+        177
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "393 Cedar Street, Riverton, ZZ 84178",
+      "bbox": [
+        62,
+        319,
+        396,
+        338
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        62,
+        572,
+        191,
+        590
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/23/1975",
+      "bbox": [
+        62,
+        734,
+        162,
+        748
+      ]
+    }
+  ],
+  "synthetic": true
+}

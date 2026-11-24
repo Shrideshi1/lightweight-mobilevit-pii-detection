@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0015",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-201454",
+      "bbox": [
+        59,
+        236,
+        215,
+        249
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/23/1992",
+      "bbox": [
+        59,
+        414,
+        179,
+        429
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        59,
+        501,
+        203,
+        520
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46106467",
+      "bbox": [
+        59,
+        591,
+        264,
+        604
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        59,
+        756,
+        204,
+        769
+      ]
+    }
+  ],
+  "synthetic": true
+}

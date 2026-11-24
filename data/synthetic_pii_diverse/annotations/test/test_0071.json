@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0071",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        113,
+        179,
+        226,
+        192
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        109,
+        291,
+        209,
+        308
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96994653",
+      "bbox": [
+        71,
+        410,
+        256,
+        423
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-601859",
+      "bbox": [
+        95,
+        537,
+        229,
+        550
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes40@example.com",
+      "bbox": [
+        81,
+        659,
+        316,
+        677
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "653 Birch Street, Oakridge, ZZ 85753",
+      "bbox": [
+        84,
+        785,
+        389,
+        803
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/03/1969",
+      "bbox": [
+        84,
+        898,
+        175,
+        911
+      ]
+    }
+  ],
+  "synthetic": true
+}

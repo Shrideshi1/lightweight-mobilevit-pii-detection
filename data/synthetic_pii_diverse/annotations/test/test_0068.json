@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0068",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        73,
+        174,
+        170,
+        186
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        79,
+        296,
+        185,
+        308
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24642926",
+      "bbox": [
+        89,
+        415,
+        256,
+        427
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed33@example.com",
+      "bbox": [
+        71,
+        528,
+        295,
+        544
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "283 Lake Street, Oakridge, ZZ 21865",
+      "bbox": [
+        66,
+        645,
+        347,
+        661
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-161467",
+      "bbox": [
+        67,
+        764,
+        187,
+        776
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/08/1991",
+      "bbox": [
+        91,
+        897,
+        176,
+        909
+      ]
+    }
+  ],
+  "synthetic": true
+}

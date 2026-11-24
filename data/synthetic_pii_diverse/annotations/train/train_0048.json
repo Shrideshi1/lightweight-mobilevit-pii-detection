@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/15/1982",
+      "bbox": [
+        300,
+        182,
+        428,
+        200
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        300,
+        282,
+        459,
+        300
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        300,
+        382,
+        464,
+        406
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-818076",
+      "bbox": [
+        300,
+        482,
+        488,
+        500
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "554 Cedar Street, Oakridge, ZZ 48802",
+      "bbox": [
+        300,
+        581,
+        732,
+        606
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan24@example.com",
+      "bbox": [
+        300,
+        681,
+        656,
+        706
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-94623217",
+      "bbox": [
+        300,
+        782,
+        559,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

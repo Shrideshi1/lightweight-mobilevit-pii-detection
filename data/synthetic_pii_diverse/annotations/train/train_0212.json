@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0212",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        85,
+        182,
+        198,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        76,
+        305,
+        196,
+        323
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68427090",
+      "bbox": [
+        89,
+        432,
+        274,
+        445
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-199412",
+      "bbox": [
+        100,
+        551,
+        234,
+        564
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett27@example.com",
+      "bbox": [
+        78,
+        667,
+        336,
+        685
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/07/2003",
+      "bbox": [
+        78,
+        799,
+        169,
+        812
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "897 Birch Street, Brookfield, ZZ 85721",
+      "bbox": [
+        106,
+        915,
+        423,
+        932
+      ]
+    }
+  ],
+  "synthetic": true
+}

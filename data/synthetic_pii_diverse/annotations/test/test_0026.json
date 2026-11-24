@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0026",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        101,
+        175,
+        214,
+        188
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14988576",
+      "bbox": [
+        86,
+        305,
+        271,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "197 Maple Street, Brookfield, ZZ 61396",
+      "bbox": [
+        111,
+        423,
+        435,
+        441
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/16/2001",
+      "bbox": [
+        106,
+        537,
+        197,
+        550
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        106,
+        670,
+        213,
+        688
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-698733",
+      "bbox": [
+        101,
+        785,
+        235,
+        798
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera72@example.com",
+      "bbox": [
+        86,
+        911,
+        327,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0017",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/09/1997",
+      "bbox": [
+        85,
+        156,
+        171,
+        168
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster63@example.com",
+      "bbox": [
+        85,
+        244,
+        312,
+        260
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-682543",
+      "bbox": [
+        85,
+        507,
+        206,
+        519
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15976888",
+      "bbox": [
+        85,
+        591,
+        252,
+        603
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        85,
+        675,
+        188,
+        687
+      ]
+    }
+  ],
+  "synthetic": true
+}

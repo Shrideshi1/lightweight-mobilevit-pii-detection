@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0226",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        60,
+        216,
+        179,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "955 Elm Street, Brookfield, ZZ 27607",
+      "bbox": [
+        450,
+        214,
+        779,
+        232
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/07/1985",
+      "bbox": [
+        60,
+        390,
+        163,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39929289",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-477065",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0196",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes46@example.com",
+      "bbox": [
+        60,
+        740,
+        341,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

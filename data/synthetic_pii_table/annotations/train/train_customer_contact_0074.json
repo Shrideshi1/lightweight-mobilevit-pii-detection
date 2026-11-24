@@ -1,0 +1,110 @@
+{
+  "image_id": "train_customer_contact_0074",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-2706",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-283402",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "554 Willow Court, Brookfield, ZZ 23845",
+      "bbox": [
+        260,
+        306,
+        555,
+        319
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Collins",
+      "bbox": [
+        259,
+        354,
+        356,
+        368
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Reed",
+      "bbox": [
+        260,
+        495,
+        335,
+        506
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/08/1996",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3272",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "312 Cedar Lane, Franklin, ZZ 29061",
+      "bbox": [
+        260,
+        639,
+        530,
+        652
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-227695",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@sample.org",
+      "bbox": [
+        260,
+        735,
+        468,
+        749
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

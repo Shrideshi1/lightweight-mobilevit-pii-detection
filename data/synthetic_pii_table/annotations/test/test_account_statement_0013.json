@@ -1,0 +1,90 @@
+{
+  "image_id": "test_account_statement_0013",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        259,
+        210,
+        360,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-457218",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5578",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/1960",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/18/1985",
+      "bbox": [
+        260,
+        495,
+        346,
+        507
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4895",
+      "bbox": [
+        260,
+        543,
+        366,
+        554
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-654452",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Mitchell",
+      "bbox": [
+        260,
+        639,
+        366,
+        653
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

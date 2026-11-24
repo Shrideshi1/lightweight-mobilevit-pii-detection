@@ -1,0 +1,70 @@
+{
+  "image_id": "validation_account_statement_0002",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "casey.collins@demo.net",
+      "bbox": [
+        260,
+        210,
+        440,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Reed",
+      "bbox": [
+        260,
+        258,
+        335,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "384 Oak Avenue, Lakewood, ZZ 54838",
+      "bbox": [
+        260,
+        306,
+        551,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94253642",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8536",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-662781",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

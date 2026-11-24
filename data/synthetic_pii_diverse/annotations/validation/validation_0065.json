@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0065",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "701 Cedar Street, Fairview, ZZ 11949",
+      "bbox": [
+        66,
+        177,
+        348,
+        191
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        106,
+        299,
+        212,
+        311
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87910233",
+      "bbox": [
+        66,
+        419,
+        233,
+        431
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-930482",
+      "bbox": [
+        72,
+        541,
+        192,
+        553
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        82,
+        670,
+        193,
+        686
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/07/1972",
+      "bbox": [
+        95,
+        792,
+        180,
+        804
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan69@example.com",
+      "bbox": [
+        93,
+        926,
+        336,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

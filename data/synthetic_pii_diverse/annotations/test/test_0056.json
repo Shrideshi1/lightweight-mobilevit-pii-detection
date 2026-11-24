@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0056",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        81,
+        183,
+        192,
+        198
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/15/1966",
+      "bbox": [
+        109,
+        303,
+        209,
+        318
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0170",
+      "bbox": [
+        67,
+        419,
+        192,
+        433
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "535 Birch Street, Fairview, ZZ 71706",
+      "bbox": [
+        75,
+        537,
+        400,
+        555
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera96@example.com",
+      "bbox": [
+        68,
+        649,
+        327,
+        668
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51063608",
+      "bbox": [
+        75,
+        766,
+        272,
+        780
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-404311",
+      "bbox": [
+        98,
+        890,
+        238,
+        904
+      ]
+    }
+  ],
+  "synthetic": true
+}

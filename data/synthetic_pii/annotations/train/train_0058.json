@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0058",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        79,
+        235,
+        185,
+        247
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/16/1972",
+      "bbox": [
+        79,
+        321,
+        164,
+        333
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-354117",
+      "bbox": [
+        79,
+        494,
+        198,
+        506
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "492 Oak Street, Brookfield, ZZ 36736",
+      "bbox": [
+        79,
+        582,
+        361,
+        596
+      ]
+    }
+  ],
+  "synthetic": true
+}

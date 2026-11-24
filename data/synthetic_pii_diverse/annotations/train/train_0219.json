@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0219",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        300,
+        181,
+        450,
+        206
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        300,
+        282,
+        459,
+        300
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes97@example.com",
+      "bbox": [
+        300,
+        381,
+        642,
+        406
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34601817",
+      "bbox": [
+        300,
+        482,
+        559,
+        500
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-562579",
+      "bbox": [
+        300,
+        582,
+        488,
+        600
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/27/1977",
+      "bbox": [
+        300,
+        682,
+        428,
+        700
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "212 Cedar Street, Fairview, ZZ 18912",
+      "bbox": [
+        300,
+        781,
+        725,
+        804
+      ]
+    }
+  ],
+  "synthetic": true
+}

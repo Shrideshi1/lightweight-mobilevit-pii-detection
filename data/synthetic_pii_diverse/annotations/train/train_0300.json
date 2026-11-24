@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0300",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11724437",
+      "bbox": [
+        300,
+        181,
+        503,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        300,
+        281,
+        425,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        300,
+        381,
+        410,
+        395
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster73@example.com",
+      "bbox": [
+        300,
+        480,
+        558,
+        500
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "424 Pine Street, Fairview, ZZ 18802",
+      "bbox": [
+        300,
+        580,
+        621,
+        599
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-603926",
+      "bbox": [
+        300,
+        681,
+        448,
+        695
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/14/1998",
+      "bbox": [
+        300,
+        781,
+        400,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

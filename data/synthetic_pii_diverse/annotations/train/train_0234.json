@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0234",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14518222",
+      "bbox": [
+        300,
+        182,
+        559,
+        200
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/12/1963",
+      "bbox": [
+        300,
+        282,
+        428,
+        300
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-584994",
+      "bbox": [
+        300,
+        382,
+        488,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        300,
+        481,
+        433,
+        506
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed45@example.com",
+      "bbox": [
+        300,
+        581,
+        620,
+        606
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "245 Cedar Street, Brookfield, ZZ 26554",
+      "bbox": [
+        300,
+        681,
+        749,
+        704
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0169",
+      "bbox": [
+        300,
+        782,
+        459,
+        800
+      ]
+    }
+  ],
+  "synthetic": true
+}

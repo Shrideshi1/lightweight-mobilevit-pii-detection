@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0324",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0147",
+      "bbox": [
+        300,
+        180,
+        412,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/05/1979",
+      "bbox": [
+        300,
+        279,
+        390,
+        292
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        300,
+        379,
+        412,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "263 Maple Street, Riverton, ZZ 31548",
+      "bbox": [
+        300,
+        479,
+        601,
+        496
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39692693",
+      "bbox": [
+        300,
+        580,
+        477,
+        592
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-124621",
+      "bbox": [
+        300,
+        680,
+        427,
+        692
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks31@example.com",
+      "bbox": [
+        300,
+        779,
+        550,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

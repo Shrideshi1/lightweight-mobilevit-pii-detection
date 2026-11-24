@@ -1,0 +1,130 @@
+{
+  "image_id": "validation_account_statement_0008",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "389 Maple Drive, Lakewood, ZZ 36373",
+      "bbox": [
+        260,
+        210,
+        550,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3121",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-140226",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        259,
+        354,
+        362,
+        368
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.mitchell@example.com",
+      "bbox": [
+        260,
+        402,
+        472,
+        416
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38072338",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4148",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-49445369",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Mitchell",
+      "bbox": [
+        260,
+        687,
+        369,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/08/1961",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "580 Birch Street, Riverton, ZZ 73730",
+      "bbox": [
+        260,
+        783,
+        537,
+        796
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-207253",
+      "bbox": [
+        260,
+        831,
+        374,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

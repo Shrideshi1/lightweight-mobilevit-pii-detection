@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0106",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.foster37@example.com",
+      "bbox": [
+        68,
+        154,
+        396,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-281898",
+      "bbox": [
+        68,
+        246,
+        232,
+        260
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-75296314",
+      "bbox": [
+        68,
+        330,
+        282,
+        344
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        68,
+        583,
+        219,
+        601
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "530 Lake Street, Brookfield, ZZ 84298",
+      "bbox": [
+        68,
+        669,
+        535,
+        689
+      ]
+    }
+  ],
+  "synthetic": true
+}

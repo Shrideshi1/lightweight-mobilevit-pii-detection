@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0388",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30048242",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan12@example.com",
+      "bbox": [
+        449,
+        215,
+        755,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/23/1996",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-236747",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        60,
+        565,
+        201,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "531 Cedar Street, Riverton, ZZ 82060",
+      "bbox": [
+        450,
+        564,
+        785,
+        582
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

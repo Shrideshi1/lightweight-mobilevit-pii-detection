@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0036",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        300,
+        180,
+        402,
+        192
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        300,
+        280,
+        412,
+        292
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter89@example.com",
+      "bbox": [
+        300,
+        379,
+        548,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52724052",
+      "bbox": [
+        300,
+        480,
+        478,
+        492
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-841685",
+      "bbox": [
+        300,
+        580,
+        427,
+        592
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1990",
+      "bbox": [
+        300,
+        679,
+        390,
+        692
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "124 Maple Street, Oakridge, ZZ 35961",
+      "bbox": [
+        300,
+        779,
+        617,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,50 @@
+{
+  "image_id": "test_colored_forms_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/24/1982",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-726622",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "297 Birch Street, Lakewood, ZZ 31880",
+      "bbox": [
+        60,
+        389,
+        349,
+        402
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54800371",
+      "bbox": [
+        60,
+        465,
+        181,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

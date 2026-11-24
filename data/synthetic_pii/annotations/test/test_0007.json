@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/26/1977",
+      "bbox": [
+        72,
+        155,
+        210,
+        172
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "768 Elm Street, Oakridge, ZZ 98829",
+      "bbox": [
+        72,
+        235,
+        541,
+        257
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster63@example.com",
+      "bbox": [
+        72,
+        573,
+        431,
+        595
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0110",
+      "bbox": [
+        72,
+        664,
+        238,
+        679
+      ]
+    }
+  ],
+  "synthetic": true
+}

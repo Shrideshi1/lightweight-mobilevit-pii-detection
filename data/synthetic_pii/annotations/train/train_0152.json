@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0152",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.carter78@example.com",
+      "bbox": [
+        58,
+        155,
+        402,
+        176
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        58,
+        324,
+        216,
+        339
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "624 Oak Street, Brookfield, ZZ 48807",
+      "bbox": [
+        58,
+        495,
+        534,
+        515
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99276300",
+      "bbox": [
+        58,
+        747,
+        282,
+        761
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-111909",
+      "bbox": [
+        58,
+        838,
+        230,
+        852
+      ]
+    }
+  ],
+  "synthetic": true
+}

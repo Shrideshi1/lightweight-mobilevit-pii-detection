@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0050",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76411258",
+      "bbox": [
+        102,
+        178,
+        327,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        109,
+        302,
+        251,
+        318
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-959952",
+      "bbox": [
+        100,
+        429,
+        262,
+        445
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter39@example.com",
+      "bbox": [
+        70,
+        543,
+        399,
+        565
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/24/2005",
+      "bbox": [
+        115,
+        671,
+        230,
+        688
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "728 Oak Street, Riverton, ZZ 46494",
+      "bbox": [
+        114,
+        791,
+        479,
+        811
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        97,
+        905,
+        246,
+        926
+      ]
+    }
+  ],
+  "synthetic": true
+}

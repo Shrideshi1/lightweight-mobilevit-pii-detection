@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0048",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        300,
+        180,
+        437,
+        198
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39943560",
+      "bbox": [
+        300,
+        280,
+        498,
+        294
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "726 Birch Street, Brookfield, ZZ 71132",
+      "bbox": [
+        300,
+        379,
+        658,
+        397
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/16/1993",
+      "bbox": [
+        300,
+        479,
+        400,
+        494
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter10@example.com",
+      "bbox": [
+        300,
+        579,
+        603,
+        598
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        300,
+        680,
+        425,
+        694
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-678531",
+      "bbox": [
+        300,
+        780,
+        441,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

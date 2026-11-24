@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0226",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "617 Birch Street, Brookfield, ZZ 25561",
+      "bbox": [
+        79,
+        154,
+        467,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.morgan97@example.com",
+      "bbox": [
+        79,
+        405,
+        354,
+        422
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        79,
+        576,
+        201,
+        587
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Morgan",
+      "bbox": [
+        79,
+        746,
+        212,
+        763
+      ]
+    }
+  ],
+  "synthetic": true
+}

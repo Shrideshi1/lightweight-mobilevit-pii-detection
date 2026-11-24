@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0095",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/16/1982",
+      "bbox": [
+        70,
+        176,
+        169,
+        191
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes85@example.com",
+      "bbox": [
+        75,
+        305,
+        331,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "825 Lake Street, Riverton, ZZ 50683",
+      "bbox": [
+        108,
+        425,
+        432,
+        443
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        71,
+        532,
+        178,
+        551
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        93,
+        654,
+        218,
+        668
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50491380",
+      "bbox": [
+        76,
+        776,
+        273,
+        790
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-683939",
+      "bbox": [
+        100,
+        892,
+        241,
+        906
+      ]
+    }
+  ],
+  "synthetic": true
+}

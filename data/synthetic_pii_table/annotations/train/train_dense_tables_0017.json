@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0017",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-66997037",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Reed",
+      "bbox": [
+        310,
+        253,
+        385,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1993",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.brooks@example.com",
+      "bbox": [
+        310,
+        339,
+        523,
+        353
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-617848",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5346",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-259844",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        310,
+        604,
+        429,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-18318474",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@demo.net",
+      "bbox": [
+        310,
+        690,
+        490,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/09/1967",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

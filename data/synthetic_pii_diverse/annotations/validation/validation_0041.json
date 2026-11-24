@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0041",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-597749",
+      "bbox": [
+        90,
+        184,
+        204,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0117",
+      "bbox": [
+        111,
+        311,
+        207,
+        322
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91816698",
+      "bbox": [
+        109,
+        421,
+        266,
+        432
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        115,
+        555,
+        203,
+        566
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "558 Pine Street, Riverton, ZZ 40973",
+      "bbox": [
+        96,
+        682,
+        344,
+        696
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster95@example.com",
+      "bbox": [
+        97,
+        797,
+        299,
+        813
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/13/2001",
+      "bbox": [
+        98,
+        918,
+        175,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

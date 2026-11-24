@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0113",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-332117",
+      "bbox": [
+        85,
+        176,
+        267,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "911 Elm Street, Oakridge, ZZ 91427",
+      "bbox": [
+        91,
+        299,
+        507,
+        323
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39008419",
+      "bbox": [
+        111,
+        436,
+        367,
+        454
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed17@example.com",
+      "bbox": [
+        98,
+        552,
+        429,
+        576
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        103,
+        684,
+        265,
+        702
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1987",
+      "bbox": [
+        109,
+        804,
+        239,
+        823
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        99,
+        922,
+        234,
+        946
+      ]
+    }
+  ],
+  "synthetic": true
+}

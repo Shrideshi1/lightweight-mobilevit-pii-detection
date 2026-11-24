@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0222",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-134272",
+      "bbox": [
+        91,
+        324,
+        246,
+        339
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "158 Maple Street, Fairview, ZZ 68504",
+      "bbox": [
+        91,
+        408,
+        444,
+        429
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1999",
+      "bbox": [
+        91,
+        492,
+        196,
+        507
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett38@example.com",
+      "bbox": [
+        91,
+        582,
+        373,
+        603
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        91,
+        830,
+        221,
+        845
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14580799",
+      "bbox": [
+        91,
+        915,
+        304,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

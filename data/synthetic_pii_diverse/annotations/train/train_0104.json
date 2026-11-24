@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0104",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-897108",
+      "bbox": [
+        71,
+        180,
+        212,
+        194
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "359 Maple Street, Oakridge, ZZ 57342",
+      "bbox": [
+        72,
+        300,
+        413,
+        319
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/2003",
+      "bbox": [
+        73,
+        413,
+        173,
+        428
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes86@example.com",
+      "bbox": [
+        101,
+        549,
+        389,
+        568
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        103,
+        675,
+        233,
+        693
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35646217",
+      "bbox": [
+        67,
+        790,
+        264,
+        804
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        77,
+        919,
+        202,
+        933
+      ]
+    }
+  ],
+  "synthetic": true
+}

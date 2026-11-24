@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0004",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan51@example.com",
+      "bbox": [
+        91,
+        157,
+        404,
+        178
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34463079",
+      "bbox": [
+        91,
+        405,
+        304,
+        420
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/01/1975",
+      "bbox": [
+        91,
+        488,
+        196,
+        503
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-537325",
+      "bbox": [
+        91,
+        578,
+        246,
+        593
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        91,
+        665,
+        221,
+        680
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "953 Pine Street, Brookfield, ZZ 23010",
+      "bbox": [
+        91,
+        749,
+        446,
+        769
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        91,
+        916,
+        242,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

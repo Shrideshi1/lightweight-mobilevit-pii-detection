@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/04/1996",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        309,
+        253,
+        409,
+        267
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-469545",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13523313",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8465",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@sample.org",
+      "bbox": [
+        310,
+        425,
+        503,
+        439
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/03/1964",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@demo.net",
+      "bbox": [
+        310,
+        604,
+        489,
+        618
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        310,
+        647,
+        404,
+        661
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85060788",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-58139222",
+      "bbox": [
+        310,
+        796,
+        431,
+        807
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5433",
+      "bbox": [
+        310,
+        839,
+        416,
+        850
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        309,
+        882,
+        409,
+        896
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@demo.net",
+      "bbox": [
+        310,
+        925,
+        477,
+        939
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-461957",
+      "bbox": [
+        310,
+        968,
+        424,
+        979
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

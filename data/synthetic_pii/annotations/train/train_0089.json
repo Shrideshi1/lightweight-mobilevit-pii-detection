@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0089",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-701113",
+      "bbox": [
+        76,
+        155,
+        225,
+        168
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        76,
+        492,
+        236,
+        506
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "709 Elm Street, Fairview, ZZ 76472",
+      "bbox": [
+        76,
+        574,
+        464,
+        591
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23395839",
+      "bbox": [
+        76,
+        663,
+        270,
+        676
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0111",
+      "bbox": [
+        76,
+        746,
+        213,
+        759
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/07/1985",
+      "bbox": [
+        76,
+        829,
+        191,
+        843
+      ]
+    }
+  ],
+  "synthetic": true
+}

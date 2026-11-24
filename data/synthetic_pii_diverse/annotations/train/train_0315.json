@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0315",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/04/1988",
+      "bbox": [
+        300,
+        181,
+        400,
+        195
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed43@example.com",
+      "bbox": [
+        300,
+        280,
+        549,
+        300
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        300,
+        380,
+        403,
+        395
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "616 Birch Street, Brookfield, ZZ 35969",
+      "bbox": [
+        300,
+        480,
+        649,
+        499
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        300,
+        581,
+        425,
+        595
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-26304888",
+      "bbox": [
+        300,
+        681,
+        503,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-635774",
+      "bbox": [
+        300,
+        781,
+        448,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

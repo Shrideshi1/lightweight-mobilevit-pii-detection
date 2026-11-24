@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0011",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1149",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.hayes@demo.net",
+      "bbox": [
+        259,
+        306,
+        438,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69297068",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-239247",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/14/1981",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5458",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-579339",
+      "bbox": [
+        260,
+        639,
+        374,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        259,
+        687,
+        359,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "664 Willow Court, Lakewood, ZZ 75959",
+      "bbox": [
+        260,
+        735,
+        555,
+        748
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        260,
+        876,
+        357,
+        890
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1025",
+      "bbox": [
+        260,
+        924,
+        366,
+        935
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "558 Willow Court, Riverton, ZZ 47280",
+      "bbox": [
+        260,
+        972,
+        543,
+        985
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0250",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/12/1981",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        450,
+        216,
+        588,
+        234
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan45@example.com",
+      "bbox": [
+        60,
+        390,
+        359,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0190",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "326 Maple Street, Fairview, ZZ 17071",
+      "bbox": [
+        60,
+        564,
+        394,
+        583
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92829191",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-807010",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

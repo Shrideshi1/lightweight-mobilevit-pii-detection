@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0070",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30336048",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        310,
+        253,
+        403,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        309,
+        296,
+        503,
+        310
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/26/1991",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-458319",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "773 Oak Avenue, Franklin, ZZ 45647",
+      "bbox": [
+        310,
+        425,
+        585,
+        438
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8058",
+      "bbox": [
+        310,
+        468,
+        416,
+        479
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "427 Maple Drive, Franklin, ZZ 16904",
+      "bbox": [
+        310,
+        574,
+        584,
+        588
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-463044",
+      "bbox": [
+        310,
+        617,
+        424,
+        628
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@demo.net",
+      "bbox": [
+        310,
+        660,
+        491,
+        674
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/03/1967",
+      "bbox": [
+        310,
+        703,
+        396,
+        715
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        310,
+        746,
+        402,
+        757
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23058610",
+      "bbox": [
+        310,
+        789,
+        431,
+        800
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0021",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-214662",
+      "bbox": [
+        89,
+        157,
+        216,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0152",
+      "bbox": [
+        88,
+        240,
+        201,
+        252
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-98546502",
+      "bbox": [
+        89,
+        320,
+        265,
+        332
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.morgan43@example.com",
+      "bbox": [
+        89,
+        401,
+        347,
+        418
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "494 Elm Street, Brookfield, ZZ 12974",
+      "bbox": [
+        89,
+        486,
+        385,
+        501
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/06/2001",
+      "bbox": [
+        89,
+        572,
+        179,
+        585
+      ]
+    }
+  ],
+  "synthetic": true
+}

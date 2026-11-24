@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0068",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-38488043",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3273",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1985",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "393 Pine Road, Greenville, ZZ 96366",
+      "bbox": [
+        60,
+        465,
+        336,
+        478
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@example.com",
+      "bbox": [
+        60,
+        541,
+        281,
+        555
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes86@example.com",
+      "bbox": [
+        300,
+        180,
+        583,
+        200
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        300,
+        281,
+        430,
+        300
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70253083",
+      "bbox": [
+        300,
+        381,
+        503,
+        395
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "694 Willow Street, Riverton, ZZ 19812",
+      "bbox": [
+        300,
+        480,
+        646,
+        499
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        300,
+        581,
+        425,
+        595
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-522659",
+      "bbox": [
+        300,
+        681,
+        448,
+        695
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/19/2000",
+      "bbox": [
+        300,
+        781,
+        400,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-166764",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Collins",
+      "bbox": [
+        259,
+        258,
+        362,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/03/1972",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "399 Birch Street, Riverton, ZZ 36587",
+      "bbox": [
+        260,
+        354,
+        537,
+        367
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes@demo.net",
+      "bbox": [
+        260,
+        402,
+        454,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8803",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

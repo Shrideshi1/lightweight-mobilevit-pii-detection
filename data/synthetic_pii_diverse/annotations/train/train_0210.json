@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0210",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "532 Birch Street, Fairview, ZZ 71291",
+      "bbox": [
+        300,
+        179,
+        606,
+        195
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        300,
+        280,
+        412,
+        292
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/24/1985",
+      "bbox": [
+        300,
+        379,
+        389,
+        392
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        300,
+        480,
+        407,
+        496
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes35@example.com",
+      "bbox": [
+        300,
+        579,
+        553,
+        596
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66308044",
+      "bbox": [
+        300,
+        680,
+        478,
+        692
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-600451",
+      "bbox": [
+        300,
+        780,
+        427,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0158",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        61,
+        154,
+        225,
+        174
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0139",
+      "bbox": [
+        61,
+        324,
+        212,
+        338
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-42235392",
+      "bbox": [
+        61,
+        494,
+        275,
+        508
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-571263",
+      "bbox": [
+        61,
+        661,
+        225,
+        675
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/27/1980",
+      "bbox": [
+        61,
+        836,
+        187,
+        851
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "387 Oak Street, Riverton, ZZ 16250",
+      "bbox": [
+        61,
+        920,
+        490,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

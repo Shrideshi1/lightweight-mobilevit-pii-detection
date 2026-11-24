@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0053",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-650312",
+      "bbox": [
+        76,
+        158,
+        225,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78040707",
+      "bbox": [
+        76,
+        245,
+        283,
+        259
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        75,
+        333,
+        207,
+        347
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.reed74@example.com",
+      "bbox": [
+        76,
+        415,
+        346,
+        434
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        76,
+        584,
+        194,
+        599
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "548 Willow Street, Oakridge, ZZ 42238",
+      "bbox": [
+        76,
+        751,
+        438,
+        770
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/06/1961",
+      "bbox": [
+        76,
+        836,
+        181,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

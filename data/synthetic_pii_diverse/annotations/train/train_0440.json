@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0440",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.parker86@example.com",
+      "bbox": [
+        101,
+        181,
+        413,
+        203
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-614506",
+      "bbox": [
+        81,
+        298,
+        243,
+        314
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/26/1966",
+      "bbox": [
+        112,
+        425,
+        227,
+        442
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41686768",
+      "bbox": [
+        86,
+        536,
+        312,
+        552
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0163",
+      "bbox": [
+        104,
+        661,
+        247,
+        677
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        73,
+        785,
+        206,
+        807
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "516 Pine Street, Oakridge, ZZ 13758",
+      "bbox": [
+        74,
+        907,
+        450,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,33 @@
+{
+  "seed": 785,
+  "document_counts": {
+    "train": 300,
+    "validation": 60,
+    "test": 60
+  },
+  "n_documents": 420,
+  "n_pii_regions": 2316,
+  "class_counts": {
+    "ACCOUNT_NUMBER": 340,
+    "PERSON": 338,
+    "ID_NUMBER": 336,
+    "DOB": 336,
+    "PHONE": 330,
+    "EMAIL": 321,
+    "ADDRESS": 315
+  },
+  "classes": [
+    "PERSON",
+    "EMAIL",
+    "PHONE",
+    "ADDRESS",
+    "DOB",
+    "ID_NUMBER",
+    "ACCOUNT_NUMBER"
+  ],
+  "image_size": [
+    850,
+    1100
+  ],
+  "notes": "Synthetic PII only; not FUNSD PII ground truth. Test split is held out."
+}

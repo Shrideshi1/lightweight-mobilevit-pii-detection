@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0022",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        62,
+        156,
+        155,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        63,
+        501,
+        159,
+        512
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett81@example.com",
+      "bbox": [
+        63,
+        588,
+        269,
+        604
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/20/1968",
+      "bbox": [
+        63,
+        675,
+        141,
+        686
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57251694",
+      "bbox": [
+        63,
+        849,
+        213,
+        860
+      ]
+    }
+  ],
+  "synthetic": true
+}

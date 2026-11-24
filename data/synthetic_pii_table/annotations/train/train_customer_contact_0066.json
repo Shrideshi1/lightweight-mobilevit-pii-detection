@@ -1,0 +1,110 @@
+{
+  "image_id": "train_customer_contact_0066",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-658503",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        260,
+        258,
+        355,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@sample.org",
+      "bbox": [
+        260,
+        306,
+        440,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "976 Oak Avenue, Franklin, ZZ 26820",
+      "bbox": [
+        260,
+        354,
+        535,
+        367
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/01/1980",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-94746273",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "600 Willow Court, Fairview, ZZ 37936",
+      "bbox": [
+        260,
+        591,
+        541,
+        604
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        260,
+        639,
+        363,
+        650
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-55869690",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-859456",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

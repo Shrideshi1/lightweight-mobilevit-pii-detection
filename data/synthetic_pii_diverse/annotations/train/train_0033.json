@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0033",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "425 Pine Street, Oakridge, ZZ 98511",
+      "bbox": [
+        300,
+        180,
+        625,
+        200
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46653156",
+      "bbox": [
+        300,
+        281,
+        503,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        300,
+        380,
+        418,
+        395
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/25/1972",
+      "bbox": [
+        300,
+        481,
+        400,
+        495
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks96@example.com",
+      "bbox": [
+        300,
+        580,
+        568,
+        600
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0161",
+      "bbox": [
+        300,
+        681,
+        425,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-681703",
+      "bbox": [
+        300,
+        781,
+        448,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

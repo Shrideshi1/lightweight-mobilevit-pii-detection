@@ -1,0 +1,140 @@
+{
+  "image_id": "test_customer_contact_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/05/1997",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1501",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27277192",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Collins",
+      "bbox": [
+        260,
+        354,
+        347,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-430242",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.mitchell@example.com",
+      "bbox": [
+        260,
+        450,
+        483,
+        464
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "921 Oak Avenue, Franklin, ZZ 11484",
+      "bbox": [
+        260,
+        498,
+        535,
+        511
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50103170",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9357",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Collins",
+      "bbox": [
+        260,
+        735,
+        347,
+        746
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "704 Pine Road, Brookfield, ZZ 78860",
+      "bbox": [
+        260,
+        783,
+        535,
+        796
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@demo.net",
+      "bbox": [
+        260,
+        831,
+        433,
+        844
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        259,
+        972,
+        361,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

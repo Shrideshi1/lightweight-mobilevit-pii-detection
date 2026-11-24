@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0086",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "387 Elm Street, Brookfield, ZZ 62372",
+      "bbox": [
+        60,
+        156,
+        438,
+        176
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        60,
+        339,
+        203,
+        355
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/22/1989",
+      "bbox": [
+        60,
+        422,
+        175,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        60,
+        502,
+        202,
+        524
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes43@example.com",
+      "bbox": [
+        59,
+        675,
+        377,
+        697
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-983616",
+      "bbox": [
+        60,
+        764,
+        222,
+        780
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95557545",
+      "bbox": [
+        60,
+        850,
+        286,
+        866
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0014",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/28/1971",
+      "bbox": [
+        103,
+        179,
+        218,
+        196
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        92,
+        301,
+        231,
+        323
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-811178",
+      "bbox": [
+        85,
+        431,
+        244,
+        447
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed90@example.com",
+      "bbox": [
+        95,
+        551,
+        411,
+        573
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        73,
+        682,
+        216,
+        698
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "179 Elm Street, Oakridge, ZZ 27252",
+      "bbox": [
+        89,
+        809,
+        459,
+        831
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65587333",
+      "bbox": [
+        68,
+        928,
+        294,
+        944
+      ]
+    }
+  ],
+  "synthetic": true
+}

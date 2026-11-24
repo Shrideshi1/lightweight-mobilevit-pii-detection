@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0296",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes76@example.com",
+      "bbox": [
+        65,
+        185,
+        346,
+        206
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-362775",
+      "bbox": [
+        97,
+        302,
+        252,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        80,
+        434,
+        210,
+        449
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Hayes",
+      "bbox": [
+        86,
+        559,
+        209,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "864 Pine Street, Brookfield, ZZ 37855",
+      "bbox": [
+        66,
+        670,
+        421,
+        690
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/12/1970",
+      "bbox": [
+        108,
+        787,
+        213,
+        802
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79353257",
+      "bbox": [
+        78,
+        910,
+        291,
+        925
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0204",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        300,
+        180,
+        416,
+        197
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        300,
+        280,
+        413,
+        293
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49215534",
+      "bbox": [
+        300,
+        380,
+        485,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.morgan45@example.com",
+      "bbox": [
+        300,
+        479,
+        555,
+        497
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-800087",
+      "bbox": [
+        300,
+        580,
+        434,
+        593
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/12/1982",
+      "bbox": [
+        300,
+        680,
+        391,
+        693
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "140 Birch Street, Riverton, ZZ 85943",
+      "bbox": [
+        300,
+        779,
+        601,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

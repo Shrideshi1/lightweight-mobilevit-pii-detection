@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0044",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/04/1961",
+      "bbox": [
+        97,
+        178,
+        212,
+        195
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-336897",
+      "bbox": [
+        95,
+        292,
+        257,
+        308
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        98,
+        419,
+        224,
+        441
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker46@example.com",
+      "bbox": [
+        79,
+        543,
+        377,
+        565
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65712017",
+      "bbox": [
+        76,
+        669,
+        302,
+        685
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0143",
+      "bbox": [
+        73,
+        778,
+        216,
+        794
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "515 Lake Street, Oakridge, ZZ 92468",
+      "bbox": [
+        104,
+        911,
+        484,
+        933
+      ]
+    }
+  ],
+  "synthetic": true
+}

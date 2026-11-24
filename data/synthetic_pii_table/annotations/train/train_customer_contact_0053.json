@@ -1,0 +1,70 @@
+{
+  "image_id": "train_customer_contact_0053",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "163 Willow Court, Lakewood, ZZ 11858",
+      "bbox": [
+        260,
+        210,
+        555,
+        223
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.brooks@example.com",
+      "bbox": [
+        259,
+        258,
+        473,
+        272
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        260,
+        306,
+        358,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-43557926",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/07/1995",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-678825",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0149",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        54,
+        156,
+        176,
+        167
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "671 Elm Street, Brookfield, ZZ 88757",
+      "bbox": [
+        54,
+        325,
+        422,
+        341
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-757617",
+      "bbox": [
+        54,
+        572,
+        187,
+        583
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23907267",
+      "bbox": [
+        54,
+        656,
+        228,
+        667
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/21/1982",
+      "bbox": [
+        54,
+        741,
+        156,
+        753
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett52@example.com",
+      "bbox": [
+        54,
+        825,
+        329,
+        842
+      ]
+    }
+  ],
+  "synthetic": true
+}

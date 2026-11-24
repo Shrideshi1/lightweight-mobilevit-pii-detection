@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0033",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        87,
+        156,
+        196,
+        170
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "689 Pine Street, Riverton, ZZ 33689",
+      "bbox": [
+        87,
+        238,
+        391,
+        254
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed69@example.com",
+      "bbox": [
+        86,
+        323,
+        336,
+        341
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/1976",
+      "bbox": [
+        87,
+        414,
+        182,
+        428
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-348110",
+      "bbox": [
+        87,
+        499,
+        220,
+        512
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79297245",
+      "bbox": [
+        87,
+        665,
+        274,
+        678
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        87,
+        828,
+        205,
+        841
+      ]
+    }
+  ],
+  "synthetic": true
+}

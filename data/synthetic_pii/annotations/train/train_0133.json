@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0133",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/13/2000",
+      "bbox": [
+        62,
+        243,
+        140,
+        254
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "655 Pine Street, Riverton, ZZ 65006",
+      "bbox": [
+        62,
+        326,
+        308,
+        340
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-93368395",
+      "bbox": [
+        62,
+        504,
+        212,
+        515
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        62,
+        589,
+        159,
+        600
+      ]
+    }
+  ],
+  "synthetic": true
+}

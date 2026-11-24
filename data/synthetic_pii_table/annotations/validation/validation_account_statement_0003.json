@@ -1,0 +1,130 @@
+{
+  "image_id": "validation_account_statement_0003",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-789336",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.mitchell@demo.net",
+      "bbox": [
+        260,
+        258,
+        453,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8010",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/19/1969",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30597545",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/05/1991",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "987 Pine Road, Brookfield, ZZ 63982",
+      "bbox": [
+        260,
+        591,
+        535,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68783725",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9671",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-164595",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Mitchell",
+      "bbox": [
+        260,
+        783,
+        360,
+        797
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.reed@sample.org",
+      "bbox": [
+        260,
+        831,
+        463,
+        845
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0196",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-603930",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        450,
+        216,
+        598,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41979002",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan82@example.com",
+      "bbox": [
+        60,
+        565,
+        378,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "865 Willow Street, Riverton, ZZ 63992",
+      "bbox": [
+        450,
+        564,
+        788,
+        582
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/25/1976",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

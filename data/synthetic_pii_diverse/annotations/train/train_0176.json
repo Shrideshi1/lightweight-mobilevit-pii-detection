@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0176",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88472438",
+      "bbox": [
+        88,
+        184,
+        273,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan27@example.com",
+      "bbox": [
+        81,
+        305,
+        338,
+        323
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1963",
+      "bbox": [
+        80,
+        432,
+        170,
+        445
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        109,
+        548,
+        222,
+        561
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        78,
+        673,
+        196,
+        691
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "489 Oak Street, Fairview, ZZ 76016",
+      "bbox": [
+        97,
+        802,
+        386,
+        819
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-831356",
+      "bbox": [
+        75,
+        923,
+        209,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

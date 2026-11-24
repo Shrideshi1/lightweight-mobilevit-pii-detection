@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0019",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.foster62@example.com",
+      "bbox": [
+        60,
+        215,
+        338,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44235771",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        60,
+        391,
+        179,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/26/2005",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-529690",
+      "bbox": [
+        450,
+        566,
+        598,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "678 Willow Street, Fairview, ZZ 49820",
+      "bbox": [
+        60,
+        739,
+        397,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,39 @@
+{
+  "completed_at_utc": "2026-11-24T04:30:22.235570+00:00",
+  "notebooks_included": [
+    "02_synthetic_pii_generation.ipynb",
+    "03_ocr_ner_baseline.ipynb",
+    "04_lightweight_vit.ipynb",
+    "05_mobilevit_improvement.ipynb",
+    "06_robustness_evaluation.ipynb",
+    "08_final_comparative_evaluation.ipynb"
+  ],
+  "historical_code_references": 428,
+  "saved_output_cells_removed": 401,
+  "excluded_historical_cells": 7,
+  "targeted_review_findings": [
+    {
+      "notebook": "02_synthetic_pii_generation.ipynb",
+      "finding": "FUNSD reference",
+      "resolution": "Synthetic dataset clarification retained"
+    },
+    {
+      "notebook": "06_robustness_evaluation.ipynb",
+      "finding": "Drive path pattern",
+      "resolution": "Historical regex inspection retained"
+    },
+    {
+      "notebook": "08_final_comparative_evaluation.ipynb",
+      "finding": "External package URLs",
+      "resolution": "PyTorch and spaCy package references retained"
+    }
+  ],
+  "automated_validation_passed": true,
+  "targeted_content_review_completed": true,
+  "comprehensive_public_release_audit": false,
+  "historical_notebooks_executable": false,
+  "original_notebooks_modified": false,
+  "final_model_modified": false,
+  "all_manifest_checksums_verified": true,
+  "verified_artifact_files": 2964
+}

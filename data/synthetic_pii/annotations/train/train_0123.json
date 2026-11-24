@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0123",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "252 Elm Street, Brookfield, ZZ 28238",
+      "bbox": [
+        54,
+        156,
+        365,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        54,
+        239,
+        168,
+        251
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.foster46@example.com",
+      "bbox": [
+        55,
+        322,
+        311,
+        339
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31506036",
+      "bbox": [
+        55,
+        407,
+        234,
+        419
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/14/1985",
+      "bbox": [
+        55,
+        575,
+        146,
+        588
+      ]
+    }
+  ],
+  "synthetic": true
+}

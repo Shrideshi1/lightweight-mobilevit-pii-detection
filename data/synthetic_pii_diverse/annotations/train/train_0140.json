@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0140",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        114,
+        178,
+        237,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1976",
+      "bbox": [
+        73,
+        303,
+        178,
+        318
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        94,
+        415,
+        224,
+        430
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-80264309",
+      "bbox": [
+        88,
+        541,
+        301,
+        556
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks38@example.com",
+      "bbox": [
+        88,
+        664,
+        368,
+        685
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "734 Cedar Street, Brookfield, ZZ 11445",
+      "bbox": [
+        77,
+        789,
+        445,
+        809
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-134336",
+      "bbox": [
+        73,
+        907,
+        228,
+        922
+      ]
+    }
+  ],
+  "synthetic": true
+}

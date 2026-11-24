@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0019",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-492981",
+      "bbox": [
+        71,
+        247,
+        226,
+        262
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        71,
+        330,
+        211,
+        351
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-23948269",
+      "bbox": [
+        71,
+        412,
+        289,
+        427
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        70,
+        492,
+        210,
+        507
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "656 Pine Street, Riverton, ZZ 31800",
+      "bbox": [
+        71,
+        833,
+        437,
+        852
+      ]
+    }
+  ],
+  "synthetic": true
+}

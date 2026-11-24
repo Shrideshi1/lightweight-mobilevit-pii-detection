@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0026",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster35@example.com",
+      "bbox": [
+        65,
+        178,
+        298,
+        194
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-422940",
+      "bbox": [
+        90,
+        309,
+        210,
+        321
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        79,
+        434,
+        184,
+        446
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-89737560",
+      "bbox": [
+        100,
+        551,
+        267,
+        563
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "272 Maple Street, Fairview, ZZ 89848",
+      "bbox": [
+        105,
+        670,
+        388,
+        686
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0188",
+      "bbox": [
+        105,
+        791,
+        211,
+        803
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/12/1969",
+      "bbox": [
+        84,
+        911,
+        169,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0051",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/27/1989",
+      "bbox": [
+        93,
+        155,
+        192,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31998165",
+      "bbox": [
+        93,
+        246,
+        284,
+        263
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "454 Pine Street, Brookfield, ZZ 12624",
+      "bbox": [
+        93,
+        335,
+        504,
+        354
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker25@example.com",
+      "bbox": [
+        93,
+        683,
+        394,
+        701
+      ]
+    }
+  ],
+  "synthetic": true
+}

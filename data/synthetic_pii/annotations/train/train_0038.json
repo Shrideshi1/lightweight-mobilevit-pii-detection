@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0038",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        68,
+        249,
+        198,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        68,
+        334,
+        194,
+        350
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44777237",
+      "bbox": [
+        68,
+        423,
+        284,
+        438
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-149711",
+      "bbox": [
+        68,
+        510,
+        223,
+        526
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "312 Elm Street, Brookfield, ZZ 48517",
+      "bbox": [
+        68,
+        761,
+        434,
+        781
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed55@example.com",
+      "bbox": [
+        67,
+        844,
+        356,
+        866
+      ]
+    }
+  ],
+  "synthetic": true
+}

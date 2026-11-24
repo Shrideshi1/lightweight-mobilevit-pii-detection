@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0137",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        84,
+        156,
+        236,
+        178
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        84,
+        412,
+        227,
+        428
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-554168",
+      "bbox": [
+        84,
+        493,
+        246,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29750351",
+      "bbox": [
+        84,
+        580,
+        310,
+        596
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "421 Willow Street, Brookfield, ZZ 46868",
+      "bbox": [
+        84,
+        658,
+        489,
+        678
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/1980",
+      "bbox": [
+        84,
+        747,
+        199,
+        764
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker40@example.com",
+      "bbox": [
+        84,
+        829,
+        419,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

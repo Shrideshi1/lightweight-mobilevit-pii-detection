@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0050",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        84,
+        180,
+        202,
+        199
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-293605",
+      "bbox": [
+        110,
+        305,
+        251,
+        319
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster72@example.com",
+      "bbox": [
+        90,
+        420,
+        358,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "917 Lake Street, Oakridge, ZZ 84685",
+      "bbox": [
+        107,
+        550,
+        437,
+        569
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73537896",
+      "bbox": [
+        80,
+        675,
+        277,
+        689
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/04/2003",
+      "bbox": [
+        106,
+        813,
+        206,
+        828
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        101,
+        938,
+        226,
+        952
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0005",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        58,
+        235,
+        181,
+        251
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins27@example.com",
+      "bbox": [
+        58,
+        315,
+        349,
+        336
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78937829",
+      "bbox": [
+        58,
+        395,
+        274,
+        410
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "690 Cedar Street, Oakridge, ZZ 48787",
+      "bbox": [
+        58,
+        636,
+        434,
+        657
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        57,
+        717,
+        196,
+        732
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/09/1981",
+      "bbox": [
+        58,
+        800,
+        168,
+        816
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-215403",
+      "bbox": [
+        58,
+        889,
+        214,
+        904
+      ]
+    }
+  ],
+  "synthetic": true
+}

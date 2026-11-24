@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0302",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        70,
+        182,
+        188,
+        202
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/09/1984",
+      "bbox": [
+        87,
+        310,
+        192,
+        325
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "593 Pine Street, Brookfield, ZZ 74201",
+      "bbox": [
+        101,
+        437,
+        456,
+        457
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53207607",
+      "bbox": [
+        73,
+        563,
+        286,
+        578
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        112,
+        683,
+        242,
+        698
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-358770",
+      "bbox": [
+        115,
+        820,
+        270,
+        835
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes26@example.com",
+      "bbox": [
+        97,
+        940,
+        370,
+        961
+      ]
+    }
+  ],
+  "synthetic": true
+}

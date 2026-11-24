@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0265",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-496909",
+      "bbox": [
+        81,
+        157,
+        217,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-20529827",
+      "bbox": [
+        81,
+        407,
+        269,
+        420
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/12/1998",
+      "bbox": [
+        81,
+        582,
+        172,
+        595
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "891 Cedar Street, Riverton, ZZ 65952",
+      "bbox": [
+        81,
+        665,
+        402,
+        682
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0199",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed70@example.com",
+      "bbox": [
+        59,
+        215,
+        336,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        450,
+        215,
+        570,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1993",
+      "bbox": [
+        60,
+        390,
+        163,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-893601",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "801 Oak Street, Brookfield, ZZ 14078",
+      "bbox": [
+        60,
+        564,
+        391,
+        582
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-82117490",
+      "bbox": [
+        60,
+        741,
+        265,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

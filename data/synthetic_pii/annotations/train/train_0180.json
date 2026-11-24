@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0180",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-617466",
+      "bbox": [
+        81,
+        329,
+        216,
+        342
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14287336",
+      "bbox": [
+        81,
+        409,
+        268,
+        422
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/07/1972",
+      "bbox": [
+        81,
+        493,
+        177,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        81,
+        582,
+        193,
+        600
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan35@example.com",
+      "bbox": [
+        81,
+        662,
+        337,
+        680
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "463 Lake Street, Brookfield, ZZ 72001",
+      "bbox": [
+        81,
+        749,
+        402,
+        765
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0018",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30014920",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        260,
+        258,
+        379,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@example.com",
+      "bbox": [
+        260,
+        306,
+        485,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "329 Maple Drive, Lakewood, ZZ 23208",
+      "bbox": [
+        260,
+        354,
+        550,
+        368
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-338491",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5383",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/23/1986",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

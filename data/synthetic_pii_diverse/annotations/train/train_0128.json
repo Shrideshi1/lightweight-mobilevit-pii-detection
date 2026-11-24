@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0128",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "393 Cedar Street, Oakridge, ZZ 75287",
+      "bbox": [
+        78,
+        181,
+        341,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.rivera79@example.com",
+      "bbox": [
+        82,
+        297,
+        286,
+        313
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/07/1999",
+      "bbox": [
+        108,
+        421,
+        185,
+        432
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56885739",
+      "bbox": [
+        70,
+        546,
+        227,
+        557
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Rivera",
+      "bbox": [
+        104,
+        664,
+        195,
+        680
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0134",
+      "bbox": [
+        109,
+        788,
+        206,
+        799
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-136544",
+      "bbox": [
+        84,
+        919,
+        199,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

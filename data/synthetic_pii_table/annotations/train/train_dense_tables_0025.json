@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0025",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        310,
+        210,
+        431,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "239 Pine Road, Brookfield, ZZ 40928",
+      "bbox": [
+        310,
+        253,
+        585,
+        266
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-685370",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85775601",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "23 Willow Court, Fairview, ZZ 30814",
+      "bbox": [
+        310,
+        475,
+        582,
+        488
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/07/1968",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        310,
+        561,
+        405,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@demo.net",
+      "bbox": [
+        309,
+        604,
+        502,
+        618
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-63552105",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/04/1989",
+      "bbox": [
+        310,
+        783,
+        396,
+        795
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-65884285",
+      "bbox": [
+        310,
+        826,
+        431,
+        837
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5172",
+      "bbox": [
+        310,
+        869,
+        416,
+        880
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.collins@sample.org",
+      "bbox": [
+        310,
+        912,
+        527,
+        926
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

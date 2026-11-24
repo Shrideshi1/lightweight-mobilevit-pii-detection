@@ -1,0 +1,150 @@
+{
+  "image_id": "train_dense_tables_0052",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-87549672",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.hayes@sample.org",
+      "bbox": [
+        309,
+        253,
+        500,
+        267
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/27/1969",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3539",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@demo.net",
+      "bbox": [
+        309,
+        475,
+        502,
+        489
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22121218",
+      "bbox": [
+        310,
+        518,
+        431,
+        529
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        309,
+        561,
+        419,
+        575
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7115",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "328 Pine Road, Lakewood, ZZ 82781",
+      "bbox": [
+        310,
+        647,
+        585,
+        660
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Turner",
+      "bbox": [
+        309,
+        783,
+        407,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-28337102",
+      "bbox": [
+        310,
+        826,
+        431,
+        837
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3330",
+      "bbox": [
+        310,
+        869,
+        416,
+        880
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/03/1977",
+      "bbox": [
+        310,
+        912,
+        396,
+        924
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@demo.net",
+      "bbox": [
+        310,
+        955,
+        500,
+        969
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

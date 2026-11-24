@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0072",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0159",
+      "bbox": [
+        79,
+        237,
+        205,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-823173",
+      "bbox": [
+        80,
+        323,
+        227,
+        338
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-45444247",
+      "bbox": [
+        80,
+        405,
+        281,
+        419
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        80,
+        671,
+        202,
+        691
+      ]
+    }
+  ],
+  "synthetic": true
+}

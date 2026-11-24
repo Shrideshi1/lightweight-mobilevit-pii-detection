@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "05/01/2002",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-779401",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7160",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "402 Oak Avenue, Riverton, ZZ 63095",
+      "bbox": [
+        260,
+        354,
+        539,
+        367
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        260,
+        402,
+        360,
+        416
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

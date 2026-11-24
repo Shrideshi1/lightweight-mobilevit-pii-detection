@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0109",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-127213",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65552556",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/23/1972",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0176",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "306 Willow Street, Fairview, ZZ 61928",
+      "bbox": [
+        60,
+        564,
+        397,
+        582
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett21@example.com",
+      "bbox": [
+        450,
+        565,
+        767,
+        584
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Bennett",
+      "bbox": [
+        60,
+        741,
+        210,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

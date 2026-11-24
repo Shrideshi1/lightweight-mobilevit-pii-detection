@@ -1,0 +1,50 @@
+{
+  "image_id": "train_customer_contact_0013",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        260,
+        210,
+        344,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "180 Birch Street, Fairview, ZZ 95028",
+      "bbox": [
+        260,
+        258,
+        535,
+        271
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-729183",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-54018298",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

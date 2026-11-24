@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0033",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        310,
+        210,
+        403,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "600 Birch Street, Fairview, ZZ 16174",
+      "bbox": [
+        310,
+        253,
+        585,
+        266
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-836615",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2330",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/08/2000",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/20/1983",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46932538",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "420 Pine Road, Riverton, ZZ 58308",
+      "bbox": [
+        310,
+        604,
+        573,
+        617
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.parker@example.com",
+      "bbox": [
+        310,
+        647,
+        515,
+        661
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-779453",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

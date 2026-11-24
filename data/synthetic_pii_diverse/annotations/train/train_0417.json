@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0417",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-59231028",
+      "bbox": [
+        300,
+        182,
+        576,
+        201
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        300,
+        282,
+        474,
+        301
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Rivera",
+      "bbox": [
+        300,
+        381,
+        464,
+        407
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "787 Lake Street, Fairview, ZZ 76517",
+      "bbox": [
+        300,
+        481,
+        751,
+        505
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.rivera38@example.com",
+      "bbox": [
+        300,
+        581,
+        671,
+        607
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-325687",
+      "bbox": [
+        300,
+        682,
+        498,
+        701
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/25/1974",
+      "bbox": [
+        300,
+        781,
+        440,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

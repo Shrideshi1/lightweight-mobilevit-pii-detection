@@ -1,0 +1,100 @@
+{
+  "image_id": "train_dense_tables_0062",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "772 Willow Court, Riverton, ZZ 64146",
+      "bbox": [
+        310,
+        210,
+        593,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6951",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/13/2001",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@example.com",
+      "bbox": [
+        310,
+        339,
+        522,
+        353
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7294",
+      "bbox": [
+        310,
+        445,
+        416,
+        456
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/12/1976",
+      "bbox": [
+        310,
+        488,
+        396,
+        500
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@example.com",
+      "bbox": [
+        310,
+        531,
+        547,
+        545
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        310,
+        574,
+        408,
+        588
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-991488",
+      "bbox": [
+        310,
+        617,
+        424,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

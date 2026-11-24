@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0276",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0100",
+      "bbox": [
+        61,
+        157,
+        179,
+        170
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-663372",
+      "bbox": [
+        61,
+        246,
+        195,
+        259
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        61,
+        330,
+        169,
+        348
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "509 Oak Street, Oakridge, ZZ 55306",
+      "bbox": [
+        61,
+        414,
+        378,
+        432
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/16/1979",
+      "bbox": [
+        61,
+        493,
+        156,
+        507
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46848934",
+      "bbox": [
+        61,
+        580,
+        249,
+        593
+      ]
+    }
+  ],
+  "synthetic": true
+}

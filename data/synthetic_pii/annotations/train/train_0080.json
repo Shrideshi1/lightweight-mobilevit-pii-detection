@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0080",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0195",
+      "bbox": [
+        54,
+        158,
+        185,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks12@example.com",
+      "bbox": [
+        54,
+        328,
+        342,
+        347
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/19/1974",
+      "bbox": [
+        54,
+        500,
+        159,
+        515
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-355095",
+      "bbox": [
+        54,
+        585,
+        202,
+        599
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-98226348",
+      "bbox": [
+        54,
+        666,
+        261,
+        680
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        54,
+        745,
+        178,
+        764
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "558 Oak Street, Oakridge, ZZ 36173",
+      "bbox": [
+        54,
+        832,
+        394,
+        851
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0374",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-83352711",
+      "bbox": [
+        102,
+        176,
+        314,
+        191
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/08/1960",
+      "bbox": [
+        91,
+        302,
+        196,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-557875",
+      "bbox": [
+        70,
+        429,
+        225,
+        444
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan69@example.com",
+      "bbox": [
+        94,
+        543,
+        407,
+        564
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        87,
+        670,
+        238,
+        690
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "206 Willow Street, Oakridge, ZZ 92008",
+      "bbox": [
+        112,
+        792,
+        479,
+        813
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        104,
+        909,
+        234,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

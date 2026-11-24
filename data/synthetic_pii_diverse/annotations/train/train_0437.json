@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0437",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-329676",
+      "bbox": [
+        70,
+        182,
+        190,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/13/1989",
+      "bbox": [
+        80,
+        304,
+        165,
+        316
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        97,
+        429,
+        204,
+        441
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28713204",
+      "bbox": [
+        112,
+        543,
+        279,
+        555
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks90@example.com",
+      "bbox": [
+        98,
+        660,
+        333,
+        676
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "403 Cedar Street, Fairview, ZZ 79919",
+      "bbox": [
+        94,
+        794,
+        377,
+        808
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        111,
+        921,
+        217,
+        933
+      ]
+    }
+  ],
+  "synthetic": true
+}

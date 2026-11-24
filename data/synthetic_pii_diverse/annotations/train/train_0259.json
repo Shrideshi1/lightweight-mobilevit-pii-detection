@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0259",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-511473",
+      "bbox": [
+        60,
+        216,
+        207,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "315 Pine Street, Oakridge, ZZ 25669",
+      "bbox": [
+        60,
+        389,
+        387,
+        408
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/24/2005",
+      "bbox": [
+        450,
+        390,
+        555,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan66@example.com",
+      "bbox": [
+        60,
+        565,
+        351,
+        584
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        450,
+        566,
+        576,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76213820",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

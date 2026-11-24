@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0280",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        60,
+        215,
+        202,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-393503",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks20@example.com",
+      "bbox": [
+        60,
+        390,
+        370,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51538264",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/06/1961",
+      "bbox": [
+        450,
+        565,
+        553,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "795 Willow Street, Riverton, ZZ 61479",
+      "bbox": [
+        60,
+        739,
+        398,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

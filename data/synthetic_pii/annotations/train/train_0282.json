@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0282",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes73@example.com",
+      "bbox": [
+        64,
+        154,
+        352,
+        173
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        64,
+        242,
+        184,
+        259
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-737306",
+      "bbox": [
+        64,
+        417,
+        220,
+        430
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-90871102",
+      "bbox": [
+        64,
+        498,
+        268,
+        511
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "615 Oak Street, Oakridge, ZZ 36696",
+      "bbox": [
+        64,
+        662,
+        472,
+        681
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/10/1988",
+      "bbox": [
+        64,
+        839,
+        184,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

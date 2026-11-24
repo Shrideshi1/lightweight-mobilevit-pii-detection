@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0016",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/10/1964",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Reed",
+      "bbox": [
+        450,
+        215,
+        570,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-16694075",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.reed48@example.com",
+      "bbox": [
+        449,
+        390,
+        726,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-714383",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "756 Pine Street, Fairview, ZZ 83759",
+      "bbox": [
+        450,
+        565,
+        785,
+        583
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

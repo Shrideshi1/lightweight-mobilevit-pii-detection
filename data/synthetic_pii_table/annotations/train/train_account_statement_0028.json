@@ -1,0 +1,70 @@
+{
+  "image_id": "train_account_statement_0028",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/11/1973",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2897",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "275 Maple Drive, Riverton, ZZ 47734",
+      "bbox": [
+        260,
+        306,
+        539,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27235208",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        260,
+        402,
+        348,
+        416
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@sample.org",
+      "bbox": [
+        260,
+        450,
+        472,
+        464
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

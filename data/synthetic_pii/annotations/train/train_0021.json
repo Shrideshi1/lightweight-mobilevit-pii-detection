@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0021",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Brooks",
+      "bbox": [
+        72,
+        155,
+        224,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1975",
+      "bbox": [
+        72,
+        237,
+        185,
+        254
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79967795",
+      "bbox": [
+        72,
+        317,
+        282,
+        334
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.brooks39@example.com",
+      "bbox": [
+        72,
+        570,
+        381,
+        588
+      ]
+    }
+  ],
+  "synthetic": true
+}

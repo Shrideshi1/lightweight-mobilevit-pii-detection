@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        260,
+        210,
+        499,
+        224
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4795",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/06/1970",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Parker",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "605 Birch Street, Greenville, ZZ 45898",
+      "bbox": [
+        260,
+        402,
+        550,
+        415
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-51851531",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-250949",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Mitchell",
+      "bbox": [
+        260,
+        639,
+        360,
+        653
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8758",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/24/1995",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "593 Cedar Lane, Greenville, ZZ 69729",
+      "bbox": [
+        260,
+        783,
+        547,
+        796
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-92261724",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@sample.org",
+      "bbox": [
+        260,
+        879,
+        450,
+        893
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0032",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan33@example.com",
+      "bbox": [
+        65,
+        178,
+        378,
+        199
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        103,
+        296,
+        254,
+        316
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/18/1990",
+      "bbox": [
+        71,
+        424,
+        176,
+        439
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-723814",
+      "bbox": [
+        81,
+        554,
+        236,
+        569
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29425488",
+      "bbox": [
+        107,
+        682,
+        320,
+        697
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        95,
+        801,
+        225,
+        816
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "440 Elm Street, Brookfield, ZZ 81776",
+      "bbox": [
+        84,
+        926,
+        436,
+        946
+      ]
+    }
+  ],
+  "synthetic": true
+}

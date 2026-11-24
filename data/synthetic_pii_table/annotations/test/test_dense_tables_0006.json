@@ -1,0 +1,110 @@
+{
+  "image_id": "test_dense_tables_0006",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-32675107",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-267469",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@sample.org",
+      "bbox": [
+        309,
+        296,
+        507,
+        310
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3429",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/23/1979",
+      "bbox": [
+        310,
+        382,
+        396,
+        394
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "412 Pine Road, Franklin, ZZ 21184",
+      "bbox": [
+        310,
+        425,
+        568,
+        438
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Mitchell",
+      "bbox": [
+        310,
+        561,
+        429,
+        575
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-339001",
+      "bbox": [
+        310,
+        604,
+        424,
+        615
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "367 Birch Street, Lakewood, ZZ 15635",
+      "bbox": [
+        310,
+        647,
+        599,
+        660
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9683",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

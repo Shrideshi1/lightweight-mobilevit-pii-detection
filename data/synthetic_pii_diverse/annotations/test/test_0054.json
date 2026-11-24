@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0054",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-18697002",
+      "bbox": [
+        300,
+        180,
+        478,
+        192
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-484076",
+      "bbox": [
+        300,
+        280,
+        427,
+        292
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "128 Maple Street, Riverton, ZZ 97247",
+      "bbox": [
+        300,
+        379,
+        612,
+        396
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett18@example.com",
+      "bbox": [
+        300,
+        479,
+        573,
+        496
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0185",
+      "bbox": [
+        300,
+        580,
+        412,
+        592
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/03/1986",
+      "bbox": [
+        300,
+        679,
+        390,
+        692
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        300,
+        779,
+        426,
+        796
+      ]
+    }
+  ],
+  "synthetic": true
+}

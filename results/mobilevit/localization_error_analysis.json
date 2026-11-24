@@ -1,0 +1,217 @@
+{
+  "confidence_threshold": 0.8,
+  "matching_iou_threshold": 0.5,
+  "localization_comparison": [
+    {
+      "Dataset": "Original",
+      "Evaluation": "Class-aware",
+      "TP": 321,
+      "FP": 125,
+      "FN": 20,
+      "Precision": 0.7197309417040358,
+      "Recall": 0.9413489736070382,
+      "F1": 0.8157560355781448
+    },
+    {
+      "Dataset": "Original",
+      "Evaluation": "Class-agnostic",
+      "TP": 323,
+      "FP": 123,
+      "FN": 18,
+      "Precision": 0.7242152466367713,
+      "Recall": 0.9472140762463344,
+      "F1": 0.820838627700127
+    },
+    {
+      "Dataset": "Diverse",
+      "Evaluation": "Class-aware",
+      "TP": 500,
+      "FP": 51,
+      "FN": 25,
+      "Precision": 0.9074410163339383,
+      "Recall": 0.9523809523809523,
+      "F1": 0.929368029739777
+    },
+    {
+      "Dataset": "Diverse",
+      "Evaluation": "Class-agnostic",
+      "TP": 503,
+      "FP": 48,
+      "FN": 22,
+      "Precision": 0.9128856624319419,
+      "Recall": 0.9580952380952381,
+      "F1": 0.9349442379182156
+    },
+    {
+      "Dataset": "Table",
+      "Evaluation": "Class-aware",
+      "TP": 481,
+      "FP": 184,
+      "FN": 108,
+      "Precision": 0.7233082706766917,
+      "Recall": 0.8166383701188455,
+      "F1": 0.7671451355661882
+    },
+    {
+      "Dataset": "Table",
+      "Evaluation": "Class-agnostic",
+      "TP": 484,
+      "FP": 181,
+      "FN": 105,
+      "Precision": 0.7278195488721805,
+      "Recall": 0.8217317487266553,
+      "F1": 0.7719298245614035
+    },
+    {
+      "Dataset": "Combined",
+      "Evaluation": "Class-aware",
+      "TP": 1302,
+      "FP": 360,
+      "FN": 153,
+      "Precision": 0.7833935018050542,
+      "Recall": 0.8948453608247423,
+      "F1": 0.8354186717998076
+    },
+    {
+      "Dataset": "Combined",
+      "Evaluation": "Class-agnostic",
+      "TP": 1310,
+      "FP": 352,
+      "FN": 145,
+      "Precision": 0.7882069795427196,
+      "Recall": 0.9003436426116839,
+      "F1": 0.8405518126403593
+    }
+  ],
+  "per_class_metrics": [
+    {
+      "PII Class": "PERSON",
+      "TP": 159,
+      "FP": 100,
+      "FN": 49,
+      "Precision": 0.6138996138996139,
+      "Recall": 0.7644230769230769,
+      "F1": 0.6809421841541756
+    },
+    {
+      "PII Class": "EMAIL",
+      "TP": 166,
+      "FP": 36,
+      "FN": 36,
+      "Precision": 0.8217821782178217,
+      "Recall": 0.8217821782178217,
+      "F1": 0.8217821782178217
+    },
+    {
+      "PII Class": "PHONE",
+      "TP": 198,
+      "FP": 15,
+      "FN": 13,
+      "Precision": 0.9295774647887324,
+      "Recall": 0.9383886255924171,
+      "F1": 0.9339622641509434
+    },
+    {
+      "PII Class": "ADDRESS",
+      "TP": 205,
+      "FP": 38,
+      "FN": 15,
+      "Precision": 0.8436213991769548,
+      "Recall": 0.9318181818181818,
+      "F1": 0.8855291576673866
+    },
+    {
+      "PII Class": "DOB",
+      "TP": 187,
+      "FP": 102,
+      "FN": 16,
+      "Precision": 0.6470588235294118,
+      "Recall": 0.9211822660098522,
+      "F1": 0.7601626016260162
+    },
+    {
+      "PII Class": "ID_NUMBER",
+      "TP": 199,
+      "FP": 9,
+      "FN": 10,
+      "Precision": 0.9567307692307693,
+      "Recall": 0.9521531100478469,
+      "F1": 0.9544364508393285
+    },
+    {
+      "PII Class": "ACCOUNT_NUMBER",
+      "TP": 188,
+      "FP": 60,
+      "FN": 14,
+      "Precision": 0.7580645161290323,
+      "Recall": 0.9306930693069307,
+      "F1": 0.8355555555555556
+    }
+  ],
+  "confusion_matrix": {
+    "PERSON": {
+      "PERSON": 157,
+      "EMAIL": 0,
+      "PHONE": 1,
+      "ADDRESS": 0,
+      "DOB": 2,
+      "ID_NUMBER": 1,
+      "ACCOUNT_NUMBER": 0
+    },
+    "EMAIL": {
+      "PERSON": 1,
+      "EMAIL": 166,
+      "PHONE": 0,
+      "ADDRESS": 1,
+      "DOB": 0,
+      "ID_NUMBER": 0,
+      "ACCOUNT_NUMBER": 0
+    },
+    "PHONE": {
+      "PERSON": 0,
+      "EMAIL": 0,
+      "PHONE": 197,
+      "ADDRESS": 0,
+      "DOB": 0,
+      "ID_NUMBER": 2,
+      "ACCOUNT_NUMBER": 1
+    },
+    "ADDRESS": {
+      "PERSON": 0,
+      "EMAIL": 1,
+      "PHONE": 0,
+      "ADDRESS": 204,
+      "DOB": 0,
+      "ID_NUMBER": 0,
+      "ACCOUNT_NUMBER": 0
+    },
+    "DOB": {
+      "PERSON": 0,
+      "EMAIL": 0,
+      "PHONE": 0,
+      "ADDRESS": 0,
+      "DOB": 187,
+      "ID_NUMBER": 0,
+      "ACCOUNT_NUMBER": 0
+    },
+    "ID_NUMBER": {
+      "PERSON": 3,
+      "EMAIL": 0,
+      "PHONE": 2,
+      "ADDRESS": 0,
+      "DOB": 0,
+      "ID_NUMBER": 194,
+      "ACCOUNT_NUMBER": 2
+    },
+    "ACCOUNT_NUMBER": {
+      "PERSON": 0,
+      "EMAIL": 1,
+      "PHONE": 0,
+      "ADDRESS": 0,
+      "DOB": 0,
+      "ID_NUMBER": 1,
+      "ACCOUNT_NUMBER": 186
+    }
+  },
+  "purpose": "Post-test diagnostic analysis only"
+}

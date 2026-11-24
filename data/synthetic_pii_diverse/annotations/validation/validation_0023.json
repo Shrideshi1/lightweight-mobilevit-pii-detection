@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0023",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "124 Lake Street, Brookfield, ZZ 32540",
+      "bbox": [
+        72,
+        178,
+        338,
+        192
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Brooks",
+      "bbox": [
+        75,
+        299,
+        182,
+        315
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-28991083",
+      "bbox": [
+        87,
+        435,
+        244,
+        446
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks11@example.com",
+      "bbox": [
+        71,
+        550,
+        296,
+        566
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        85,
+        680,
+        181,
+        691
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-631845",
+      "bbox": [
+        112,
+        798,
+        226,
+        809
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/05/1997",
+      "bbox": [
+        92,
+        912,
+        170,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

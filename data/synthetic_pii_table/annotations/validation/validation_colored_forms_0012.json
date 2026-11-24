@@ -1,0 +1,80 @@
+{
+  "image_id": "validation_colored_forms_0012",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        60,
+        237,
+        254,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        313,
+        164,
+        327
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/10/1967",
+      "bbox": [
+        60,
+        389,
+        146,
+        401
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-618258",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2096",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "432 Maple Drive, Fairview, ZZ 37213",
+      "bbox": [
+        60,
+        617,
+        337,
+        631
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19692510",
+      "bbox": [
+        60,
+        693,
+        181,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

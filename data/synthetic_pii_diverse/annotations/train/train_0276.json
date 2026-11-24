@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0276",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        300,
+        180,
+        449,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        300,
+        280,
+        437,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-633955",
+      "bbox": [
+        300,
+        380,
+        469,
+        397
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/19/1986",
+      "bbox": [
+        300,
+        480,
+        420,
+        497
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "230 Birch Street, Oakridge, ZZ 13603",
+      "bbox": [
+        300,
+        580,
+        699,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44070863",
+      "bbox": [
+        300,
+        680,
+        536,
+        697
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks79@example.com",
+      "bbox": [
+        300,
+        780,
+        623,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

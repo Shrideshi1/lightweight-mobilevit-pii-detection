@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0004",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/14/1984",
+      "bbox": [
+        60,
+        215,
+        164,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48888460",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "169 Lake Street, Oakridge, ZZ 79132",
+      "bbox": [
+        60,
+        389,
+        390,
+        408
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-663997",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins33@example.com",
+      "bbox": [
+        450,
+        565,
+        728,
+        584
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        60,
+        740,
+        178,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

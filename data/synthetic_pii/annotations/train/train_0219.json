@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0219",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13583226",
+      "bbox": [
+        92,
+        239,
+        316,
+        253
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/08/1960",
+      "bbox": [
+        92,
+        406,
+        224,
+        422
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes93@example.com",
+      "bbox": [
+        92,
+        491,
+        435,
+        512
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        92,
+        662,
+        250,
+        676
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        92,
+        741,
+        250,
+        760
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0093",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-920155",
+      "bbox": [
+        74,
+        323,
+        203,
+        337
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        74,
+        403,
+        182,
+        416
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        74,
+        665,
+        188,
+        682
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker79@example.com",
+      "bbox": [
+        74,
+        755,
+        325,
+        773
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "338 Birch Street, Fairview, ZZ 79591",
+      "bbox": [
+        74,
+        840,
+        373,
+        857
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29353374",
+      "bbox": [
+        74,
+        928,
+        253,
+        941
+      ]
+    }
+  ],
+  "synthetic": true
+}

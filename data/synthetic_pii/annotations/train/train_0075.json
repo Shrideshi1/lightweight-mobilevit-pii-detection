@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0075",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/05/1994",
+      "bbox": [
+        58,
+        155,
+        190,
+        171
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Hayes",
+      "bbox": [
+        58,
+        243,
+        190,
+        262
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "841 Birch Street, Riverton, ZZ 39762",
+      "bbox": [
+        58,
+        325,
+        533,
+        345
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        58,
+        578,
+        216,
+        592
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.hayes76@example.com",
+      "bbox": [
+        58,
+        655,
+        376,
+        676
+      ]
+    }
+  ],
+  "synthetic": true
+}

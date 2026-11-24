@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0071",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.hayes18@example.com",
+      "bbox": [
+        80,
+        176,
+        357,
+        195
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-409051",
+      "bbox": [
+        103,
+        303,
+        244,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        100,
+        428,
+        223,
+        447
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "862 Maple Street, Fairview, ZZ 71903",
+      "bbox": [
+        112,
+        557,
+        446,
+        576
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47082019",
+      "bbox": [
+        98,
+        673,
+        295,
+        687
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0192",
+      "bbox": [
+        114,
+        787,
+        239,
+        801
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/28/1974",
+      "bbox": [
+        72,
+        913,
+        172,
+        928
+      ]
+    }
+  ],
+  "synthetic": true
+}

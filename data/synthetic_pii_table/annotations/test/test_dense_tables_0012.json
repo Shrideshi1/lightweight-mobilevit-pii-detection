@@ -1,0 +1,160 @@
+{
+  "image_id": "test_dense_tables_0012",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        310,
+        210,
+        405,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79909741",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "332 Willow Court, Greenville, ZZ 98826",
+      "bbox": [
+        310,
+        296,
+        606,
+        309
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1973",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@sample.org",
+      "bbox": [
+        310,
+        382,
+        513,
+        396
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-854842",
+      "bbox": [
+        310,
+        425,
+        424,
+        436
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9579",
+      "bbox": [
+        310,
+        468,
+        416,
+        479
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/22/1997",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-169351",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "181 Willow Court, Lakewood, ZZ 99122",
+      "bbox": [
+        310,
+        690,
+        605,
+        703
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8349",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-81775671",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        310,
+        819,
+        413,
+        830
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "277 Cedar Lane, Fairview, ZZ 26121",
+      "bbox": [
+        310,
+        955,
+        582,
+        968
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-360285",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

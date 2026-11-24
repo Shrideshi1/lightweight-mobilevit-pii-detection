@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0053",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10126356",
+      "bbox": [
+        73,
+        180,
+        286,
+        195
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "857 Pine Street, Brookfield, ZZ 30638",
+      "bbox": [
+        104,
+        307,
+        459,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        96,
+        425,
+        226,
+        440
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        111,
+        557,
+        245,
+        577
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/12/1961",
+      "bbox": [
+        105,
+        664,
+        210,
+        679
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-266582",
+      "bbox": [
+        113,
+        789,
+        268,
+        804
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett44@example.com",
+      "bbox": [
+        101,
+        914,
+        392,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0397",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/25/2001",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-522252",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "265 Lake Street, Fairview, ZZ 30028",
+      "bbox": [
+        60,
+        390,
+        398,
+        408
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-97891848",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        60,
+        566,
+        197,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan83@example.com",
+      "bbox": [
+        450,
+        565,
+        750,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0156",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0146",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "618 Elm Street, Brookfield, ZZ 48630",
+      "bbox": [
+        88,
+        156,
+        468,
+        175
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-850122",
+      "bbox": [
+        88,
+        246,
+        244,
+        261
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks61@example.com",
+      "bbox": [
+        88,
+        414,
+        433,
+        435
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65242936",
+      "bbox": [
+        88,
+        500,
+        306,
+        515
+      ]
+    }
+  ],
+  "synthetic": true
+}

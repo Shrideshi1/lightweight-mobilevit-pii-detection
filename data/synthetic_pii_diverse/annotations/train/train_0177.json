@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0177",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        300,
+        180,
+        429,
+        197
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30715149",
+      "bbox": [
+        300,
+        280,
+        536,
+        297
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "708 Oak Street, Brookfield, ZZ 76414",
+      "bbox": [
+        300,
+        380,
+        698,
+        400
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0181",
+      "bbox": [
+        300,
+        480,
+        449,
+        497
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter78@example.com",
+      "bbox": [
+        300,
+        580,
+        612,
+        602
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/28/1983",
+      "bbox": [
+        300,
+        680,
+        420,
+        697
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-868273",
+      "bbox": [
+        300,
+        780,
+        469,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

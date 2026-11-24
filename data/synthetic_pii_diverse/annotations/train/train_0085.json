@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0085",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35446385",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0123",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera36@example.com",
+      "bbox": [
+        60,
+        390,
+        332,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "267 Oak Street, Fairview, ZZ 72784",
+      "bbox": [
+        450,
+        390,
+        782,
+        408
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/10/2004",
+      "bbox": [
+        60,
+        565,
+        164,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        450,
+        565,
+        566,
+        580
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-769994",
+      "bbox": [
+        60,
+        741,
+        209,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

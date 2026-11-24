@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0059",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "366 Cedar Street, Oakridge, ZZ 97554",
+      "bbox": [
+        67,
+        156,
+        402,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-211805",
+      "bbox": [
+        67,
+        406,
+        200,
+        419
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.hayes26@example.com",
+      "bbox": [
+        67,
+        491,
+        334,
+        509
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/26/1980",
+      "bbox": [
+        67,
+        577,
+        162,
+        591
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        67,
+        660,
+        185,
+        673
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        67,
+        745,
+        180,
+        762
+      ]
+    }
+  ],
+  "synthetic": true
+}

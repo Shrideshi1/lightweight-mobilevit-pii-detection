@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0371",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-485097",
+      "bbox": [
+        115,
+        185,
+        270,
+        200
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "683 Lake Street, Fairview, ZZ 76966",
+      "bbox": [
+        70,
+        294,
+        410,
+        314
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        97,
+        423,
+        222,
+        443
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera42@example.com",
+      "bbox": [
+        109,
+        542,
+        388,
+        563
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0148",
+      "bbox": [
+        108,
+        678,
+        238,
+        693
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-46052011",
+      "bbox": [
+        72,
+        796,
+        284,
+        811
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/20/1976",
+      "bbox": [
+        81,
+        924,
+        186,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

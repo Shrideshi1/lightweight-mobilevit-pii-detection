@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0036",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        71,
+        236,
+        201,
+        254
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker22@example.com",
+      "bbox": [
+        72,
+        316,
+        341,
+        334
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "754 Birch Street, Oakridge, ZZ 57063",
+      "bbox": [
+        72,
+        574,
+        383,
+        592
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/11/1979",
+      "bbox": [
+        72,
+        664,
+        162,
+        677
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55278037",
+      "bbox": [
+        72,
+        745,
+        255,
+        758
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-303813",
+      "bbox": [
+        72,
+        909,
+        205,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

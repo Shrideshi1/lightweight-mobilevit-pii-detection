@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0031",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0198",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "801 Birch Street, Fairview, ZZ 30255",
+      "bbox": [
+        450,
+        214,
+        775,
+        232
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48386636",
+      "bbox": [
+        60,
+        391,
+        267,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-284233",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/24/1988",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker69@example.com",
+      "bbox": [
+        450,
+        565,
+        736,
+        584
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        60,
+        740,
+        184,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

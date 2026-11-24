@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0009",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-487232",
+      "bbox": [
+        300,
+        182,
+        488,
+        200
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0171",
+      "bbox": [
+        300,
+        282,
+        459,
+        300
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett41@example.com",
+      "bbox": [
+        299,
+        381,
+        665,
+        406
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        300,
+        481,
+        469,
+        500
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85072601",
+      "bbox": [
+        300,
+        582,
+        559,
+        600
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/24/1968",
+      "bbox": [
+        300,
+        682,
+        428,
+        700
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "196 Cedar Street, Fairview, ZZ 53956",
+      "bbox": [
+        300,
+        781,
+        725,
+        804
+      ]
+    }
+  ],
+  "synthetic": true
+}

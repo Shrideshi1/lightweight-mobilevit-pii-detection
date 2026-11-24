@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0073",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-5896",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-405493",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37694816",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Bennett",
+      "bbox": [
+        260,
+        354,
+        357,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "372 Cedar Lane, Brookfield, ZZ 97300",
+      "bbox": [
+        260,
+        402,
+        547,
+        415
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@sample.org",
+      "bbox": [
+        260,
+        450,
+        452,
+        464
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/09/2002",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "95 Pine Road, Lakewood, ZZ 54681",
+      "bbox": [
+        260,
+        639,
+        525,
+        652
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2719",
+      "bbox": [
+        260,
+        687,
+        366,
+        698
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Mitchell",
+      "bbox": [
+        260,
+        735,
+        360,
+        749
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-383819",
+      "bbox": [
+        260,
+        783,
+        374,
+        794
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

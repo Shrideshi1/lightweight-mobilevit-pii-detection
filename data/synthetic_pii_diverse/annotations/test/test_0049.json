@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0049",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-250313",
+      "bbox": [
+        60,
+        216,
+        208,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "790 Cedar Street, Oakridge, ZZ 83764",
+      "bbox": [
+        450,
+        214,
+        775,
+        232
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        450,
+        390,
+        589,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/02/1986",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker19@example.com",
+      "bbox": [
+        450,
+        565,
+        756,
+        584
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-10599004",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

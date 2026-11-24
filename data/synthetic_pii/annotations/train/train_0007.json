@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0007",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Reed",
+      "bbox": [
+        80,
+        156,
+        203,
+        177
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-434009",
+      "bbox": [
+        80,
+        244,
+        242,
+        260
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.reed26@example.com",
+      "bbox": [
+        80,
+        324,
+        374,
+        346
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/26/1973",
+      "bbox": [
+        80,
+        485,
+        195,
+        502
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "182 Elm Street, Brookfield, ZZ 84203",
+      "bbox": [
+        80,
+        741,
+        458,
+        761
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74952755",
+      "bbox": [
+        80,
+        824,
+        306,
+        840
+      ]
+    }
+  ],
+  "synthetic": true
+}

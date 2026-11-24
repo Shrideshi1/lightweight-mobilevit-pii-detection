@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0156",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.parker87@example.com",
+      "bbox": [
+        300,
+        180,
+        513,
+        196
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        300,
+        280,
+        402,
+        292
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        300,
+        380,
+        390,
+        396
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-66738964",
+      "bbox": [
+        300,
+        480,
+        466,
+        492
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/20/1965",
+      "bbox": [
+        300,
+        580,
+        382,
+        592
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "389 Lake Street, Fairview, ZZ 11841",
+      "bbox": [
+        300,
+        680,
+        566,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-453428",
+      "bbox": [
+        300,
+        780,
+        421,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

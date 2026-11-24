@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0142",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "04/26/1997",
+      "bbox": [
+        65,
+        246,
+        167,
+        258
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        65,
+        511,
+        187,
+        522
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "772 Elm Street, Brookfield, ZZ 37387",
+      "bbox": [
+        65,
+        599,
+        432,
+        616
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan12@example.com",
+      "bbox": [
+        65,
+        766,
+        330,
+        783
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-65569680",
+      "bbox": [
+        65,
+        850,
+        238,
+        861
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-945140",
+      "bbox": [
+        65,
+        932,
+        198,
+        944
+      ]
+    }
+  ],
+  "synthetic": true
+}

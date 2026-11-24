@@ -1,0 +1,80 @@
+{
+  "image_id": "test_account_statement_0014",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        259,
+        210,
+        365,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80579413",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins@demo.net",
+      "bbox": [
+        260,
+        306,
+        429,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/28/2003",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-113208",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "210 Maple Drive, Lakewood, ZZ 70840",
+      "bbox": [
+        260,
+        450,
+        550,
+        464
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7126",
+      "bbox": [
+        260,
+        498,
+        366,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

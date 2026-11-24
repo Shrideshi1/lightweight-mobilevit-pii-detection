@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0022",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "934 Cedar Street, Fairview, ZZ 71192",
+      "bbox": [
+        67,
+        155,
+        370,
+        172
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35727021",
+      "bbox": [
+        67,
+        238,
+        246,
+        251
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan44@example.com",
+      "bbox": [
+        67,
+        317,
+        314,
+        335
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-764433",
+      "bbox": [
+        67,
+        408,
+        196,
+        422
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0153",
+      "bbox": [
+        67,
+        574,
+        175,
+        587
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        67,
+        656,
+        180,
+        674
+      ]
+    }
+  ],
+  "synthetic": true
+}

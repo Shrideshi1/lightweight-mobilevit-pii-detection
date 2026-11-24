@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0041",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.carter13@example.com",
+      "bbox": [
+        69,
+        180,
+        355,
+        199
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        79,
+        303,
+        204,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-43452556",
+      "bbox": [
+        67,
+        423,
+        264,
+        437
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "327 Willow Street, Oakridge, ZZ 86311",
+      "bbox": [
+        69,
+        555,
+        412,
+        574
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/02/1988",
+      "bbox": [
+        102,
+        680,
+        202,
+        695
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        78,
+        803,
+        207,
+        821
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-375756",
+      "bbox": [
+        91,
+        922,
+        232,
+        936
+      ]
+    }
+  ],
+  "synthetic": true
+}

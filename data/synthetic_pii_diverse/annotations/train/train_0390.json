@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0390",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Foster",
+      "bbox": [
+        300,
+        179,
+        416,
+        198
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.foster62@example.com",
+      "bbox": [
+        300,
+        279,
+        565,
+        298
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/26/1999",
+      "bbox": [
+        300,
+        379,
+        400,
+        394
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0107",
+      "bbox": [
+        300,
+        480,
+        425,
+        494
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-190843",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "572 Pine Street, Riverton, ZZ 98462",
+      "bbox": [
+        300,
+        679,
+        620,
+        697
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31669349",
+      "bbox": [
+        300,
+        780,
+        497,
+        794
+      ]
+    }
+  ],
+  "synthetic": true
+}

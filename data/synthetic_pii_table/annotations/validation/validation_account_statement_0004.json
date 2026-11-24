@@ -1,0 +1,90 @@
+{
+  "image_id": "validation_account_statement_0004",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "565 Willow Court, Lakewood, ZZ 11798",
+      "bbox": [
+        260,
+        210,
+        555,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/06/2000",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3557",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-811179",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-994504",
+      "bbox": [
+        260,
+        465,
+        374,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3319",
+      "bbox": [
+        260,
+        513,
+        366,
+        524
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/10/2003",
+      "bbox": [
+        260,
+        561,
+        346,
+        573
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.reed@example.com",
+      "bbox": [
+        260,
+        609,
+        446,
+        623
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

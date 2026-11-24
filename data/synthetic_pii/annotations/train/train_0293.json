@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0293",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "169 Pine Street, Oakridge, ZZ 39859",
+      "bbox": [
+        77,
+        154,
+        497,
+        173
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25289680",
+      "bbox": [
+        77,
+        415,
+        281,
+        428
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-284145",
+      "bbox": [
+        77,
+        506,
+        233,
+        519
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks73@example.com",
+      "bbox": [
+        77,
+        587,
+        389,
+        607
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        75,
+        677,
+        221,
+        697
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/13/1979",
+      "bbox": [
+        77,
+        765,
+        197,
+        780
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0186",
+      "bbox": [
+        77,
+        846,
+        221,
+        859
+      ]
+    }
+  ],
+  "synthetic": true
+}

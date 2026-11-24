@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0286",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        81,
+        156,
+        220,
+        173
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/19/2000",
+      "bbox": [
+        81,
+        238,
+        196,
+        255
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14145804",
+      "bbox": [
+        81,
+        489,
+        306,
+        505
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0114",
+      "bbox": [
+        80,
+        652,
+        223,
+        668
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0067",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0130",
+      "bbox": [
+        84,
+        156,
+        207,
+        170
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-331808",
+      "bbox": [
+        84,
+        246,
+        217,
+        260
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1972",
+      "bbox": [
+        84,
+        407,
+        170,
+        422
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        84,
+        582,
+        229,
+        598
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.collins82@example.com",
+      "bbox": [
+        84,
+        666,
+        373,
+        682
+      ]
+    }
+  ],
+  "synthetic": true
+}

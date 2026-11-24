@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0051",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-2200",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins@sample.org",
+      "bbox": [
+        310,
+        253,
+        519,
+        267
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Brooks",
+      "bbox": [
+        310,
+        296,
+        398,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68991101",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-649626",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "37 Willow Court, Lakewood, ZZ 26821",
+      "bbox": [
+        310,
+        425,
+        595,
+        438
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "107 Willow Court, Franklin, ZZ 67233",
+      "bbox": [
+        310,
+        531,
+        589,
+        544
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/26/1963",
+      "bbox": [
+        310,
+        574,
+        396,
+        586
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-924349",
+      "bbox": [
+        310,
+        617,
+        424,
+        628
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-43817932",
+      "bbox": [
+        310,
+        660,
+        431,
+        671
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins@demo.net",
+      "bbox": [
+        309,
+        703,
+        496,
+        717
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        310,
+        746,
+        398,
+        760
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6758",
+      "bbox": [
+        310,
+        789,
+        416,
+        800
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

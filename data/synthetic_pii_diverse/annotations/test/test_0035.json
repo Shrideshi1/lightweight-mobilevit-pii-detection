@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0035",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/25/1996",
+      "bbox": [
+        88,
+        179,
+        203,
+        196
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0180",
+      "bbox": [
+        106,
+        305,
+        249,
+        321
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.foster16@example.com",
+      "bbox": [
+        74,
+        412,
+        389,
+        434
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "995 Oak Street, Brookfield, ZZ 63419",
+      "bbox": [
+        80,
+        552,
+        461,
+        572
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-298261",
+      "bbox": [
+        88,
+        668,
+        250,
+        684
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-85889643",
+      "bbox": [
+        77,
+        792,
+        303,
+        808
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Foster",
+      "bbox": [
+        86,
+        913,
+        228,
+        930
+      ]
+    }
+  ],
+  "synthetic": true
+}

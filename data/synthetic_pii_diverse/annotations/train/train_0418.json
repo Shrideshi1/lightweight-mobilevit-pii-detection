@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0418",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.foster14@example.com",
+      "bbox": [
+        60,
+        215,
+        325,
+        234
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21292249",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Foster",
+      "bbox": [
+        60,
+        390,
+        172,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "675 Birch Street, Brookfield, ZZ 17831",
+      "bbox": [
+        450,
+        389,
+        790,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-435876",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/14/1970",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0129",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

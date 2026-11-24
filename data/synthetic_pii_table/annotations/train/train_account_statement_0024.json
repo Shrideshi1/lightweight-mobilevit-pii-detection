@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0024",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jamie.reed@example.com",
+      "bbox": [
+        259,
+        210,
+        456,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/12/1977",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        306,
+        367,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-859753",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "517 Pine Road, Riverton, ZZ 32107",
+      "bbox": [
+        260,
+        402,
+        523,
+        415
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9675",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26015233",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0043",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        60,
+        237,
+        144,
+        251
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30887647",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "470 Pine Road, Greenville, ZZ 29549",
+      "bbox": [
+        60,
+        389,
+        336,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6400",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-181668",
+      "bbox": [
+        60,
+        541,
+        174,
+        552
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/22/1991",
+      "bbox": [
+        60,
+        617,
+        146,
+        629
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@demo.net",
+      "bbox": [
+        60,
+        693,
+        244,
+        707
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-400572",
+      "bbox": [
+        60,
+        862,
+        174,
+        873
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@demo.net",
+      "bbox": [
+        60,
+        938,
+        233,
+        951
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Morgan",
+      "bbox": [
+        59,
+        1014,
+        163,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,110 @@
+{
+  "image_id": "train_account_statement_0015",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.brooks@example.com",
+      "bbox": [
+        260,
+        210,
+        467,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/06/1973",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-688069",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1167",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Mitchell",
+      "bbox": [
+        260,
+        402,
+        379,
+        416
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "436 Birch Street, Fairview, ZZ 20323",
+      "bbox": [
+        260,
+        513,
+        535,
+        526
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-671076",
+      "bbox": [
+        260,
+        561,
+        374,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Hayes",
+      "bbox": [
+        260,
+        609,
+        354,
+        623
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-16549255",
+      "bbox": [
+        260,
+        657,
+        381,
+        668
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/12/1989",
+      "bbox": [
+        260,
+        705,
+        346,
+        717
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0020",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "avery.foster69@example.com",
+      "bbox": [
+        57,
+        235,
+        416,
+        257
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        55,
+        403,
+        223,
+        424
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0192",
+      "bbox": [
+        57,
+        493,
+        223,
+        508
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-912772",
+      "bbox": [
+        57,
+        582,
+        237,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/24/1965",
+      "bbox": [
+        57,
+        661,
+        195,
+        678
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "843 Elm Street, Riverton, ZZ 74004",
+      "bbox": [
+        57,
+        745,
+        526,
+        766
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-70768918",
+      "bbox": [
+        57,
+        834,
+        292,
+        849
+      ]
+    }
+  ],
+  "synthetic": true
+}

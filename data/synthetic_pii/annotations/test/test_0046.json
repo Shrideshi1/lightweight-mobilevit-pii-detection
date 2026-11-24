@@ -1,0 +1,49 @@
+{
+  "image_id": "test_0046",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.carter68@example.com",
+      "bbox": [
+        77,
+        156,
+        330,
+        175
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-521386",
+      "bbox": [
+        77,
+        317,
+        219,
+        331
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "397 Maple Street, Oakridge, ZZ 47329",
+      "bbox": [
+        77,
+        398,
+        418,
+        417
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        76,
+        562,
+        202,
+        576
+      ]
+    }
+  ],
+  "synthetic": true
+}

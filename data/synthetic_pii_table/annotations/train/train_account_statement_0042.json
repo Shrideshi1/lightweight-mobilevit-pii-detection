@@ -1,0 +1,50 @@
+{
+  "image_id": "train_account_statement_0042",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jamie Bennett",
+      "bbox": [
+        259,
+        210,
+        366,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/28/1961",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27926857",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@demo.net",
+      "bbox": [
+        260,
+        354,
+        439,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,80 @@
+{
+  "image_id": "test_account_statement_0012",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-93197673",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "34 Maple Drive, Franklin, ZZ 47019",
+      "bbox": [
+        260,
+        258,
+        525,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4280",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-797185",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/27/1969",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        259,
+        450,
+        359,
+        464
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@demo.net",
+      "bbox": [
+        260,
+        498,
+        460,
+        512
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

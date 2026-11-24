@@ -1,0 +1,120 @@
+{
+  "image_id": "validation_account_statement_0010",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-115582",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-58375519",
+      "bbox": [
+        260,
+        258,
+        381,
+        269
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4305",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.turner@sample.org",
+      "bbox": [
+        259,
+        354,
+        457,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/26/1974",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-68904855",
+      "bbox": [
+        260,
+        513,
+        381,
+        524
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-330249",
+      "bbox": [
+        260,
+        561,
+        374,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett@example.com",
+      "bbox": [
+        260,
+        609,
+        481,
+        623
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "704 Willow Court, Franklin, ZZ 23735",
+      "bbox": [
+        260,
+        657,
+        539,
+        670
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9345",
+      "bbox": [
+        260,
+        705,
+        366,
+        716
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/27/1979",
+      "bbox": [
+        260,
+        753,
+        346,
+        765
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

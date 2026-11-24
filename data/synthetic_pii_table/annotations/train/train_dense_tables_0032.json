@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0032",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-1373",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        310,
+        253,
+        403,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-220913",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-96803252",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@demo.net",
+      "bbox": [
+        310,
+        382,
+        476,
+        396
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/02/1990",
+      "bbox": [
+        310,
+        425,
+        396,
+        437
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        309,
+        561,
+        421,
+        575
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-47612108",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "603 Pine Road, Fairview, ZZ 72129",
+      "bbox": [
+        310,
+        647,
+        571,
+        660
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-374142",
+      "bbox": [
+        310,
+        690,
+        424,
+        701
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

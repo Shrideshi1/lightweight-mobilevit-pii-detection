@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0047",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-386923",
+      "bbox": [
+        88,
+        157,
+        223,
+        172
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed65@example.com",
+      "bbox": [
+        88,
+        235,
+        328,
+        254
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0101",
+      "bbox": [
+        88,
+        405,
+        207,
+        419
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "280 Pine Street, Brookfield, ZZ 39201",
+      "bbox": [
+        88,
+        488,
+        407,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        88,
+        661,
+        190,
+        680
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/15/1969",
+      "bbox": [
+        88,
+        745,
+        183,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

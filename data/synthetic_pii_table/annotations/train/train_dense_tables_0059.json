@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0059",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "611 Birch Street, Brookfield, ZZ 53770",
+      "bbox": [
+        310,
+        210,
+        599,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6749",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-70231089",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/11/1977",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-798783",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/13/1978",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "685 Pine Road, Brookfield, ZZ 50070",
+      "bbox": [
+        310,
+        561,
+        585,
+        574
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@demo.net",
+      "bbox": [
+        310,
+        604,
+        484,
+        617
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8125",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        310,
+        690,
+        403,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Turner",
+      "bbox": [
+        310,
+        826,
+        408,
+        840
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-830407",
+      "bbox": [
+        310,
+        869,
+        424,
+        880
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3476",
+      "bbox": [
+        310,
+        912,
+        416,
+        923
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/11/1982",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "619 Pine Road, Fairview, ZZ 27893",
+      "bbox": [
+        310,
+        998,
+        571,
+        1011
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

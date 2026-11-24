@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0029",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-293445",
+      "bbox": [
+        91,
+        183,
+        232,
+        197
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/11/1965",
+      "bbox": [
+        107,
+        301,
+        206,
+        316
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        99,
+        432,
+        224,
+        446
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-51610701",
+      "bbox": [
+        82,
+        553,
+        279,
+        567
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "802 Pine Street, Oakridge, ZZ 26508",
+      "bbox": [
+        76,
+        675,
+        403,
+        694
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        92,
+        791,
+        196,
+        810
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed46@example.com",
+      "bbox": [
+        78,
+        910,
+        333,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

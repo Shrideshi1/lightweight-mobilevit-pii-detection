@@ -1,0 +1,80 @@
+{
+  "image_id": "train_customer_contact_0045",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "454 Cedar Lane, Fairview, ZZ 29916",
+      "bbox": [
+        260,
+        210,
+        532,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/05/1988",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8928",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-259422",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-73013083",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@example.com",
+      "bbox": [
+        260,
+        450,
+        485,
+        464
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Mitchell",
+      "bbox": [
+        260,
+        498,
+        362,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

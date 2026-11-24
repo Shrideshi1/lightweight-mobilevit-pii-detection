@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0161",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/18/1986",
+      "bbox": [
+        103,
+        178,
+        218,
+        195
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        91,
+        305,
+        227,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "746 Birch Street, Riverton, ZZ 28352",
+      "bbox": [
+        107,
+        425,
+        482,
+        445
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan92@example.com",
+      "bbox": [
+        102,
+        549,
+        413,
+        571
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0173",
+      "bbox": [
+        107,
+        674,
+        250,
+        690
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-810448",
+      "bbox": [
+        99,
+        794,
+        261,
+        810
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77936138",
+      "bbox": [
+        102,
+        922,
+        328,
+        938
+      ]
+    }
+  ],
+  "synthetic": true
+}

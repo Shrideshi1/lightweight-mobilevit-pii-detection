@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0332",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "847 Maple Street, Oakridge, ZZ 10357",
+      "bbox": [
+        94,
+        176,
+        384,
+        192
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/1977",
+      "bbox": [
+        93,
+        312,
+        178,
+        324
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.bennett70@example.com",
+      "bbox": [
+        106,
+        430,
+        348,
+        446
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0119",
+      "bbox": [
+        86,
+        539,
+        191,
+        551
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49293930",
+      "bbox": [
+        97,
+        666,
+        264,
+        678
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        110,
+        774,
+        222,
+        790
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-249686",
+      "bbox": [
+        106,
+        911,
+        226,
+        923
+      ]
+    }
+  ],
+  "synthetic": true
+}

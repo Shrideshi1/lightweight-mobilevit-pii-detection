@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0002",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9255",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-79427878",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "815 Birch Street, Brookfield, ZZ 70247",
+      "bbox": [
+        310,
+        296,
+        599,
+        309
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-492887",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        309,
+        382,
+        422,
+        396
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.mitchell@example.com",
+      "bbox": [
+        310,
+        425,
+        549,
+        439
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-29058950",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan@demo.net",
+      "bbox": [
+        310,
+        604,
+        490,
+        618
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/23/1995",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4502",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        310,
+        733,
+        391,
+        744
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "17 Willow Court, Fairview, ZZ 77513",
+      "bbox": [
+        310,
+        776,
+        582,
+        789
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Hayes",
+      "bbox": [
+        309,
+        912,
+        409,
+        926
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-24633684",
+      "bbox": [
+        310,
+        955,
+        431,
+        966
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-933907",
+      "bbox": [
+        310,
+        998,
+        424,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

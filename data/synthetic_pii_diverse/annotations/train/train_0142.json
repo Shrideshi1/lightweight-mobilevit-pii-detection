@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0142",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan12@example.com",
+      "bbox": [
+        60,
+        215,
+        358,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "220 Lake Street, Riverton, ZZ 53716",
+      "bbox": [
+        450,
+        215,
+        790,
+        233
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-476351",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        450,
+        390,
+        583,
+        409
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-88358712",
+      "bbox": [
+        60,
+        566,
+        267,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/15/1962",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0126",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

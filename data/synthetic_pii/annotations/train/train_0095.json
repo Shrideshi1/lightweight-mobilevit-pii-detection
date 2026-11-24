@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0095",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.bennett58@example.com",
+      "bbox": [
+        69,
+        155,
+        425,
+        176
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-63103235",
+      "bbox": [
+        69,
+        237,
+        293,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-912113",
+      "bbox": [
+        69,
+        400,
+        241,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Bennett",
+      "bbox": [
+        69,
+        480,
+        241,
+        495
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/03/1995",
+      "bbox": [
+        69,
+        564,
+        201,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        69,
+        646,
+        227,
+        660
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "715 Cedar Street, Fairview, ZZ 93204",
+      "bbox": [
+        69,
+        809,
+        544,
+        829
+      ]
+    }
+  ],
+  "synthetic": true
+}

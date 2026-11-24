@@ -1,0 +1,70 @@
+{
+  "image_id": "train_colored_forms_0046",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19641848",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-434205",
+      "bbox": [
+        60,
+        313,
+        174,
+        324
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "745 Cedar Lane, Lakewood, ZZ 38589",
+      "bbox": [
+        60,
+        389,
+        346,
+        402
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9046",
+      "bbox": [
+        60,
+        465,
+        166,
+        476
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        60,
+        541,
+        162,
+        555
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@example.com",
+      "bbox": [
+        60,
+        617,
+        269,
+        631
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0399",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Carter",
+      "bbox": [
+        300,
+        180,
+        407,
+        192
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.carter48@example.com",
+      "bbox": [
+        300,
+        279,
+        541,
+        296
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0158",
+      "bbox": [
+        300,
+        380,
+        412,
+        392
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-124566",
+      "bbox": [
+        300,
+        480,
+        427,
+        492
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "924 Willow Street, Riverton, ZZ 27086",
+      "bbox": [
+        300,
+        579,
+        604,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/21/1961",
+      "bbox": [
+        300,
+        679,
+        390,
+        692
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53055523",
+      "bbox": [
+        300,
+        780,
+        477,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

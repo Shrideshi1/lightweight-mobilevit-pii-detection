@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0010",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/19/1976",
+      "bbox": [
+        77,
+        157,
+        173,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-29840146",
+      "bbox": [
+        77,
+        328,
+        268,
+        342
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        76,
+        495,
+        196,
+        514
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-771579",
+      "bbox": [
+        77,
+        575,
+        218,
+        590
+      ]
+    }
+  ],
+  "synthetic": true
+}

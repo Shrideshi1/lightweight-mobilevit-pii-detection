@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0274",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.rivera63@example.com",
+      "bbox": [
+        59,
+        154,
+        387,
+        174
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "814 Birch Street, Fairview, ZZ 98798",
+      "bbox": [
+        59,
+        325,
+        513,
+        344
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        59,
+        411,
+        210,
+        425
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-112757",
+      "bbox": [
+        59,
+        501,
+        223,
+        515
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        59,
+        663,
+        211,
+        678
+      ]
+    }
+  ],
+  "synthetic": true
+}

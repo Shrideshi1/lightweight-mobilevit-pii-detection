@@ -1,0 +1,150 @@
+{
+  "image_id": "validation_customer_contact_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "768 Pine Road, Franklin, ZZ 57711",
+      "bbox": [
+        260,
+        210,
+        518,
+        223
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.parker@example.com",
+      "bbox": [
+        259,
+        258,
+        471,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-205856",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5404",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        260,
+        402,
+        369,
+        416
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40272887",
+      "bbox": [
+        260,
+        450,
+        381,
+        461
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed@sample.org",
+      "bbox": [
+        260,
+        591,
+        439,
+        605
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-78632051",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/20/1991",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-955370",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "751 Willow Court, Brookfield, ZZ 70532",
+      "bbox": [
+        260,
+        783,
+        555,
+        796
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "751 Maple Drive, Fairview, ZZ 14222",
+      "bbox": [
+        260,
+        894,
+        537,
+        908
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/28/1962",
+      "bbox": [
+        260,
+        942,
+        346,
+        954
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@sample.org",
+      "bbox": [
+        259,
+        990,
+        464,
+        1004
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

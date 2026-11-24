@@ -1,0 +1,80 @@
+{
+  "image_id": "test_account_statement_0010",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "434 Maple Drive, Riverton, ZZ 53656",
+      "bbox": [
+        260,
+        210,
+        539,
+        224
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        260,
+        258,
+        358,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3528",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.bennett@sample.org",
+      "bbox": [
+        260,
+        354,
+        488,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-44113832",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-186852",
+      "bbox": [
+        260,
+        450,
+        374,
+        461
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/23/1971",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

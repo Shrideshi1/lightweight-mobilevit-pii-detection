@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0042",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        78,
+        156,
+        219,
+        176
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        77,
+        327,
+        203,
+        341
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett77@example.com",
+      "bbox": [
+        78,
+        416,
+        378,
+        436
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/03/1972",
+      "bbox": [
+        78,
+        496,
+        178,
+        511
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-82208372",
+      "bbox": [
+        78,
+        577,
+        276,
+        591
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-941172",
+      "bbox": [
+        78,
+        751,
+        218,
+        765
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0225",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0118",
+      "bbox": [
+        58,
+        156,
+        209,
+        170
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "547 Maple Street, Fairview, ZZ 76832",
+      "bbox": [
+        58,
+        335,
+        512,
+        355
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-87249165",
+      "bbox": [
+        58,
+        416,
+        273,
+        430
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1982",
+      "bbox": [
+        58,
+        497,
+        184,
+        512
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-381992",
+      "bbox": [
+        58,
+        663,
+        222,
+        677
+      ]
+    }
+  ],
+  "synthetic": true
+}

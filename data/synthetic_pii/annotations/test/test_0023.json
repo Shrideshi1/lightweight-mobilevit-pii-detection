@@ -1,0 +1,69 @@
+{
+  "image_id": "test_0023",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77453735",
+      "bbox": [
+        55,
+        158,
+        268,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-544148",
+      "bbox": [
+        55,
+        240,
+        210,
+        255
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1993",
+      "bbox": [
+        55,
+        328,
+        160,
+        343
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "203 Lake Street, Riverton, ZZ 19075",
+      "bbox": [
+        55,
+        414,
+        395,
+        434
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        55,
+        494,
+        183,
+        515
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0127",
+      "bbox": [
+        55,
+        747,
+        185,
+        762
+      ]
+    }
+  ],
+  "synthetic": true
+}

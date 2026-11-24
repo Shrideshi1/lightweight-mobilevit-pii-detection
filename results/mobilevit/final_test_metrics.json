@@ -1,0 +1,112 @@
+{
+  "model_path": "app/mobilevit_pii_final.pth",
+  "selected_epoch": 4,
+  "test_documents": 195,
+  "test_pii_regions": 1455,
+  "nms_iou_threshold": 0.5,
+  "matching_iou_threshold": 0.5,
+  "results": {
+    "Primary": {
+      "confidence_threshold": 0.8,
+      "per_dataset": {
+        "Original": {
+          "Documents": 60,
+          "PII Regions": 341,
+          "TP": 321,
+          "FP": 125,
+          "FN": 20,
+          "Precision": 0.7197309417040358,
+          "Recall": 0.9413489736070382,
+          "F1": 0.8157560355781448,
+          "F2": 0.8867403314917127
+        },
+        "Diverse": {
+          "Documents": 75,
+          "PII Regions": 525,
+          "TP": 500,
+          "FP": 51,
+          "FN": 25,
+          "Precision": 0.9074410163339383,
+          "Recall": 0.9523809523809523,
+          "F1": 0.929368029739777,
+          "F2": 0.9430403621274991
+        },
+        "Table": {
+          "Documents": 60,
+          "PII Regions": 589,
+          "TP": 481,
+          "FP": 184,
+          "FN": 108,
+          "Precision": 0.7233082706766917,
+          "Recall": 0.8166383701188455,
+          "F1": 0.7671451355661882,
+          "F2": 0.7960940086064218
+        }
+      },
+      "combined": {
+        "Documents": 195,
+        "PII Regions": 1455,
+        "TP": 1302,
+        "FP": 360,
+        "FN": 153,
+        "Precision": 0.7833935018050542,
+        "Recall": 0.8948453608247423,
+        "F1": 0.8354186717998076,
+        "F2": 0.8700882117080995
+      },
+      "macro_f1": 0.83742306696137
+    },
+    "Privacy-focused": {
+      "confidence_threshold": 0.75,
+      "per_dataset": {
+        "Original": {
+          "Documents": 60,
+          "PII Regions": 341,
+          "TP": 327,
+          "FP": 165,
+          "FN": 14,
+          "Precision": 0.6646341463414634,
+          "Recall": 0.9589442815249267,
+          "F1": 0.7851140456182473,
+          "F2": 0.880926724137931
+        },
+        "Diverse": {
+          "Documents": 75,
+          "PII Regions": 525,
+          "TP": 513,
+          "FP": 106,
+          "FN": 12,
+          "Precision": 0.8287560581583199,
+          "Recall": 0.9771428571428571,
+          "F1": 0.8968531468531469,
+          "F2": 0.9433615299742553
+        },
+        "Table": {
+          "Documents": 60,
+          "PII Regions": 589,
+          "TP": 504,
+          "FP": 258,
+          "FN": 85,
+          "Precision": 0.6614173228346457,
+          "Recall": 0.8556876061120543,
+          "F1": 0.7461139896373057,
+          "F2": 0.8082103912764592
+        }
+      },
+      "combined": {
+        "Documents": 195,
+        "PII Regions": 1455,
+        "TP": 1344,
+        "FP": 529,
+        "FN": 111,
+        "Precision": 0.7175654030966364,
+        "Recall": 0.9237113402061856,
+        "F1": 0.8076923076923077,
+        "F2": 0.8735213830755232
+      },
+      "macro_f1": 0.8093603940362333
+    }
+  },
+  "test_evaluation_completed": true,
+  "evaluation_seconds": 65.74810361862183
+}

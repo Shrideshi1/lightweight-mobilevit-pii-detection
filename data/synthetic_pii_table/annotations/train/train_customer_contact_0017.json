@@ -1,0 +1,50 @@
+{
+  "image_id": "train_customer_contact_0017",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-46182427",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/13/1967",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "792 Willow Court, Franklin, ZZ 83712",
+      "bbox": [
+        260,
+        306,
+        539,
+        319
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3676",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0291",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "239 Maple Street, Fairview, ZZ 56428",
+      "bbox": [
+        84,
+        154,
+        451,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13724162",
+      "bbox": [
+        84,
+        238,
+        257,
+        249
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-328252",
+      "bbox": [
+        84,
+        566,
+        217,
+        577
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster79@example.com",
+      "bbox": [
+        84,
+        652,
+        350,
+        669
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        83,
+        736,
+        206,
+        751
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/25/1982",
+      "bbox": [
+        84,
+        900,
+        186,
+        912
+      ]
+    }
+  ],
+  "synthetic": true
+}

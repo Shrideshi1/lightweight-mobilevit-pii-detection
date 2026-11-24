@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0002",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0115",
+      "bbox": [
+        66,
+        180,
+        189,
+        194
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/04/1967",
+      "bbox": [
+        99,
+        300,
+        199,
+        315
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster76@example.com",
+      "bbox": [
+        75,
+        423,
+        341,
+        442
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        86,
+        540,
+        202,
+        559
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81299814",
+      "bbox": [
+        97,
+        676,
+        294,
+        690
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "542 Willow Street, Brookfield, ZZ 63565",
+      "bbox": [
+        100,
+        796,
+        452,
+        814
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-828649",
+      "bbox": [
+        73,
+        928,
+        214,
+        942
+      ]
+    }
+  ],
+  "synthetic": true
+}

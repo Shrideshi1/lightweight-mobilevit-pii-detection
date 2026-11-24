@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0014",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/12/1968",
+      "bbox": [
+        83,
+        157,
+        174,
+        170
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        83,
+        246,
+        207,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "115 Cedar Street, Oakridge, ZZ 70145",
+      "bbox": [
+        83,
+        330,
+        396,
+        348
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-616767",
+      "bbox": [
+        83,
+        499,
+        217,
+        513
+      ]
+    }
+  ],
+  "synthetic": true
+}

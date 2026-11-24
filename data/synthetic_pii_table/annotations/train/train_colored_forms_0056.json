@@ -1,0 +1,80 @@
+{
+  "image_id": "train_colored_forms_0056",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@sample.org",
+      "bbox": [
+        60,
+        237,
+        239,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Bennett",
+      "bbox": [
+        59,
+        313,
+        172,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26516100",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-354906",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "187 Birch Street, Fairview, ZZ 23740",
+      "bbox": [
+        60,
+        541,
+        335,
+        554
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3471",
+      "bbox": [
+        60,
+        617,
+        166,
+        628
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/02/2000",
+      "bbox": [
+        60,
+        693,
+        146,
+        705
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

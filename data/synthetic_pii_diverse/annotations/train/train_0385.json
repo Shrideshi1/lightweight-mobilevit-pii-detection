@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0385",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        60,
+        216,
+        186,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/12/2002",
+      "bbox": [
+        450,
+        215,
+        553,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "568 Cedar Street, Brookfield, ZZ 63004",
+      "bbox": [
+        60,
+        389,
+        392,
+        405
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes13@example.com",
+      "bbox": [
+        450,
+        390,
+        734,
+        409
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-970180",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91575077",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0155",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

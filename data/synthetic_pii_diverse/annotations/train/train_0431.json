@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0431",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        100,
+        177,
+        235,
+        196
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan56@example.com",
+      "bbox": [
+        89,
+        305,
+        380,
+        324
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/20/1982",
+      "bbox": [
+        99,
+        424,
+        199,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "847 Birch Street, Oakridge, ZZ 92914",
+      "bbox": [
+        68,
+        552,
+        400,
+        571
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-768806",
+      "bbox": [
+        87,
+        677,
+        228,
+        691
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35597031",
+      "bbox": [
+        97,
+        803,
+        294,
+        817
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0138",
+      "bbox": [
+        86,
+        921,
+        211,
+        935
+      ]
+    }
+  ],
+  "synthetic": true
+}

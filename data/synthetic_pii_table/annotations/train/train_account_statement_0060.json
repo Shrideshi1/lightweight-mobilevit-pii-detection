@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0060",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "291 Oak Avenue, Fairview, ZZ 14942",
+      "bbox": [
+        260,
+        210,
+        537,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7980",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@sample.org",
+      "bbox": [
+        260,
+        306,
+        456,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/26/1967",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-74153643",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        450,
+        367,
+        464
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-157545",
+      "bbox": [
+        260,
+        498,
+        374,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

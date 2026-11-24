@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0249",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52391512",
+      "bbox": [
+        300,
+        182,
+        577,
+        201
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1986",
+      "bbox": [
+        300,
+        281,
+        439,
+        302
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett60@example.com",
+      "bbox": [
+        300,
+        381,
+        700,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-213421",
+      "bbox": [
+        300,
+        482,
+        498,
+        501
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "626 Elm Street, Fairview, ZZ 86674",
+      "bbox": [
+        300,
+        581,
+        756,
+        605
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Bennett",
+      "bbox": [
+        300,
+        681,
+        479,
+        707
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0160",
+      "bbox": [
+        300,
+        782,
+        474,
+        801
+      ]
+    }
+  ],
+  "synthetic": true
+}

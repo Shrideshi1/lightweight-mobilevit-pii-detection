@@ -1,0 +1,60 @@
+{
+  "image_id": "test_account_statement_0007",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-247817",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/21/1975",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6660",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.mitchell@example.com",
+      "bbox": [
+        260,
+        354,
+        482,
+        368
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "221 Pine Road, Franklin, ZZ 84907",
+      "bbox": [
+        260,
+        402,
+        518,
+        415
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

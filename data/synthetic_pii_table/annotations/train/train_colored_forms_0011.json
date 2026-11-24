@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0011",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-95643989",
+      "bbox": [
+        60,
+        237,
+        181,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan@demo.net",
+      "bbox": [
+        60,
+        313,
+        267,
+        327
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "670 Birch Street, Lakewood, ZZ 42067",
+      "bbox": [
+        60,
+        389,
+        349,
+        402
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Brooks",
+      "bbox": [
+        59,
+        465,
+        158,
+        479
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

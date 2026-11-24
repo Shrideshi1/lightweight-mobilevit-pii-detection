@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0206",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "830 Birch Street, Fairview, ZZ 32934",
+      "bbox": [
+        113,
+        180,
+        503,
+        202
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/21/1965",
+      "bbox": [
+        113,
+        301,
+        231,
+        318
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-99681920",
+      "bbox": [
+        74,
+        421,
+        314,
+        438
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.carter88@example.com",
+      "bbox": [
+        95,
+        538,
+        409,
+        562
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-406628",
+      "bbox": [
+        115,
+        662,
+        290,
+        679
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Carter",
+      "bbox": [
+        89,
+        781,
+        226,
+        803
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0178",
+      "bbox": [
+        95,
+        892,
+        242,
+        909
+      ]
+    }
+  ],
+  "synthetic": true
+}

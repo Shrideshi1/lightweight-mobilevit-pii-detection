@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0126",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.collins98@example.com",
+      "bbox": [
+        300,
+        181,
+        697,
+        207
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        300,
+        281,
+        470,
+        301
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0132",
+      "bbox": [
+        300,
+        382,
+        474,
+        401
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/24/1979",
+      "bbox": [
+        300,
+        481,
+        440,
+        502
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-69184738",
+      "bbox": [
+        300,
+        582,
+        577,
+        601
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-787821",
+      "bbox": [
+        300,
+        682,
+        498,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "740 Birch Street, Brookfield, ZZ 91191",
+      "bbox": [
+        300,
+        780,
+        783,
+        804
+      ]
+    }
+  ],
+  "synthetic": true
+}

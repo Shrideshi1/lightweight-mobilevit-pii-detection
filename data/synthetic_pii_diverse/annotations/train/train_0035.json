@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "229 Birch Street, Oakridge, ZZ 37803",
+      "bbox": [
+        78,
+        177,
+        410,
+        196
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/25/1978",
+      "bbox": [
+        108,
+        300,
+        207,
+        315
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-17458442",
+      "bbox": [
+        66,
+        428,
+        263,
+        442
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0167",
+      "bbox": [
+        94,
+        554,
+        219,
+        568
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-625668",
+      "bbox": [
+        68,
+        679,
+        209,
+        693
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins79@example.com",
+      "bbox": [
+        115,
+        807,
+        385,
+        826
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        73,
+        929,
+        189,
+        948
+      ]
+    }
+  ],
+  "synthetic": true
+}

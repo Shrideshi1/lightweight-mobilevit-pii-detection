@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0165",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0103",
+      "bbox": [
+        79,
+        237,
+        237,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-895785",
+      "bbox": [
+        79,
+        403,
+        251,
+        417
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.rivera54@example.com",
+      "bbox": [
+        79,
+        487,
+        435,
+        508
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Rivera",
+      "bbox": [
+        79,
+        667,
+        251,
+        688
+      ]
+    }
+  ],
+  "synthetic": true
+}

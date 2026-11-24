@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0404",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "439 Elm Street, Brookfield, ZZ 11991",
+      "bbox": [
+        83,
+        183,
+        361,
+        197
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        107,
+        307,
+        209,
+        319
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-126374",
+      "bbox": [
+        111,
+        428,
+        231,
+        440
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0116",
+      "bbox": [
+        97,
+        551,
+        202,
+        563
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster23@example.com",
+      "bbox": [
+        104,
+        666,
+        331,
+        682
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/10/1961",
+      "bbox": [
+        105,
+        784,
+        190,
+        796
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-77077461",
+      "bbox": [
+        68,
+        907,
+        235,
+        919
+      ]
+    }
+  ],
+  "synthetic": true
+}

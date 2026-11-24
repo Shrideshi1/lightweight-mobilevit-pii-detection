@@ -1,0 +1,110 @@
+{
+  "image_id": "train_colored_forms_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        60,
+        237,
+        164,
+        251
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/08/1964",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "892 Pine Road, Franklin, ZZ 76890",
+      "bbox": [
+        60,
+        389,
+        318,
+        402
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-105075",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1038",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-13877061",
+      "bbox": [
+        60,
+        617,
+        181,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1031",
+      "bbox": [
+        60,
+        756,
+        166,
+        767
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "614 Birch Street, Greenville, ZZ 38659",
+      "bbox": [
+        60,
+        832,
+        350,
+        845
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61680558",
+      "bbox": [
+        60,
+        908,
+        181,
+        919
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-148347",
+      "bbox": [
+        60,
+        984,
+        174,
+        995
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

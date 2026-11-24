@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0148",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-131359",
+      "bbox": [
+        88,
+        157,
+        210,
+        170
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/18/1986",
+      "bbox": [
+        88,
+        246,
+        170,
+        258
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.collins35@example.com",
+      "bbox": [
+        87,
+        330,
+        329,
+        347
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "438 Elm Street, Fairview, ZZ 97889",
+      "bbox": [
+        88,
+        667,
+        360,
+        683
+      ]
+    }
+  ],
+  "synthetic": true
+}

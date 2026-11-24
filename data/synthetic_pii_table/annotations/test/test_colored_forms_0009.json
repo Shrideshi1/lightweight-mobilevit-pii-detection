@@ -1,0 +1,70 @@
+{
+  "image_id": "test_colored_forms_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Reed",
+      "bbox": [
+        60,
+        237,
+        145,
+        251
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "933 Maple Drive, Greenville, ZZ 83978",
+      "bbox": [
+        60,
+        313,
+        351,
+        327
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.mitchell@demo.net",
+      "bbox": [
+        59,
+        389,
+        253,
+        403
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/09/1988",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-77182551",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-287445",
+      "bbox": [
+        60,
+        617,
+        174,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

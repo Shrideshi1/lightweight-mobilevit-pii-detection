@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0246",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-679319",
+      "bbox": [
+        300,
+        182,
+        498,
+        201
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        300,
+        282,
+        474,
+        301
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/21/1995",
+      "bbox": [
+        300,
+        381,
+        440,
+        401
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Rivera",
+      "bbox": [
+        300,
+        481,
+        451,
+        507
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95055662",
+      "bbox": [
+        300,
+        582,
+        576,
+        601
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.rivera16@example.com",
+      "bbox": [
+        300,
+        681,
+        653,
+        707
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "772 Cedar Street, Brookfield, ZZ 15398",
+      "bbox": [
+        300,
+        781,
+        789,
+        805
+      ]
+    }
+  ],
+  "synthetic": true
+}

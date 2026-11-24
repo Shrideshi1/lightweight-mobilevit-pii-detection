@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0047",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "378 Oak Street, Oakridge, ZZ 55247",
+      "bbox": [
+        93,
+        177,
+        417,
+        196
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        72,
+        303,
+        197,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.foster41@example.com",
+      "bbox": [
+        113,
+        418,
+        380,
+        437
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/24/2003",
+      "bbox": [
+        112,
+        545,
+        212,
+        560
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-40448988",
+      "bbox": [
+        83,
+        669,
+        280,
+        683
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Foster",
+      "bbox": [
+        83,
+        784,
+        203,
+        798
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-864233",
+      "bbox": [
+        70,
+        910,
+        211,
+        924
+      ]
+    }
+  ],
+  "synthetic": true
+}

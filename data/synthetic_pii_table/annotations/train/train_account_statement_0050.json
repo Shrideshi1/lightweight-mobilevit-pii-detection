@@ -1,0 +1,60 @@
+{
+  "image_id": "train_account_statement_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jamie.turner@demo.net",
+      "bbox": [
+        259,
+        210,
+        439,
+        224
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/28/1988",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Morgan",
+      "bbox": [
+        260,
+        306,
+        358,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-942240",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-29382215",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

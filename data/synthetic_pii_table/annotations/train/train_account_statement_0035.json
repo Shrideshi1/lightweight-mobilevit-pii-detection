@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        260,
+        210,
+        367,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-729949",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-16263430",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.hayes@example.com",
+      "bbox": [
+        260,
+        354,
+        456,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/21/1966",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4243",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "276 Willow Court, Lakewood, ZZ 91246",
+      "bbox": [
+        260,
+        498,
+        555,
+        511
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

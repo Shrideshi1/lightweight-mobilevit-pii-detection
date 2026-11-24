@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0242",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/26/2002",
+      "bbox": [
+        87,
+        155,
+        189,
+        167
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-365276",
+      "bbox": [
+        87,
+        326,
+        220,
+        338
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Rivera",
+      "bbox": [
+        87,
+        493,
+        220,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-58731402",
+      "bbox": [
+        87,
+        664,
+        260,
+        675
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "520 Cedar Street, Fairview, ZZ 84635",
+      "bbox": [
+        87,
+        750,
+        454,
+        766
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        87,
+        923,
+        209,
+        934
+      ]
+    }
+  ],
+  "synthetic": true
+}

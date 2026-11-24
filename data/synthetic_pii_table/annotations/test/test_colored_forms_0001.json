@@ -1,0 +1,80 @@
+{
+  "image_id": "test_colored_forms_0001",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "117 Cedar Lane, Riverton, ZZ 34126",
+      "bbox": [
+        60,
+        237,
+        335,
+        250
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/12/1960",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-800437",
+      "bbox": [
+        60,
+        389,
+        174,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        60,
+        465,
+        159,
+        479
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan@example.com",
+      "bbox": [
+        59,
+        541,
+        286,
+        555
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-77186790",
+      "bbox": [
+        60,
+        617,
+        181,
+        628
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3428",
+      "bbox": [
+        60,
+        693,
+        166,
+        704
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0062",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "quinn.rivera46@example.com",
+      "bbox": [
+        74,
+        177,
+        280,
+        193
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        76,
+        302,
+        172,
+        313
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Rivera",
+      "bbox": [
+        79,
+        423,
+        172,
+        437
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1993",
+      "bbox": [
+        80,
+        555,
+        157,
+        566
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "254 Maple Street, Riverton, ZZ 31067",
+      "bbox": [
+        98,
+        679,
+        360,
+        695
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73252851",
+      "bbox": [
+        74,
+        807,
+        231,
+        818
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-571914",
+      "bbox": [
+        72,
+        933,
+        187,
+        944
+      ]
+    }
+  ],
+  "synthetic": true
+}

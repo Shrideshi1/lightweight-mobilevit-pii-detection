@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0033",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "475 Lake Street, Brookfield, ZZ 60804",
+      "bbox": [
+        70,
+        156,
+        374,
+        171
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        70,
+        248,
+        188,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan76@example.com",
+      "bbox": [
+        70,
+        509,
+        326,
+        526
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0151",
+      "bbox": [
+        70,
+        676,
+        182,
+        688
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-21782084",
+      "bbox": [
+        70,
+        759,
+        247,
+        771
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/12/1965",
+      "bbox": [
+        70,
+        837,
+        160,
+        850
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-997989",
+      "bbox": [
+        70,
+        917,
+        197,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

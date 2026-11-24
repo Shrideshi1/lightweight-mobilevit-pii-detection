@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0247",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "323 Maple Street, Brookfield, ZZ 55217",
+      "bbox": [
+        60,
+        214,
+        392,
+        232
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0177",
+      "bbox": [
+        450,
+        216,
+        581,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.carter38@example.com",
+      "bbox": [
+        60,
+        390,
+        333,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/11/1998",
+      "bbox": [
+        450,
+        390,
+        553,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-401494",
+      "bbox": [
+        60,
+        566,
+        209,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Carter",
+      "bbox": [
+        450,
+        566,
+        563,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-64213257",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

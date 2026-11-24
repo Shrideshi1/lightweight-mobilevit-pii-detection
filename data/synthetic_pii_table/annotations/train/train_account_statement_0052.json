@@ -1,0 +1,90 @@
+{
+  "image_id": "train_account_statement_0052",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22876469",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.mitchell@example.com",
+      "bbox": [
+        260,
+        258,
+        477,
+        272
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/09/1995",
+      "bbox": [
+        260,
+        306,
+        346,
+        318
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "816 Oak Avenue, Riverton, ZZ 45556",
+      "bbox": [
+        260,
+        354,
+        539,
+        367
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        260,
+        495,
+        344,
+        509
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "356 Pine Road, Fairview, ZZ 16193",
+      "bbox": [
+        260,
+        543,
+        521,
+        556
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/20/1960",
+      "bbox": [
+        260,
+        591,
+        346,
+        603
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.reed@example.com",
+      "bbox": [
+        260,
+        639,
+        445,
+        653
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

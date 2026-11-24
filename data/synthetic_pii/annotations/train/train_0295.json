@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0295",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-418854",
+      "bbox": [
+        70,
+        246,
+        212,
+        260
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        70,
+        419,
+        196,
+        438
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/08/1980",
+      "bbox": [
+        70,
+        505,
+        166,
+        519
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        70,
+        590,
+        189,
+        604
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan35@example.com",
+      "bbox": [
+        70,
+        755,
+        340,
+        774
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "422 Elm Street, Oakridge, ZZ 22499",
+      "bbox": [
+        70,
+        834,
+        379,
+        853
+      ]
+    }
+  ],
+  "synthetic": true
+}

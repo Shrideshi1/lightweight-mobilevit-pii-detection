@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0361",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        60,
+        216,
+        191,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.morgan35@example.com",
+      "bbox": [
+        450,
+        215,
+        768,
+        234
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        60,
+        391,
+        208,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "804 Cedar Street, Fairview, ZZ 50470",
+      "bbox": [
+        450,
+        389,
+        784,
+        407
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-442737",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/23/1961",
+      "bbox": [
+        450,
+        565,
+        555,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67696406",
+      "bbox": [
+        60,
+        741,
+        267,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

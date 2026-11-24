@@ -1,0 +1,160 @@
+{
+  "image_id": "validation_dense_tables_0006",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett@example.com",
+      "bbox": [
+        310,
+        210,
+        548,
+        224
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-370117",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        310,
+        296,
+        408,
+        310
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-90460019",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2195",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.parker@demo.net",
+      "bbox": [
+        309,
+        518,
+        491,
+        532
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1998",
+      "bbox": [
+        310,
+        561,
+        396,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85779887",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2380",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9508",
+      "bbox": [
+        310,
+        783,
+        416,
+        794
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80921571",
+      "bbox": [
+        310,
+        826,
+        431,
+        837
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        309,
+        869,
+        419,
+        883
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-684376",
+      "bbox": [
+        310,
+        912,
+        424,
+        923
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins@sample.org",
+      "bbox": [
+        310,
+        955,
+        503,
+        969
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/15/1969",
+      "bbox": [
+        310,
+        998,
+        396,
+        1010
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

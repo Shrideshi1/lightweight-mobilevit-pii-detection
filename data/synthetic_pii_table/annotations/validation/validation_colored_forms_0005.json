@@ -1,0 +1,110 @@
+{
+  "image_id": "validation_colored_forms_0005",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "428 Cedar Lane, Fairview, ZZ 65143",
+      "bbox": [
+        60,
+        237,
+        332,
+        250
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/04/1971",
+      "bbox": [
+        60,
+        313,
+        146,
+        325
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7695",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Hayes",
+      "bbox": [
+        59,
+        465,
+        156,
+        479
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33731557",
+      "bbox": [
+        60,
+        541,
+        181,
+        552
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.collins@demo.net",
+      "bbox": [
+        60,
+        617,
+        229,
+        631
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-206352",
+      "bbox": [
+        60,
+        693,
+        174,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/13/1999",
+      "bbox": [
+        60,
+        862,
+        146,
+        874
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Brooks",
+      "bbox": [
+        59,
+        938,
+        164,
+        952
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@demo.net",
+      "bbox": [
+        60,
+        1014,
+        242,
+        1028
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0360",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes52@example.com",
+      "bbox": [
+        300,
+        179,
+        555,
+        196
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-543403",
+      "bbox": [
+        300,
+        280,
+        427,
+        292
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        300,
+        380,
+        411,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "978 Elm Street, Brookfield, ZZ 16884",
+      "bbox": [
+        300,
+        479,
+        610,
+        495
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/17/1989",
+      "bbox": [
+        300,
+        579,
+        390,
+        592
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25881873",
+      "bbox": [
+        300,
+        680,
+        478,
+        692
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0154",
+      "bbox": [
+        300,
+        780,
+        412,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

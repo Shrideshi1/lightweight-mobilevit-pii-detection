@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0009",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        58,
+        155,
+        209,
+        174
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-180152",
+      "bbox": [
+        58,
+        243,
+        222,
+        257
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.morgan18@example.com",
+      "bbox": [
+        58,
+        494,
+        386,
+        514
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "104 Maple Street, Oakridge, ZZ 12690",
+      "bbox": [
+        58,
+        581,
+        512,
+        601
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        58,
+        758,
+        210,
+        772
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/04/1972",
+      "bbox": [
+        58,
+        842,
+        184,
+        857
+      ]
+    }
+  ],
+  "synthetic": true
+}

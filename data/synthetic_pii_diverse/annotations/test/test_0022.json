@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0022",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "226 Lake Street, Fairview, ZZ 52108",
+      "bbox": [
+        60,
+        215,
+        398,
+        233
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-15836297",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/01/1961",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-934574",
+      "bbox": [
+        450,
+        391,
+        599,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Foster",
+      "bbox": [
+        60,
+        566,
+        197,
+        584
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0145",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.foster87@example.com",
+      "bbox": [
+        60,
+        740,
+        359,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_account_statement_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/07/1974",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3949",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-60531063",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "763 Pine Road, Lakewood, ZZ 43100",
+      "bbox": [
+        260,
+        354,
+        535,
+        367
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-579562",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,60 @@
+{
+  "image_id": "train_colored_forms_0048",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-570629",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-52070721",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        59,
+        389,
+        159,
+        403
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/24/1983",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8042",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

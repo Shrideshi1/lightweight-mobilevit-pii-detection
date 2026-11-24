@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0037",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        60,
+        215,
+        174,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/26/1994",
+      "bbox": [
+        450,
+        215,
+        554,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.parker34@example.com",
+      "bbox": [
+        60,
+        390,
+        332,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0183",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-575767",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-53497689",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "936 Cedar Street, Brookfield, ZZ 85048",
+      "bbox": [
+        60,
+        739,
+        392,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

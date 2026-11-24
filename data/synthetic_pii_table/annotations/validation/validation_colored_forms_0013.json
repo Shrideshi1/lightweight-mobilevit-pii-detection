@@ -1,0 +1,60 @@
+{
+  "image_id": "validation_colored_forms_0013",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.brooks@example.com",
+      "bbox": [
+        60,
+        237,
+        289,
+        251
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7506",
+      "bbox": [
+        60,
+        313,
+        166,
+        324
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91793181",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1978",
+      "bbox": [
+        60,
+        465,
+        146,
+        477
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "504 Oak Avenue, Franklin, ZZ 77364",
+      "bbox": [
+        60,
+        541,
+        335,
+        554
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

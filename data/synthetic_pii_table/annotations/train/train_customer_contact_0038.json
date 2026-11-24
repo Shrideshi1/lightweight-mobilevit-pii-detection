@@ -1,0 +1,50 @@
+{
+  "image_id": "train_customer_contact_0038",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.mitchell@sample.org",
+      "bbox": [
+        260,
+        210,
+        459,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "358 Cedar Lane, Lakewood, ZZ 39060",
+      "bbox": [
+        260,
+        258,
+        546,
+        271
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-514077",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/01/1977",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

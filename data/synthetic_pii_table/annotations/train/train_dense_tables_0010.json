@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0010",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-233772",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/21/1986",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        310,
+        296,
+        417,
+        310
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.hayes@sample.org",
+      "bbox": [
+        310,
+        339,
+        500,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61636067",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9866",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "462 Oak Avenue, Fairview, ZZ 27236",
+      "bbox": [
+        310,
+        468,
+        587,
+        481
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "538 Oak Avenue, Riverton, ZZ 99460",
+      "bbox": [
+        310,
+        604,
+        589,
+        617
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-316718",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.morgan@sample.org",
+      "bbox": [
+        310,
+        690,
+        537,
+        704
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/05/1994",
+      "bbox": [
+        310,
+        733,
+        396,
+        745
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Turner",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "681 Pine Road, Brookfield, ZZ 40233",
+      "bbox": [
+        310,
+        912,
+        585,
+        925
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/20/1973",
+      "bbox": [
+        310,
+        955,
+        396,
+        967
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@demo.net",
+      "bbox": [
+        310,
+        998,
+        512,
+        1012
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

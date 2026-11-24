@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0231",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-898742",
+      "bbox": [
+        87,
+        157,
+        216,
+        171
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/15/1993",
+      "bbox": [
+        87,
+        246,
+        178,
+        259
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "769 Willow Street, Oakridge, ZZ 74598",
+      "bbox": [
+        87,
+        331,
+        401,
+        349
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-74065547",
+      "bbox": [
+        87,
+        495,
+        264,
+        508
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett92@example.com",
+      "bbox": [
+        87,
+        659,
+        332,
+        677
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        86,
+        748,
+        197,
+        762
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        87,
+        916,
+        200,
+        929
+      ]
+    }
+  ],
+  "synthetic": true
+}

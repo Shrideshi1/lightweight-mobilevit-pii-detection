@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0280",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "11/09/1968",
+      "bbox": [
+        92,
+        239,
+        181,
+        252
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0123",
+      "bbox": [
+        92,
+        403,
+        204,
+        415
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-41580691",
+      "bbox": [
+        92,
+        487,
+        270,
+        499
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.foster85@example.com",
+      "bbox": [
+        92,
+        577,
+        347,
+        594
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Foster",
+      "bbox": [
+        92,
+        826,
+        205,
+        843
+      ]
+    }
+  ],
+  "synthetic": true
+}

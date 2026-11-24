@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0064",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-282778",
+      "bbox": [
+        71,
+        157,
+        185,
+        169
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/11/1974",
+      "bbox": [
+        71,
+        244,
+        148,
+        255
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27375607",
+      "bbox": [
+        71,
+        333,
+        227,
+        344
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "667 Birch Street, Oakridge, ZZ 63608",
+      "bbox": [
+        71,
+        498,
+        335,
+        514
+      ]
+    }
+  ],
+  "synthetic": true
+}

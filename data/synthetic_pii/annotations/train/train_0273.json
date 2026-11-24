@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0273",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        65,
+        240,
+        160,
+        253
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster29@example.com",
+      "bbox": [
+        65,
+        328,
+        286,
+        344
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-653619",
+      "bbox": [
+        65,
+        415,
+        187,
+        428
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "145 Willow Street, Fairview, ZZ 25812",
+      "bbox": [
+        65,
+        586,
+        359,
+        602
+      ]
+    }
+  ],
+  "synthetic": true
+}

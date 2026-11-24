@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0193",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.reed65@example.com",
+      "bbox": [
+        57,
+        155,
+        403,
+        177
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-92981350",
+      "bbox": [
+        58,
+        242,
+        293,
+        257
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-296712",
+      "bbox": [
+        58,
+        326,
+        238,
+        341
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/07/2003",
+      "bbox": [
+        58,
+        496,
+        196,
+        513
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Reed",
+      "bbox": [
+        57,
+        575,
+        211,
+        597
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0125",
+      "bbox": [
+        58,
+        658,
+        224,
+        673
+      ]
+    }
+  ],
+  "synthetic": true
+}

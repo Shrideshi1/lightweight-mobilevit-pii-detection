@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0069",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9339",
+      "bbox": [
+        310,
+        210,
+        416,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker@example.com",
+      "bbox": [
+        309,
+        253,
+        527,
+        267
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-81729858",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "140 Oak Avenue, Lakewood, ZZ 83777",
+      "bbox": [
+        310,
+        339,
+        601,
+        352
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-251594",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-587347",
+      "bbox": [
+        310,
+        518,
+        424,
+        529
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8584",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        310,
+        604,
+        421,
+        618
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/06/1981",
+      "bbox": [
+        310,
+        647,
+        396,
+        659
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-23267436",
+      "bbox": [
+        310,
+        783,
+        431,
+        794
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/14/1998",
+      "bbox": [
+        310,
+        826,
+        396,
+        838
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "771 Pine Road, Franklin, ZZ 93645",
+      "bbox": [
+        310,
+        869,
+        568,
+        882
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-430674",
+      "bbox": [
+        310,
+        912,
+        424,
+        923
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Mitchell",
+      "bbox": [
+        310,
+        955,
+        429,
+        969
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8825",
+      "bbox": [
+        310,
+        998,
+        416,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

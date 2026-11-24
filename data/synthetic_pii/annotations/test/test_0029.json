@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0029",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-96977894",
+      "bbox": [
+        89,
+        242,
+        265,
+        254
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-668313",
+      "bbox": [
+        89,
+        331,
+        216,
+        343
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "842 Willow Street, Oakridge, ZZ 34077",
+      "bbox": [
+        89,
+        415,
+        400,
+        432
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        88,
+        497,
+        201,
+        509
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Collins",
+      "bbox": [
+        89,
+        581,
+        196,
+        597
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/16/1968",
+      "bbox": [
+        89,
+        660,
+        178,
+        673
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.collins28@example.com",
+      "bbox": [
+        89,
+        740,
+        333,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

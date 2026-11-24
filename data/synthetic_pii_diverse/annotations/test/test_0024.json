@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0024",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Taylor Collins",
+      "bbox": [
+        300,
+        179,
+        418,
+        196
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "731 Oak Street, Fairview, ZZ 74743",
+      "bbox": [
+        300,
+        279,
+        594,
+        295
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0130",
+      "bbox": [
+        300,
+        380,
+        412,
+        392
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-503132",
+      "bbox": [
+        300,
+        480,
+        427,
+        492
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.collins83@example.com",
+      "bbox": [
+        300,
+        579,
+        562,
+        596
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11193533",
+      "bbox": [
+        300,
+        680,
+        476,
+        692
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/09/1975",
+      "bbox": [
+        300,
+        779,
+        389,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

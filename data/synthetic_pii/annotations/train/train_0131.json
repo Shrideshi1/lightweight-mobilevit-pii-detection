@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0131",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-47200890",
+      "bbox": [
+        86,
+        157,
+        249,
+        169
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        85,
+        243,
+        188,
+        255
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "714 Birch Street, Brookfield, ZZ 89827",
+      "bbox": [
+        86,
+        329,
+        376,
+        345
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        85,
+        415,
+        168,
+        428
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/11/1990",
+      "bbox": [
+        86,
+        676,
+        167,
+        688
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed89@example.com",
+      "bbox": [
+        86,
+        838,
+        288,
+        854
+      ]
+    }
+  ],
+  "synthetic": true
+}

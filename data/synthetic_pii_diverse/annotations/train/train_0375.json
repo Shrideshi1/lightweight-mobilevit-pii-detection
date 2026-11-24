@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0375",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        300,
+        180,
+        457,
+        202
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan65@example.com",
+      "bbox": [
+        300,
+        280,
+        642,
+        302
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-428900",
+      "bbox": [
+        300,
+        380,
+        469,
+        397
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/27/1982",
+      "bbox": [
+        300,
+        480,
+        420,
+        497
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "351 Maple Street, Riverton, ZZ 39774",
+      "bbox": [
+        300,
+        580,
+        702,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-64830550",
+      "bbox": [
+        300,
+        680,
+        536,
+        697
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0124",
+      "bbox": [
+        300,
+        780,
+        449,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

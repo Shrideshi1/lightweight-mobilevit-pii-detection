@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0039",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-687487",
+      "bbox": [
+        300,
+        182,
+        498,
+        201
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "586 Pine Street, Brookfield, ZZ 60271",
+      "bbox": [
+        300,
+        281,
+        769,
+        305
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0159",
+      "bbox": [
+        300,
+        382,
+        474,
+        401
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-19095062",
+      "bbox": [
+        300,
+        482,
+        576,
+        501
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.parker78@example.com",
+      "bbox": [
+        300,
+        581,
+        685,
+        607
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/04/1999",
+      "bbox": [
+        300,
+        681,
+        440,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Parker",
+      "bbox": [
+        300,
+        781,
+        468,
+        807
+      ]
+    }
+  ],
+  "synthetic": true
+}

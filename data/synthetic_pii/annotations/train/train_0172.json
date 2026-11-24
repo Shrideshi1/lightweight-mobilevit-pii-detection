@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0172",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-73013475",
+      "bbox": [
+        65,
+        157,
+        300,
+        172
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        65,
+        237,
+        231,
+        252
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "209 Maple Street, Riverton, ZZ 13537",
+      "bbox": [
+        65,
+        320,
+        563,
+        342
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-460235",
+      "bbox": [
+        65,
+        492,
+        245,
+        507
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Morgan",
+      "bbox": [
+        65,
+        583,
+        231,
+        603
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/14/1986",
+      "bbox": [
+        65,
+        923,
+        203,
+        940
+      ]
+    }
+  ],
+  "synthetic": true
+}

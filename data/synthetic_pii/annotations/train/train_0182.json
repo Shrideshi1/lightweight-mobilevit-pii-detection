@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0182",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Rivera",
+      "bbox": [
+        80,
+        154,
+        199,
+        167
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-800642",
+      "bbox": [
+        80,
+        236,
+        220,
+        248
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "203 Birch Street, Brookfield, ZZ 84479",
+      "bbox": [
+        80,
+        322,
+        490,
+        340
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-91512213",
+      "bbox": [
+        80,
+        413,
+        264,
+        425
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/12/1969",
+      "bbox": [
+        80,
+        583,
+        188,
+        596
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0150",
+      "bbox": [
+        80,
+        670,
+        210,
+        682
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.rivera13@example.com",
+      "bbox": [
+        80,
+        756,
+        350,
+        774
+      ]
+    }
+  ],
+  "synthetic": true
+}

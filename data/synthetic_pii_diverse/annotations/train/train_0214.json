@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0214",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24490564",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "347 Cedar Street, Brookfield, ZZ 87667",
+      "bbox": [
+        450,
+        214,
+        782,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.morgan65@example.com",
+      "bbox": [
+        59,
+        390,
+        365,
+        409
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/22/1984",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Morgan",
+      "bbox": [
+        450,
+        565,
+        591,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-313490",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0233",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0128",
+      "bbox": [
+        77,
+        158,
+        209,
+        173
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        77,
+        329,
+        228,
+        350
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "854 Oak Street, Riverton, ZZ 38370",
+      "bbox": [
+        78,
+        412,
+        415,
+        431
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/23/2005",
+      "bbox": [
+        78,
+        576,
+        183,
+        591
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins50@example.com",
+      "bbox": [
+        78,
+        656,
+        387,
+        677
+      ]
+    }
+  ],
+  "synthetic": true
+}

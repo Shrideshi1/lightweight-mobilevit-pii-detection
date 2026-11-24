@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0122",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett31@example.com",
+      "bbox": [
+        71,
+        320,
+        350,
+        335
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "587 Willow Street, Brookfield, ZZ 38860",
+      "bbox": [
+        71,
+        405,
+        461,
+        420
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-889275",
+      "bbox": [
+        71,
+        487,
+        196,
+        501
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/02/1986",
+      "bbox": [
+        71,
+        569,
+        160,
+        583
+      ]
+    }
+  ],
+  "synthetic": true
+}

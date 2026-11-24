@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0203",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "137 Pine Street, Riverton, ZZ 59472",
+      "bbox": [
+        89,
+        156,
+        349,
+        170
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker49@example.com",
+      "bbox": [
+        89,
+        238,
+        328,
+        254
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        89,
+        318,
+        203,
+        334
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/14/1994",
+      "bbox": [
+        89,
+        492,
+        167,
+        503
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        89,
+        573,
+        186,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-982327",
+      "bbox": [
+        89,
+        660,
+        205,
+        672
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-49179901",
+      "bbox": [
+        89,
+        750,
+        249,
+        761
+      ]
+    }
+  ],
+  "synthetic": true
+}

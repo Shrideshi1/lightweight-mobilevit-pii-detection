@@ -1,0 +1,140 @@
+{
+  "image_id": "validation_customer_contact_0010",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/21/1980",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Collins",
+      "bbox": [
+        260,
+        258,
+        360,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69949994",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5973",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@sample.org",
+      "bbox": [
+        260,
+        495,
+        438,
+        509
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-62286563",
+      "bbox": [
+        260,
+        543,
+        381,
+        554
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5600",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "562 Cedar Lane, Fairview, ZZ 61917",
+      "bbox": [
+        260,
+        639,
+        532,
+        652
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/21/2002",
+      "bbox": [
+        260,
+        687,
+        346,
+        699
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-580347",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7762",
+      "bbox": [
+        260,
+        876,
+        366,
+        887
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "932 Cedar Lane, Riverton, ZZ 17838",
+      "bbox": [
+        260,
+        924,
+        535,
+        937
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-486514",
+      "bbox": [
+        260,
+        972,
+        374,
+        983
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

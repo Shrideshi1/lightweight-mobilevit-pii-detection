@@ -1,0 +1,130 @@
+{
+  "image_id": "train_account_statement_0006",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "819 Willow Court, Greenville, ZZ 28137",
+      "bbox": [
+        260,
+        210,
+        556,
+        223
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.bennett@sample.org",
+      "bbox": [
+        259,
+        258,
+        470,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-778817",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37966879",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3920",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/17/1971",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-21077104",
+      "bbox": [
+        260,
+        591,
+        381,
+        602
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "893 Cedar Lane, Franklin, ZZ 46164",
+      "bbox": [
+        260,
+        639,
+        530,
+        652
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-524340",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        260,
+        735,
+        427,
+        749
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Morgan",
+      "bbox": [
+        260,
+        783,
+        364,
+        797
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7578",
+      "bbox": [
+        260,
+        831,
+        366,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0039",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-97585294",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8314",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Turner",
+      "bbox": [
+        259,
+        306,
+        354,
+        320
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/10/1965",
+      "bbox": [
+        260,
+        354,
+        346,
+        366
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-519321",
+      "bbox": [
+        260,
+        402,
+        374,
+        413
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "87 Oak Avenue, Brookfield, ZZ 45304",
+      "bbox": [
+        260,
+        450,
+        542,
+        463
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "467 Cedar Lane, Brookfield, ZZ 70004",
+      "bbox": [
+        260,
+        561,
+        547,
+        574
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/24/1982",
+      "bbox": [
+        260,
+        609,
+        346,
+        621
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        260,
+        657,
+        348,
+        671
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett@sample.org",
+      "bbox": [
+        260,
+        705,
+        480,
+        719
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-22221636",
+      "bbox": [
+        260,
+        753,
+        381,
+        764
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

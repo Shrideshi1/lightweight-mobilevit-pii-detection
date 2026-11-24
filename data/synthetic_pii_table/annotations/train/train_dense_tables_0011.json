@@ -1,0 +1,140 @@
+{
+  "image_id": "train_dense_tables_0011",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/21/1973",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30281887",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "987 Birch Street, Brookfield, ZZ 77958",
+      "bbox": [
+        310,
+        296,
+        599,
+        309
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Mitchell",
+      "bbox": [
+        310,
+        339,
+        405,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        309,
+        445,
+        415,
+        459
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85534208",
+      "bbox": [
+        310,
+        488,
+        431,
+        499
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "982 Maple Drive, Franklin, ZZ 66104",
+      "bbox": [
+        310,
+        531,
+        584,
+        545
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-988814",
+      "bbox": [
+        310,
+        574,
+        424,
+        585
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88535951",
+      "bbox": [
+        310,
+        710,
+        431,
+        721
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett@demo.net",
+      "bbox": [
+        310,
+        753,
+        518,
+        767
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "391 Pine Road, Franklin, ZZ 14047",
+      "bbox": [
+        310,
+        796,
+        568,
+        809
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Bennett",
+      "bbox": [
+        309,
+        839,
+        416,
+        853
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-4864",
+      "bbox": [
+        310,
+        882,
+        416,
+        893
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

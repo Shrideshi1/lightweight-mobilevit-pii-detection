@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0140",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-94659388",
+      "bbox": [
+        70,
+        235,
+        292,
+        254
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks29@example.com",
+      "bbox": [
+        70,
+        408,
+        402,
+        427
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        70,
+        499,
+        233,
+        518
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/15/1966",
+      "bbox": [
+        70,
+        588,
+        184,
+        606
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        70,
+        674,
+        212,
+        692
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "206 Willow Street, Riverton, ZZ 17245",
+      "bbox": [
+        70,
+        846,
+        530,
+        865
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-717971",
+      "bbox": [
+        70,
+        936,
+        224,
+        954
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,140 @@
+{
+  "image_id": "test_customer_contact_0014",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        260,
+        210,
+        362,
+        224
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.turner@sample.org",
+      "bbox": [
+        260,
+        258,
+        476,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-131577",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-43970049",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "497 Maple Drive, Lakewood, ZZ 57866",
+      "bbox": [
+        260,
+        402,
+        550,
+        416
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7204",
+      "bbox": [
+        260,
+        450,
+        366,
+        461
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3575",
+      "bbox": [
+        260,
+        591,
+        366,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Reed",
+      "bbox": [
+        259,
+        639,
+        344,
+        653
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.brooks@sample.org",
+      "bbox": [
+        260,
+        687,
+        480,
+        701
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-26158968",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/1986",
+      "bbox": [
+        260,
+        783,
+        346,
+        795
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "929 Cedar Lane, Lakewood, ZZ 96821",
+      "bbox": [
+        260,
+        831,
+        546,
+        844
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        260,
+        972,
+        353,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

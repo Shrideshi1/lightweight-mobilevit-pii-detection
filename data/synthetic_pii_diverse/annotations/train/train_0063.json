@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0063",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "244 Oak Street, Fairview, ZZ 69469",
+      "bbox": [
+        300,
+        180,
+        679,
+        200
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        300,
+        280,
+        449,
+        297
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-374420",
+      "bbox": [
+        300,
+        380,
+        469,
+        397
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Rivera",
+      "bbox": [
+        300,
+        480,
+        446,
+        497
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.rivera92@example.com",
+      "bbox": [
+        300,
+        580,
+        620,
+        602
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-24658362",
+      "bbox": [
+        300,
+        680,
+        536,
+        697
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/07/1982",
+      "bbox": [
+        300,
+        780,
+        420,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0064",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/12/1988",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-68026419",
+      "bbox": [
+        450,
+        216,
+        657,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes69@example.com",
+      "bbox": [
+        60,
+        390,
+        363,
+        409
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "328 Maple Street, Fairview, ZZ 15634",
+      "bbox": [
+        450,
+        389,
+        784,
+        408
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        60,
+        566,
+        191,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        450,
+        566,
+        587,
+        584
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-695862",
+      "bbox": [
+        60,
+        741,
+        208,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

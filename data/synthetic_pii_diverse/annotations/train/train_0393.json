@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0393",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker66@example.com",
+      "bbox": [
+        299,
+        180,
+        604,
+        202
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0100",
+      "bbox": [
+        300,
+        281,
+        436,
+        297
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        300,
+        380,
+        433,
+        397
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-237705",
+      "bbox": [
+        300,
+        481,
+        461,
+        497
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "771 Willow Street, Brookfield, ZZ 45153",
+      "bbox": [
+        300,
+        580,
+        698,
+        601
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50977192",
+      "bbox": [
+        300,
+        681,
+        522,
+        697
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/01/1971",
+      "bbox": [
+        300,
+        781,
+        409,
+        797
+      ]
+    }
+  ],
+  "synthetic": true
+}

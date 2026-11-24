@@ -1,0 +1,80 @@
+{
+  "image_id": "test_customer_contact_0003",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "40 Willow Court, Lakewood, ZZ 58438",
+      "bbox": [
+        260,
+        210,
+        545,
+        223
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Turner",
+      "bbox": [
+        260,
+        258,
+        355,
+        272
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2048",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-342948",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/19/1976",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker@sample.org",
+      "bbox": [
+        260,
+        450,
+        470,
+        464
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50915137",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

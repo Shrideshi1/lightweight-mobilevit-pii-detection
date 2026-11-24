@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0009",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-12604436",
+      "bbox": [
+        300,
+        180,
+        498,
+        194
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Reed",
+      "bbox": [
+        300,
+        279,
+        412,
+        298
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/10/2003",
+      "bbox": [
+        300,
+        379,
+        400,
+        394
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.reed88@example.com",
+      "bbox": [
+        300,
+        479,
+        571,
+        498
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-475448",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        300,
+        680,
+        425,
+        694
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "349 Pine Street, Oakridge, ZZ 52422",
+      "bbox": [
+        300,
+        779,
+        638,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

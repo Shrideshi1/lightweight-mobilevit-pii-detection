@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0249",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Quinn Parker",
+      "bbox": [
+        58,
+        156,
+        156,
+        171
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.parker39@example.com",
+      "bbox": [
+        58,
+        238,
+        273,
+        254
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-162065",
+      "bbox": [
+        58,
+        413,
+        172,
+        425
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "489 Maple Street, Brookfield, ZZ 57508",
+      "bbox": [
+        57,
+        491,
+        337,
+        507
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0197",
+      "bbox": [
+        57,
+        577,
+        156,
+        588
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/1970",
+      "bbox": [
+        58,
+        659,
+        136,
+        670
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-48203623",
+      "bbox": [
+        58,
+        747,
+        213,
+        758
+      ]
+    }
+  ],
+  "synthetic": true
+}

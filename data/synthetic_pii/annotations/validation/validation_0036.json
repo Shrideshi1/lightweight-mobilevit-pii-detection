@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0036",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0157",
+      "bbox": [
+        53,
+        156,
+        197,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.brooks77@example.com",
+      "bbox": [
+        53,
+        414,
+        365,
+        433
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/08/1973",
+      "bbox": [
+        53,
+        577,
+        173,
+        592
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-585247",
+      "bbox": [
+        53,
+        748,
+        209,
+        762
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-57542740",
+      "bbox": [
+        53,
+        835,
+        257,
+        848
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Brooks",
+      "bbox": [
+        53,
+        920,
+        197,
+        939
+      ]
+    }
+  ],
+  "synthetic": true
+}

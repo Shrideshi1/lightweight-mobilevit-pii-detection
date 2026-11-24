@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0224",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/14/1992",
+      "bbox": [
+        90,
+        182,
+        195,
+        197
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.brooks35@example.com",
+      "bbox": [
+        83,
+        305,
+        360,
+        326
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        90,
+        428,
+        220,
+        443
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-701546",
+      "bbox": [
+        88,
+        553,
+        243,
+        568
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Brooks",
+      "bbox": [
+        112,
+        678,
+        234,
+        699
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "160 Elm Street, Fairview, ZZ 74906",
+      "bbox": [
+        75,
+        803,
+        408,
+        823
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31088716",
+      "bbox": [
+        101,
+        918,
+        314,
+        933
+      ]
+    }
+  ],
+  "synthetic": true
+}

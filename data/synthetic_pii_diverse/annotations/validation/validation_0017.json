@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0017",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "morgan.parker48@example.com",
+      "bbox": [
+        71,
+        183,
+        412,
+        207
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-901047",
+      "bbox": [
+        90,
+        302,
+        265,
+        319
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Parker",
+      "bbox": [
+        95,
+        428,
+        252,
+        452
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "139 Oak Street, Fairview, ZZ 20040",
+      "bbox": [
+        94,
+        551,
+        470,
+        573
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95119894",
+      "bbox": [
+        78,
+        678,
+        317,
+        695
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0149",
+      "bbox": [
+        75,
+        794,
+        222,
+        811
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/13/1980",
+      "bbox": [
+        83,
+        920,
+        201,
+        937
+      ]
+    }
+  ],
+  "synthetic": true
+}

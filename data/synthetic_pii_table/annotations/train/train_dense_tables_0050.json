@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0050",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "836 Cedar Lane, Fairview, ZZ 82919",
+      "bbox": [
+        310,
+        210,
+        582,
+        223
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-84304019",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan@example.com",
+      "bbox": [
+        310,
+        296,
+        531,
+        310
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-350591",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/03/1970",
+      "bbox": [
+        310,
+        475,
+        396,
+        487
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71039395",
+      "bbox": [
+        310,
+        518,
+        431,
+        529
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2256",
+      "bbox": [
+        310,
+        561,
+        416,
+        572
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Mitchell",
+      "bbox": [
+        309,
+        604,
+        421,
+        618
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-339038",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@demo.net",
+      "bbox": [
+        310,
+        690,
+        500,
+        704
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "967 Oak Avenue, Riverton, ZZ 98683",
+      "bbox": [
+        310,
+        733,
+        589,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

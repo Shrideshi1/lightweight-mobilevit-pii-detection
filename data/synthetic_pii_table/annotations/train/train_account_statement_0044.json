@@ -1,0 +1,130 @@
+{
+  "image_id": "train_account_statement_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-9678",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-797500",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "567 Maple Drive, Greenville, ZZ 55390",
+      "bbox": [
+        260,
+        306,
+        551,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-56712190",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Mitchell",
+      "bbox": [
+        260,
+        402,
+        369,
+        416
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.morgan@example.com",
+      "bbox": [
+        260,
+        450,
+        470,
+        464
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/20/2003",
+      "bbox": [
+        260,
+        498,
+        346,
+        510
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        260,
+        609,
+        348,
+        623
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/14/2000",
+      "bbox": [
+        260,
+        657,
+        346,
+        669
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8030",
+      "bbox": [
+        260,
+        705,
+        366,
+        716
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@example.com",
+      "bbox": [
+        260,
+        753,
+        485,
+        767
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-551351",
+      "bbox": [
+        260,
+        801,
+        374,
+        812
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

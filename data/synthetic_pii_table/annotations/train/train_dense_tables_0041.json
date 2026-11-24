@@ -1,0 +1,130 @@
+{
+  "image_id": "train_dense_tables_0041",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-861016",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "263 Pine Road, Franklin, ZZ 16689",
+      "bbox": [
+        310,
+        253,
+        568,
+        266
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-85161092",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1692",
+      "bbox": [
+        310,
+        339,
+        416,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.turner@sample.org",
+      "bbox": [
+        310,
+        382,
+        501,
+        396
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        309,
+        518,
+        411,
+        532
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-284318",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6806",
+      "bbox": [
+        310,
+        604,
+        416,
+        615
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33375192",
+      "bbox": [
+        310,
+        647,
+        431,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/28/1983",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "202 Birch Street, Lakewood, ZZ 82250",
+      "bbox": [
+        310,
+        733,
+        599,
+        746
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.mitchell@example.com",
+      "bbox": [
+        309,
+        776,
+        539,
+        790
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "validation_0006",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "drew.reed83@example.com",
+      "bbox": [
+        87,
+        156,
+        311,
+        173
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-60837017",
+      "bbox": [
+        87,
+        423,
+        264,
+        435
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        87,
+        510,
+        178,
+        523
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-692651",
+      "bbox": [
+        87,
+        599,
+        214,
+        611
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0175",
+      "bbox": [
+        86,
+        682,
+        200,
+        694
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/19/1975",
+      "bbox": [
+        87,
+        768,
+        178,
+        781
+      ]
+    }
+  ],
+  "synthetic": true
+}

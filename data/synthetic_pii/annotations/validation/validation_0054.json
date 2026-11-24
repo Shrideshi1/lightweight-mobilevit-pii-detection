@@ -1,0 +1,59 @@
+{
+  "image_id": "validation_0054",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "09/02/1965",
+      "bbox": [
+        78,
+        329,
+        167,
+        343
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.collins97@example.com",
+      "bbox": [
+        78,
+        419,
+        347,
+        434
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-79746578",
+      "bbox": [
+        78,
+        501,
+        260,
+        515
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-122872",
+      "bbox": [
+        78,
+        592,
+        193,
+        605
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "156 Willow Street, Oakridge, ZZ 90742",
+      "bbox": [
+        78,
+        670,
+        436,
+        685
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0022",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Alex Parker",
+      "bbox": [
+        260,
+        210,
+        345,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/17/1969",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-175912",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "684 Birch Street, Greenville, ZZ 17855",
+      "bbox": [
+        260,
+        354,
+        550,
+        367
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7490",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@demo.net",
+      "bbox": [
+        260,
+        450,
+        477,
+        463
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-91864061",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

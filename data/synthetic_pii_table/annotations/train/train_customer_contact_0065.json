@@ -1,0 +1,130 @@
+{
+  "image_id": "train_customer_contact_0065",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-88604223",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.parker@sample.org",
+      "bbox": [
+        259,
+        258,
+        460,
+        272
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Parker",
+      "bbox": [
+        260,
+        306,
+        350,
+        320
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "421 Cedar Lane, Lakewood, ZZ 47353",
+      "bbox": [
+        260,
+        354,
+        546,
+        367
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-737798",
+      "bbox": [
+        260,
+        495,
+        374,
+        506
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.morgan@example.com",
+      "bbox": [
+        259,
+        543,
+        480,
+        557
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "904 Oak Avenue, Lakewood, ZZ 80868",
+      "bbox": [
+        260,
+        591,
+        551,
+        604
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33534788",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-86886449",
+      "bbox": [
+        260,
+        780,
+        381,
+        791
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7360",
+      "bbox": [
+        260,
+        828,
+        366,
+        839
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.brooks@sample.org",
+      "bbox": [
+        260,
+        876,
+        445,
+        890
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/11/1985",
+      "bbox": [
+        260,
+        924,
+        346,
+        936
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

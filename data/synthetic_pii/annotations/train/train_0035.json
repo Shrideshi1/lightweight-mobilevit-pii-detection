@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0035",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Carter",
+      "bbox": [
+        84,
+        158,
+        228,
+        176
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-415922",
+      "bbox": [
+        84,
+        405,
+        232,
+        419
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "163 Willow Street, Brookfield, ZZ 54471",
+      "bbox": [
+        84,
+        484,
+        474,
+        502
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0172",
+      "bbox": [
+        84,
+        565,
+        215,
+        579
+      ]
+    }
+  ],
+  "synthetic": true
+}

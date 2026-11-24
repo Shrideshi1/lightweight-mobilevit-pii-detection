@@ -1,0 +1,160 @@
+{
+  "image_id": "test_dense_tables_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-51849035",
+      "bbox": [
+        310,
+        210,
+        431,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "07/09/1989",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@sample.org",
+      "bbox": [
+        310,
+        296,
+        539,
+        310
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-161170",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7224",
+      "bbox": [
+        310,
+        382,
+        416,
+        393
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/02/1969",
+      "bbox": [
+        310,
+        518,
+        396,
+        530
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-40794375",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.bennett@demo.net",
+      "bbox": [
+        310,
+        604,
+        518,
+        618
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-484071",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "554 Cedar Lane, Riverton, ZZ 63842",
+      "bbox": [
+        310,
+        690,
+        585,
+        703
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8492",
+      "bbox": [
+        310,
+        733,
+        416,
+        744
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "334 Birch Street, Franklin, ZZ 81326",
+      "bbox": [
+        310,
+        839,
+        583,
+        852
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/04/1992",
+      "bbox": [
+        310,
+        882,
+        396,
+        894
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-11897378",
+      "bbox": [
+        310,
+        925,
+        431,
+        936
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.turner@sample.org",
+      "bbox": [
+        310,
+        968,
+        500,
+        982
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

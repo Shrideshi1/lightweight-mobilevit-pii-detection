@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0043",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/24/1982",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.bennett37@example.com",
+      "bbox": [
+        450,
+        215,
+        740,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-377454",
+      "bbox": [
+        60,
+        391,
+        209,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-95779975",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Bennett",
+      "bbox": [
+        60,
+        566,
+        187,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "528 Birch Street, Brookfield, ZZ 16577",
+      "bbox": [
+        60,
+        739,
+        400,
+        757
+      ]
+    }
+  ],
+  "synthetic": true
+}

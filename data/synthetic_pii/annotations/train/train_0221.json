@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0221",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/19/1964",
+      "bbox": [
+        81,
+        155,
+        168,
+        169
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13985699",
+      "bbox": [
+        81,
+        241,
+        249,
+        255
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-525549",
+      "bbox": [
+        81,
+        494,
+        205,
+        508
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "100 Maple Street, Oakridge, ZZ 93190",
+      "bbox": [
+        81,
+        574,
+        423,
+        589
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        81,
+        661,
+        230,
+        676
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0184",
+      "bbox": [
+        81,
+        753,
+        193,
+        766
+      ]
+    }
+  ],
+  "synthetic": true
+}

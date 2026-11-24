@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0119",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-599039",
+      "bbox": [
+        78,
+        156,
+        242,
+        170
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0105",
+      "bbox": [
+        78,
+        244,
+        229,
+        258
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-72023663",
+      "bbox": [
+        78,
+        327,
+        292,
+        341
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "08/05/1980",
+      "bbox": [
+        78,
+        417,
+        204,
+        432
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Foster",
+      "bbox": [
+        78,
+        592,
+        229,
+        611
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.foster75@example.com",
+      "bbox": [
+        78,
+        674,
+        406,
+        694
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "603 Willow Street, Riverton, ZZ 13158",
+      "bbox": [
+        78,
+        832,
+        545,
+        852
+      ]
+    }
+  ],
+  "synthetic": true
+}

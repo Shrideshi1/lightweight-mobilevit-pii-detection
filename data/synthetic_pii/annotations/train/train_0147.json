@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0147",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0122",
+      "bbox": [
+        85,
+        157,
+        251,
+        172
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/26/1973",
+      "bbox": [
+        85,
+        237,
+        223,
+        254
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker12@example.com",
+      "bbox": [
+        85,
+        317,
+        458,
+        339
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-939921",
+      "bbox": [
+        85,
+        493,
+        264,
+        509
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Parker",
+      "bbox": [
+        85,
+        582,
+        264,
+        604
+      ]
+    }
+  ],
+  "synthetic": true
+}

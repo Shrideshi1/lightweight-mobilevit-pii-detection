@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "10/13/1963",
+      "bbox": [
+        300,
+        179,
+        390,
+        192
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-34854846",
+      "bbox": [
+        300,
+        280,
+        478,
+        292
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0141",
+      "bbox": [
+        300,
+        380,
+        412,
+        392
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks28@example.com",
+      "bbox": [
+        300,
+        479,
+        565,
+        496
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Brooks",
+      "bbox": [
+        300,
+        579,
+        420,
+        596
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "355 Birch Street, Brookfield, ZZ 97401",
+      "bbox": [
+        300,
+        679,
+        623,
+        695
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-721689",
+      "bbox": [
+        300,
+        780,
+        427,
+        792
+      ]
+    }
+  ],
+  "synthetic": true
+}

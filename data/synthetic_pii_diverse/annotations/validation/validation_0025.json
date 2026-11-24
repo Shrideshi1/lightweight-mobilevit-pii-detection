@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0025",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "146 Oak Street, Fairview, ZZ 13609",
+      "bbox": [
+        60,
+        215,
+        391,
+        233
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.bennett94@example.com",
+      "bbox": [
+        450,
+        215,
+        747,
+        234
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-192468",
+      "bbox": [
+        60,
+        391,
+        208,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Bennett",
+      "bbox": [
+        450,
+        390,
+        584,
+        409
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/20/1979",
+      "bbox": [
+        60,
+        565,
+        165,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-58528947",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        60,
+        741,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

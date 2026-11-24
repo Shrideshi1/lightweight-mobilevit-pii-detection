@@ -1,0 +1,110 @@
+{
+  "image_id": "test_account_statement_0002",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "114 Oak Avenue, Greenville, ZZ 35583",
+      "bbox": [
+        260,
+        210,
+        552,
+        223
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/24/1965",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan@sample.org",
+      "bbox": [
+        260,
+        306,
+        457,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7066",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Hayes",
+      "bbox": [
+        260,
+        402,
+        379,
+        416
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-941637",
+      "bbox": [
+        260,
+        513,
+        374,
+        524
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        260,
+        561,
+        454,
+        575
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "687 Pine Road, Brookfield, ZZ 30762",
+      "bbox": [
+        260,
+        609,
+        535,
+        622
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Reed",
+      "bbox": [
+        259,
+        657,
+        344,
+        671
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-57700397",
+      "bbox": [
+        260,
+        705,
+        381,
+        716
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

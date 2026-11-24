@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0127",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52492707",
+      "bbox": [
+        65,
+        156,
+        234,
+        169
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed55@example.com",
+      "bbox": [
+        65,
+        247,
+        282,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-609493",
+      "bbox": [
+        65,
+        503,
+        187,
+        517
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        65,
+        586,
+        157,
+        603
+      ]
+    }
+  ],
+  "synthetic": true
+}

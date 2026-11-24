@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0220",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera67@example.com",
+      "bbox": [
+        59,
+        215,
+        346,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/16/1963",
+      "bbox": [
+        450,
+        215,
+        555,
+        230
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "326 Elm Street, Brookfield, ZZ 34269",
+      "bbox": [
+        60,
+        389,
+        389,
+        407
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0131",
+      "bbox": [
+        450,
+        391,
+        581,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-752057",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-52297607",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        60,
+        740,
+        191,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

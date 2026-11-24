@@ -1,0 +1,80 @@
+{
+  "image_id": "train_account_statement_0067",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-31155101",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Morgan",
+      "bbox": [
+        260,
+        258,
+        353,
+        272
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-150116",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "282 Maple Drive, Lakewood, ZZ 81495",
+      "bbox": [
+        260,
+        354,
+        550,
+        368
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/1993",
+      "bbox": [
+        260,
+        402,
+        346,
+        414
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.morgan@demo.net",
+      "bbox": [
+        260,
+        450,
+        451,
+        464
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7339",
+      "bbox": [
+        260,
+        498,
+        366,
+        509
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

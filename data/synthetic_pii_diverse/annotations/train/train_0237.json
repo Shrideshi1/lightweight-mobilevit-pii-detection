@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0237",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Reed",
+      "bbox": [
+        300,
+        179,
+        413,
+        198
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/18/1999",
+      "bbox": [
+        300,
+        279,
+        400,
+        294
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-310382",
+      "bbox": [
+        300,
+        380,
+        441,
+        394
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.reed38@example.com",
+      "bbox": [
+        300,
+        479,
+        570,
+        498
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0106",
+      "bbox": [
+        300,
+        580,
+        425,
+        594
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30451587",
+      "bbox": [
+        300,
+        680,
+        498,
+        694
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "669 Maple Street, Oakridge, ZZ 59054",
+      "bbox": [
+        300,
+        779,
+        653,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

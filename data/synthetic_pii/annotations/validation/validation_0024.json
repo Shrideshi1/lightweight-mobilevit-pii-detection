@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0024",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0135",
+      "bbox": [
+        70,
+        236,
+        214,
+        249
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56436541",
+      "bbox": [
+        70,
+        327,
+        274,
+        340
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-877291",
+      "bbox": [
+        70,
+        416,
+        226,
+        429
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Bennett",
+      "bbox": [
+        70,
+        504,
+        238,
+        524
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.bennett76@example.com",
+      "bbox": [
+        70,
+        584,
+        406,
+        604
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "534 Oak Street, Brookfield, ZZ 73769",
+      "bbox": [
+        70,
+        664,
+        502,
+        682
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/12/2003",
+      "bbox": [
+        70,
+        827,
+        190,
+        842
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0177",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "682 Birch Street, Fairview, ZZ 84268",
+      "bbox": [
+        81,
+        156,
+        427,
+        175
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-136134",
+      "bbox": [
+        81,
+        329,
+        230,
+        344
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        81,
+        416,
+        223,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.morgan35@example.com",
+      "bbox": [
+        81,
+        667,
+        379,
+        687
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/02/1979",
+      "bbox": [
+        81,
+        757,
+        181,
+        771
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-72786228",
+      "bbox": [
+        81,
+        842,
+        288,
+        856
+      ]
+    }
+  ],
+  "synthetic": true
+}

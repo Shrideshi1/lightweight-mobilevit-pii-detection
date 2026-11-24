@@ -1,0 +1,160 @@
+{
+  "image_id": "train_dense_tables_0023",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Brooks",
+      "bbox": [
+        310,
+        210,
+        405,
+        221
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "948 Birch Street, Lakewood, ZZ 77927",
+      "bbox": [
+        310,
+        253,
+        599,
+        266
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/01/2004",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-643015",
+      "bbox": [
+        310,
+        339,
+        424,
+        350
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@sample.org",
+      "bbox": [
+        310,
+        382,
+        490,
+        396
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3225",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-80431612",
+      "bbox": [
+        310,
+        561,
+        431,
+        572
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "381 Maple Drive, Greenville, ZZ 68455",
+      "bbox": [
+        310,
+        604,
+        601,
+        618
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks@demo.net",
+      "bbox": [
+        310,
+        647,
+        492,
+        661
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/06/1987",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Collins",
+      "bbox": [
+        309,
+        826,
+        406,
+        840
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "74 Maple Drive, Fairview, ZZ 52588",
+      "bbox": [
+        310,
+        869,
+        577,
+        883
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-443628",
+      "bbox": [
+        310,
+        912,
+        424,
+        923
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@sample.org",
+      "bbox": [
+        310,
+        955,
+        506,
+        969
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3039",
+      "bbox": [
+        310,
+        998,
+        416,
+        1009
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

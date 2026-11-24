@@ -1,0 +1,49 @@
+{
+  "image_id": "validation_0026",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.rivera52@example.com",
+      "bbox": [
+        54,
+        238,
+        331,
+        259
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "864 Oak Street, Fairview, ZZ 77944",
+      "bbox": [
+        54,
+        318,
+        401,
+        337
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Rivera",
+      "bbox": [
+        54,
+        657,
+        173,
+        678
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78768215",
+      "bbox": [
+        54,
+        737,
+        270,
+        752
+      ]
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0216",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76183305",
+      "bbox": [
+        65,
+        158,
+        278,
+        173
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-132126",
+      "bbox": [
+        65,
+        242,
+        220,
+        257
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.morgan30@example.com",
+      "bbox": [
+        65,
+        407,
+        353,
+        428
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/20/1963",
+      "bbox": [
+        65,
+        568,
+        170,
+        583
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Morgan",
+      "bbox": [
+        65,
+        818,
+        195,
+        838
+      ]
+    }
+  ],
+  "synthetic": true
+}

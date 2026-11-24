@@ -1,0 +1,140 @@
+{
+  "image_id": "train_customer_contact_0044",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-55823770",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/20/1999",
+      "bbox": [
+        260,
+        258,
+        346,
+        270
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8648",
+      "bbox": [
+        260,
+        306,
+        366,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "260 Pine Road, Franklin, ZZ 41475",
+      "bbox": [
+        260,
+        354,
+        518,
+        367
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/04/1964",
+      "bbox": [
+        260,
+        495,
+        346,
+        507
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.hayes@sample.org",
+      "bbox": [
+        260,
+        543,
+        474,
+        557
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-585816",
+      "bbox": [
+        260,
+        591,
+        374,
+        602
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        260,
+        639,
+        352,
+        650
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "549 Pine Road, Brookfield, ZZ 79488",
+      "bbox": [
+        260,
+        687,
+        535,
+        700
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-89983044",
+      "bbox": [
+        260,
+        735,
+        381,
+        746
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "168 Birch Street, Lakewood, ZZ 15416",
+      "bbox": [
+        260,
+        876,
+        549,
+        889
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Collins",
+      "bbox": [
+        260,
+        924,
+        357,
+        938
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-19122893",
+      "bbox": [
+        260,
+        972,
+        381,
+        983
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

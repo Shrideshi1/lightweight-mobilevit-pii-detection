@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0046",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "06/26/1971",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-493741",
+      "bbox": [
+        450,
+        216,
+        598,
+        230
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0137",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-62693116",
+      "bbox": [
+        450,
+        391,
+        655,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Foster",
+      "bbox": [
+        60,
+        565,
+        184,
+        584
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "788 Oak Street, Oakridge, ZZ 66633",
+      "bbox": [
+        450,
+        565,
+        790,
+        584
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.foster21@example.com",
+      "bbox": [
+        60,
+        740,
+        342,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

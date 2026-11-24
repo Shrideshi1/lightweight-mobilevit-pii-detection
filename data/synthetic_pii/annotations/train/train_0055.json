@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0055",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/01/1991",
+      "bbox": [
+        88,
+        156,
+        188,
+        171
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "206 Pine Street, Riverton, ZZ 46520",
+      "bbox": [
+        87,
+        240,
+        420,
+        258
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-178639",
+      "bbox": [
+        88,
+        325,
+        230,
+        339
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.hayes38@example.com",
+      "bbox": [
+        88,
+        583,
+        376,
+        603
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0191",
+      "bbox": [
+        87,
+        754,
+        213,
+        768
+      ]
+    }
+  ],
+  "synthetic": true
+}

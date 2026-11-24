@@ -1,0 +1,50 @@
+{
+  "image_id": "validation_customer_contact_0002",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-4230",
+      "bbox": [
+        260,
+        210,
+        366,
+        221
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        260,
+        258,
+        454,
+        272
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69760469",
+      "bbox": [
+        260,
+        306,
+        381,
+        317
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "924 Maple Drive, Greenville, ZZ 63131",
+      "bbox": [
+        260,
+        354,
+        551,
+        368
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

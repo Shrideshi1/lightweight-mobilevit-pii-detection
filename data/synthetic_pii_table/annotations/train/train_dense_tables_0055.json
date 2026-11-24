@@ -1,0 +1,150 @@
+{
+  "image_id": "train_dense_tables_0055",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Casey Brooks",
+      "bbox": [
+        310,
+        210,
+        412,
+        224
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "158 Oak Avenue, Lakewood, ZZ 39525",
+      "bbox": [
+        310,
+        253,
+        601,
+        266
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-8519",
+      "bbox": [
+        310,
+        296,
+        416,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/22/1996",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-69924878",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-810409",
+      "bbox": [
+        310,
+        425,
+        424,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.collins@example.com",
+      "bbox": [
+        310,
+        468,
+        514,
+        482
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/13/1974",
+      "bbox": [
+        310,
+        604,
+        396,
+        616
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.brooks@example.com",
+      "bbox": [
+        309,
+        647,
+        523,
+        661
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9362",
+      "bbox": [
+        310,
+        690,
+        416,
+        701
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-747387",
+      "bbox": [
+        310,
+        733,
+        424,
+        744
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-17362376",
+      "bbox": [
+        310,
+        776,
+        431,
+        787
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        310,
+        819,
+        418,
+        833
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "856 Pine Road, Greenville, ZZ 41073",
+      "bbox": [
+        310,
+        862,
+        586,
+        875
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,130 @@
+{
+  "image_id": "train_customer_contact_0067",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-33525057",
+      "bbox": [
+        260,
+        210,
+        381,
+        221
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Turner",
+      "bbox": [
+        259,
+        258,
+        360,
+        272
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.bennett@sample.org",
+      "bbox": [
+        260,
+        306,
+        454,
+        320
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3600",
+      "bbox": [
+        260,
+        354,
+        366,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "618 Oak Avenue, Lakewood, ZZ 94164",
+      "bbox": [
+        260,
+        402,
+        551,
+        415
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/21/2000",
+      "bbox": [
+        260,
+        543,
+        346,
+        555
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "287 Cedar Lane, Franklin, ZZ 22134",
+      "bbox": [
+        260,
+        591,
+        530,
+        604
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-6022",
+      "bbox": [
+        260,
+        639,
+        366,
+        650
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Collins",
+      "bbox": [
+        260,
+        687,
+        351,
+        701
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-567558",
+      "bbox": [
+        260,
+        735,
+        374,
+        746
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@sample.org",
+      "bbox": [
+        260,
+        783,
+        453,
+        797
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-47072013",
+      "bbox": [
+        260,
+        831,
+        381,
+        842
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

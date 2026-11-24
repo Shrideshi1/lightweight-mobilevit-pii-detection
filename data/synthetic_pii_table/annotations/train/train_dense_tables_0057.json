@@ -1,0 +1,170 @@
+{
+  "image_id": "train_dense_tables_0057",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "755 Pine Road, Riverton, ZZ 88497",
+      "bbox": [
+        310,
+        210,
+        573,
+        223
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-83991775",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-136082",
+      "bbox": [
+        310,
+        296,
+        424,
+        307
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/08/1987",
+      "bbox": [
+        310,
+        339,
+        396,
+        351
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Turner",
+      "bbox": [
+        310,
+        382,
+        402,
+        393
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5335",
+      "bbox": [
+        310,
+        425,
+        416,
+        436
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.brooks@example.com",
+      "bbox": [
+        310,
+        468,
+        523,
+        482
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/18/1970",
+      "bbox": [
+        310,
+        574,
+        396,
+        586
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-717849",
+      "bbox": [
+        310,
+        617,
+        424,
+        628
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-30250219",
+      "bbox": [
+        310,
+        660,
+        431,
+        671
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        310,
+        703,
+        419,
+        717
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-2982",
+      "bbox": [
+        310,
+        839,
+        416,
+        850
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-334728",
+      "bbox": [
+        310,
+        882,
+        424,
+        893
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        310,
+        925,
+        403,
+        936
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.turner@sample.org",
+      "bbox": [
+        310,
+        968,
+        502,
+        982
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "742 Willow Court, Riverton, ZZ 37262",
+      "bbox": [
+        310,
+        1011,
+        593,
+        1024
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

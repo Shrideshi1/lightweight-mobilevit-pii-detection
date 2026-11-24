@@ -1,0 +1,120 @@
+{
+  "image_id": "train_customer_contact_0020",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        260,
+        210,
+        341,
+        221
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-440465",
+      "bbox": [
+        260,
+        258,
+        374,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.morgan@example.com",
+      "bbox": [
+        260,
+        306,
+        470,
+        320
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-99723956",
+      "bbox": [
+        260,
+        354,
+        381,
+        365
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "268 Cedar Lane, Riverton, ZZ 72671",
+      "bbox": [
+        260,
+        402,
+        535,
+        415
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        260,
+        513,
+        355,
+        527
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-434938",
+      "bbox": [
+        260,
+        561,
+        374,
+        572
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3915",
+      "bbox": [
+        260,
+        609,
+        366,
+        620
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/02/1986",
+      "bbox": [
+        260,
+        657,
+        346,
+        669
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "riley.morgan@demo.net",
+      "bbox": [
+        260,
+        705,
+        440,
+        719
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "856 Maple Drive, Lakewood, ZZ 71439",
+      "bbox": [
+        260,
+        753,
+        550,
+        767
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

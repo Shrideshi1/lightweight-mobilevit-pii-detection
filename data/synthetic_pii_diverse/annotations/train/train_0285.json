@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0285",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "203 Pine Street, Oakridge, ZZ 26042",
+      "bbox": [
+        300,
+        179,
+        627,
+        198
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        300,
+        280,
+        425,
+        294
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-35011917",
+      "bbox": [
+        300,
+        380,
+        495,
+        394
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.foster44@example.com",
+      "bbox": [
+        300,
+        479,
+        565,
+        498
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-896837",
+      "bbox": [
+        300,
+        580,
+        441,
+        594
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/06/1993",
+      "bbox": [
+        300,
+        679,
+        400,
+        694
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Foster",
+      "bbox": [
+        300,
+        780,
+        413,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

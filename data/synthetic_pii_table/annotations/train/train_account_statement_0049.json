@@ -1,0 +1,120 @@
+{
+  "image_id": "train_account_statement_0049",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-551121",
+      "bbox": [
+        260,
+        210,
+        374,
+        221
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1406",
+      "bbox": [
+        260,
+        258,
+        366,
+        269
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@sample.org",
+      "bbox": [
+        260,
+        306,
+        451,
+        320
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Alex Hayes",
+      "bbox": [
+        260,
+        354,
+        344,
+        368
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-99087646",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/25/1987",
+      "bbox": [
+        260,
+        450,
+        346,
+        462
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "53 Pine Road, Fairview, ZZ 56169",
+      "bbox": [
+        260,
+        591,
+        511,
+        604
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Morgan",
+      "bbox": [
+        260,
+        639,
+        377,
+        653
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-392986",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/26/1961",
+      "bbox": [
+        260,
+        735,
+        346,
+        747
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.reed@demo.net",
+      "bbox": [
+        260,
+        783,
+        426,
+        797
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "account_statement"
+}

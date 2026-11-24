@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0045",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "848 Willow Street, Brookfield, ZZ 81390",
+      "bbox": [
+        300,
+        181,
+        793,
+        205
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes57@example.com",
+      "bbox": [
+        300,
+        281,
+        679,
+        307
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-877833",
+      "bbox": [
+        300,
+        382,
+        498,
+        401
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0164",
+      "bbox": [
+        300,
+        482,
+        474,
+        501
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27791518",
+      "bbox": [
+        300,
+        582,
+        576,
+        601
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/24/1997",
+      "bbox": [
+        300,
+        681,
+        440,
+        701
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        300,
+        782,
+        468,
+        807
+      ]
+    }
+  ],
+  "synthetic": true
+}

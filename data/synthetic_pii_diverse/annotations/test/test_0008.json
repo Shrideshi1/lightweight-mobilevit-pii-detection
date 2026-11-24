@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0008",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-270200",
+      "bbox": [
+        105,
+        181,
+        260,
+        196
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "280 Pine Street, Brookfield, ZZ 41345",
+      "bbox": [
+        72,
+        299,
+        427,
+        319
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-76250923",
+      "bbox": [
+        111,
+        418,
+        324,
+        433
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Carter",
+      "bbox": [
+        114,
+        539,
+        239,
+        555
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jordan.carter42@example.com",
+      "bbox": [
+        101,
+        651,
+        386,
+        672
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0169",
+      "bbox": [
+        109,
+        783,
+        239,
+        798
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "05/28/1974",
+      "bbox": [
+        112,
+        905,
+        217,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

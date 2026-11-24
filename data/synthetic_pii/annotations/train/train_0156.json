@@ -1,0 +1,59 @@
+{
+  "image_id": "train_0156",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0194",
+      "bbox": [
+        78,
+        409,
+        209,
+        423
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.hayes14@example.com",
+      "bbox": [
+        78,
+        495,
+        362,
+        514
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Hayes",
+      "bbox": [
+        78,
+        583,
+        204,
+        601
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-800269",
+      "bbox": [
+        78,
+        671,
+        226,
+        685
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/16/1966",
+      "bbox": [
+        78,
+        852,
+        183,
+        867
+      ]
+    }
+  ],
+  "synthetic": true
+}

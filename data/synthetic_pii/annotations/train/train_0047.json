@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "891 Willow Street, Brookfield, ZZ 71460",
+      "bbox": [
+        89,
+        157,
+        478,
+        175
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-78568294",
+      "bbox": [
+        89,
+        237,
+        297,
+        251
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-975849",
+      "bbox": [
+        89,
+        321,
+        237,
+        335
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/11/1967",
+      "bbox": [
+        89,
+        402,
+        193,
+        417
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.collins58@example.com",
+      "bbox": [
+        89,
+        492,
+        395,
+        511
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Collins",
+      "bbox": [
+        89,
+        661,
+        225,
+        680
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0199",
+      "bbox": [
+        89,
+        741,
+        220,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

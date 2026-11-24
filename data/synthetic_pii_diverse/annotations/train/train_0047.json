@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0047",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        75,
+        181,
+        248,
+        205
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.collins50@example.com",
+      "bbox": [
+        65,
+        303,
+        442,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0121",
+      "bbox": [
+        82,
+        429,
+        244,
+        447
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "262 Lake Street, Brookfield, ZZ 81541",
+      "bbox": [
+        102,
+        551,
+        541,
+        573
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "02/11/1977",
+      "bbox": [
+        81,
+        674,
+        209,
+        693
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-278617",
+      "bbox": [
+        76,
+        801,
+        260,
+        819
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-31591885",
+      "bbox": [
+        76,
+        929,
+        332,
+        947
+      ]
+    }
+  ],
+  "synthetic": true
+}

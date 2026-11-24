@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0038",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "riley.bennett@example.com",
+      "bbox": [
+        60,
+        237,
+        270,
+        251
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Mitchell",
+      "bbox": [
+        60,
+        313,
+        160,
+        327
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7477",
+      "bbox": [
+        60,
+        389,
+        166,
+        400
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-893095",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

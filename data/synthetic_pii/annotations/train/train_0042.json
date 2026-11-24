@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0042",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-537876",
+      "bbox": [
+        92,
+        241,
+        248,
+        254
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.foster71@example.com",
+      "bbox": [
+        92,
+        330,
+        392,
+        349
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "507 Pine Street, Riverton, ZZ 86769",
+      "bbox": [
+        92,
+        599,
+        512,
+        617
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Foster",
+      "bbox": [
+        92,
+        690,
+        224,
+        704
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-39655692",
+      "bbox": [
+        92,
+        858,
+        296,
+        871
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0110",
+      "bbox": [
+        92,
+        940,
+        236,
+        953
+      ]
+    }
+  ],
+  "synthetic": true
+}

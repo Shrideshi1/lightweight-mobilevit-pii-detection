@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0065",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "08/10/1981",
+      "bbox": [
+        112,
+        177,
+        230,
+        194
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Parker",
+      "bbox": [
+        99,
+        304,
+        237,
+        328
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "casey.parker60@example.com",
+      "bbox": [
+        94,
+        420,
+        412,
+        444
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0174",
+      "bbox": [
+        84,
+        542,
+        231,
+        559
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "467 Elm Street, Fairview, ZZ 19539",
+      "bbox": [
+        69,
+        667,
+        445,
+        689
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-25791734",
+      "bbox": [
+        82,
+        795,
+        322,
+        812
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-837656",
+      "bbox": [
+        73,
+        921,
+        248,
+        938
+      ]
+    }
+  ],
+  "synthetic": true
+}

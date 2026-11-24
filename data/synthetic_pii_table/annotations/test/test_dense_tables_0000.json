@@ -1,0 +1,120 @@
+{
+  "image_id": "test_dense_tables_0000",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PERSON",
+      "text": "Morgan Collins",
+      "bbox": [
+        310,
+        210,
+        421,
+        224
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-27197255",
+      "bbox": [
+        310,
+        253,
+        431,
+        264
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/13/1969",
+      "bbox": [
+        310,
+        296,
+        396,
+        308
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "628 Willow Court, Riverton, ZZ 24558",
+      "bbox": [
+        310,
+        339,
+        593,
+        352
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-861264",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.collins@sample.org",
+      "bbox": [
+        310,
+        425,
+        501,
+        439
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jamie Hayes",
+      "bbox": [
+        309,
+        561,
+        403,
+        575
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "alex.hayes@example.com",
+      "bbox": [
+        310,
+        604,
+        507,
+        618
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-1605",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-53604456",
+      "bbox": [
+        310,
+        690,
+        431,
+        701
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "45 Pine Road, Fairview, ZZ 31452",
+      "bbox": [
+        310,
+        733,
+        561,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

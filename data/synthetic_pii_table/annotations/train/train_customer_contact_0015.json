@@ -1,0 +1,110 @@
+{
+  "image_id": "train_customer_contact_0015",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/10/1969",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "867 Oak Avenue, Franklin, ZZ 71987",
+      "bbox": [
+        260,
+        258,
+        535,
+        271
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-650906",
+      "bbox": [
+        260,
+        306,
+        374,
+        317
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "cameron.mitchell@demo.net",
+      "bbox": [
+        260,
+        354,
+        477,
+        367
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71121555",
+      "bbox": [
+        260,
+        402,
+        381,
+        413
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Morgan",
+      "bbox": [
+        259,
+        543,
+        365,
+        557
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.parker@sample.org",
+      "bbox": [
+        260,
+        591,
+        454,
+        605
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-95397166",
+      "bbox": [
+        260,
+        639,
+        381,
+        650
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-347008",
+      "bbox": [
+        260,
+        687,
+        374,
+        698
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3435",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

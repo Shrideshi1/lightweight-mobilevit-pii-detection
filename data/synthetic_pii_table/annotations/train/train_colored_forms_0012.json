@@ -1,0 +1,50 @@
+{
+  "image_id": "train_colored_forms_0012",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-631453",
+      "bbox": [
+        60,
+        237,
+        174,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.bennett@sample.org",
+      "bbox": [
+        59,
+        313,
+        264,
+        327
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-92956945",
+      "bbox": [
+        60,
+        389,
+        181,
+        400
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Cameron Collins",
+      "bbox": [
+        60,
+        465,
+        182,
+        476
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

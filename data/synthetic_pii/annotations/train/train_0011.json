@@ -1,0 +1,49 @@
+{
+  "image_id": "train_0011",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-11839422",
+      "bbox": [
+        87,
+        418,
+        282,
+        432
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-896495",
+      "bbox": [
+        87,
+        506,
+        229,
+        520
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0166",
+      "bbox": [
+        86,
+        589,
+        212,
+        603
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Morgan",
+      "bbox": [
+        87,
+        674,
+        214,
+        693
+      ]
+    }
+  ],
+  "synthetic": true
+}

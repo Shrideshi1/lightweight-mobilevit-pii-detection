@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0214",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44051711",
+      "bbox": [
+        87,
+        157,
+        283,
+        171
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Skyler Bennett",
+      "bbox": [
+        87,
+        242,
+        220,
+        261
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-836207",
+      "bbox": [
+        87,
+        322,
+        229,
+        337
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0140",
+      "bbox": [
+        87,
+        573,
+        206,
+        587
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "skyler.bennett92@example.com",
+      "bbox": [
+        87,
+        831,
+        371,
+        850
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "759 Willow Street, Brookfield, ZZ 29550",
+      "bbox": [
+        87,
+        912,
+        448,
+        931
+      ]
+    }
+  ],
+  "synthetic": true
+}

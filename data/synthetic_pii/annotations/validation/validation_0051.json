@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0051",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-81227753",
+      "bbox": [
+        74,
+        239,
+        236,
+        252
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-637233",
+      "bbox": [
+        74,
+        320,
+        191,
+        334
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/05/1964",
+      "bbox": [
+        74,
+        403,
+        156,
+        417
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.hayes63@example.com",
+      "bbox": [
+        74,
+        485,
+        320,
+        500
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0102",
+      "bbox": [
+        74,
+        566,
+        177,
+        579
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "693 Cedar Street, Brookfield, ZZ 42434",
+      "bbox": [
+        74,
+        653,
+        429,
+        668
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        74,
+        824,
+        195,
+        839
+      ]
+    }
+  ],
+  "synthetic": true
+}

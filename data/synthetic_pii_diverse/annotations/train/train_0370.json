@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0370",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-13320504",
+      "bbox": [
+        60,
+        216,
+        267,
+        230
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed76@example.com",
+      "bbox": [
+        450,
+        215,
+        712,
+        234
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/07/1963",
+      "bbox": [
+        60,
+        390,
+        165,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-171243",
+      "bbox": [
+        450,
+        391,
+        598,
+        405
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0114",
+      "bbox": [
+        60,
+        566,
+        189,
+        580
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "249 Pine Street, Riverton, ZZ 11672",
+      "bbox": [
+        450,
+        565,
+        784,
+        583
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

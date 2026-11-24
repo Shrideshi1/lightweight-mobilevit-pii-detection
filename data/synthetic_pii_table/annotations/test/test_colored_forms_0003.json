@@ -1,0 +1,60 @@
+{
+  "image_id": "test_colored_forms_0003",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "12/18/1996",
+      "bbox": [
+        60,
+        237,
+        146,
+        249
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-21063945",
+      "bbox": [
+        60,
+        313,
+        181,
+        324
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Parker",
+      "bbox": [
+        59,
+        389,
+        161,
+        403
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-646324",
+      "bbox": [
+        60,
+        465,
+        174,
+        476
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9149",
+      "bbox": [
+        60,
+        541,
+        166,
+        552
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "colored_forms"
+}

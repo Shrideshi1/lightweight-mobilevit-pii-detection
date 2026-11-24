@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0028",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "reese.reed92@example.com",
+      "bbox": [
+        60,
+        215,
+        330,
+        234
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "722 Birch Street, Riverton, ZZ 95612",
+      "bbox": [
+        450,
+        214,
+        776,
+        232
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-117127",
+      "bbox": [
+        60,
+        391,
+        207,
+        405
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-32942423",
+      "bbox": [
+        450,
+        391,
+        657,
+        405
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Reed",
+      "bbox": [
+        60,
+        565,
+        177,
+        580
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0189",
+      "bbox": [
+        450,
+        566,
+        581,
+        580
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "04/07/1967",
+      "bbox": [
+        60,
+        740,
+        165,
+        755
+      ]
+    }
+  ],
+  "synthetic": true
+}

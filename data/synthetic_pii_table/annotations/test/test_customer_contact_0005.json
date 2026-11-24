@@ -1,0 +1,140 @@
+{
+  "image_id": "test_customer_contact_0005",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "01/18/1981",
+      "bbox": [
+        260,
+        210,
+        346,
+        222
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "765 Willow Court, Franklin, ZZ 64708",
+      "bbox": [
+        260,
+        258,
+        539,
+        271
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Mitchell",
+      "bbox": [
+        260,
+        306,
+        379,
+        320
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-766983",
+      "bbox": [
+        260,
+        354,
+        374,
+        365
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5713",
+      "bbox": [
+        260,
+        402,
+        366,
+        413
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.collins@example.com",
+      "bbox": [
+        259,
+        450,
+        470,
+        464
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-59901626",
+      "bbox": [
+        260,
+        498,
+        381,
+        509
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "12/28/1978",
+      "bbox": [
+        260,
+        639,
+        346,
+        651
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-37033810",
+      "bbox": [
+        260,
+        687,
+        381,
+        698
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-5910",
+      "bbox": [
+        260,
+        735,
+        366,
+        746
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Collins",
+      "bbox": [
+        260,
+        783,
+        353,
+        794
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-760821",
+      "bbox": [
+        260,
+        924,
+        374,
+        935
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Turner",
+      "bbox": [
+        260,
+        972,
+        369,
+        986
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "customer_contact"
+}

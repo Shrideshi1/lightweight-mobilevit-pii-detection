@@ -1,0 +1,79 @@
+{
+  "image_id": "validation_0006",
+  "split": "validation",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "376 Pine Street, Fairview, ZZ 95339",
+      "bbox": [
+        300,
+        180,
+        697,
+        201
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/07/1992",
+      "bbox": [
+        300,
+        280,
+        420,
+        297
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0142",
+      "bbox": [
+        300,
+        380,
+        449,
+        397
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "quinn.carter33@example.com",
+      "bbox": [
+        300,
+        480,
+        641,
+        502
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-14343370",
+      "bbox": [
+        300,
+        580,
+        537,
+        597
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-565396",
+      "bbox": [
+        300,
+        680,
+        469,
+        697
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Quinn Carter",
+      "bbox": [
+        300,
+        780,
+        447,
+        802
+      ]
+    }
+  ],
+  "synthetic": true
+}

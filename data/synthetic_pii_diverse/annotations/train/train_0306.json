@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0306",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "07/17/1988",
+      "bbox": [
+        300,
+        179,
+        400,
+        194
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0193",
+      "bbox": [
+        300,
+        280,
+        425,
+        294
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-27982331",
+      "bbox": [
+        300,
+        380,
+        498,
+        394
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "696 Lake Street, Fairview, ZZ 32827",
+      "bbox": [
+        300,
+        479,
+        634,
+        497
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Brooks",
+      "bbox": [
+        300,
+        579,
+        429,
+        598
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-861667",
+      "bbox": [
+        300,
+        680,
+        441,
+        694
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.brooks88@example.com",
+      "bbox": [
+        300,
+        779,
+        592,
+        798
+      ]
+    }
+  ],
+  "synthetic": true
+}

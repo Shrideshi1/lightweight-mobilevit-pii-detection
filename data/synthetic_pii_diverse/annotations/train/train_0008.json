@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0008",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "924 Oak Street, Brookfield, ZZ 13380",
+      "bbox": [
+        103,
+        177,
+        409,
+        194
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett64@example.com",
+      "bbox": [
+        98,
+        301,
+        351,
+        319
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0179",
+      "bbox": [
+        83,
+        419,
+        196,
+        432
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-528229",
+      "bbox": [
+        99,
+        542,
+        233,
+        555
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-50780958",
+      "bbox": [
+        92,
+        667,
+        277,
+        680
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/15/1972",
+      "bbox": [
+        70,
+        794,
+        161,
+        807
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Bennett",
+      "bbox": [
+        75,
+        926,
+        191,
+        943
+      ]
+    }
+  ],
+  "synthetic": true
+}

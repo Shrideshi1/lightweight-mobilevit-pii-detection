@@ -1,0 +1,79 @@
+{
+  "image_id": "test_0038",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "PHONE",
+      "text": "202-555-0165",
+      "bbox": [
+        65,
+        235,
+        202,
+        248
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "drew.reed37@example.com",
+      "bbox": [
+        65,
+        323,
+        328,
+        341
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-492012",
+      "bbox": [
+        65,
+        408,
+        213,
+        421
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "285 Pine Street, Oakridge, ZZ 38299",
+      "bbox": [
+        65,
+        573,
+        464,
+        591
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Drew Reed",
+      "bbox": [
+        65,
+        740,
+        168,
+        754
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-30928816",
+      "bbox": [
+        65,
+        828,
+        259,
+        841
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "01/15/1999",
+      "bbox": [
+        65,
+        906,
+        179,
+        920
+      ]
+    }
+  ],
+  "synthetic": true
+}

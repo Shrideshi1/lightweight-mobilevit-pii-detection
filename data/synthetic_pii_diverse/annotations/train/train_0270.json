@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0270",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed60@example.com",
+      "bbox": [
+        300,
+        179,
+        580,
+        200
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-110008",
+      "bbox": [
+        300,
+        280,
+        454,
+        295
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Taylor Reed",
+      "bbox": [
+        300,
+        379,
+        417,
+        400
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0133",
+      "bbox": [
+        300,
+        480,
+        437,
+        495
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "232 Birch Street, Fairview, ZZ 17303",
+      "bbox": [
+        300,
+        579,
+        657,
+        598
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "11/17/1989",
+      "bbox": [
+        300,
+        679,
+        408,
+        695
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-67968668",
+      "bbox": [
+        300,
+        780,
+        516,
+        795
+      ]
+    }
+  ],
+  "synthetic": true
+}

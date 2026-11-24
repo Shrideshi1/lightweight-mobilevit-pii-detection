@@ -1,0 +1,110 @@
+{
+  "image_id": "train_dense_tables_0012",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ADDRESS",
+      "text": "466 Birch Street, Franklin, ZZ 15475",
+      "bbox": [
+        310,
+        210,
+        583,
+        223
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-3237",
+      "bbox": [
+        310,
+        253,
+        416,
+        264
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-71381714",
+      "bbox": [
+        310,
+        296,
+        431,
+        307
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Morgan Hayes",
+      "bbox": [
+        310,
+        339,
+        418,
+        353
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-665133",
+      "bbox": [
+        310,
+        382,
+        424,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "jamie.hayes@example.com",
+      "bbox": [
+        309,
+        425,
+        517,
+        439
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "821 Oak Avenue, Fairview, ZZ 14272",
+      "bbox": [
+        310,
+        561,
+        587,
+        574
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        310,
+        604,
+        420,
+        618
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-546167",
+      "bbox": [
+        310,
+        647,
+        424,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "06/05/1961",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0395",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-55433001",
+      "bbox": [
+        72,
+        178,
+        298,
+        194
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.parker90@example.com",
+      "bbox": [
+        106,
+        312,
+        418,
+        334
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Avery Parker",
+      "bbox": [
+        82,
+        433,
+        215,
+        455
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-725669",
+      "bbox": [
+        96,
+        554,
+        258,
+        570
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0144",
+      "bbox": [
+        110,
+        665,
+        253,
+        681
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "463 Birch Street, Riverton, ZZ 18048",
+      "bbox": [
+        91,
+        793,
+        466,
+        813
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "10/25/1992",
+      "bbox": [
+        99,
+        910,
+        214,
+        927
+      ]
+    }
+  ],
+  "synthetic": true
+}

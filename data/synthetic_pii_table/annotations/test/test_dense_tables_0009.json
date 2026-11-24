@@ -1,0 +1,100 @@
+{
+  "image_id": "test_dense_tables_0009",
+  "split": "test",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-976235",
+      "bbox": [
+        310,
+        210,
+        424,
+        221
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/13/1997",
+      "bbox": [
+        310,
+        253,
+        396,
+        265
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "morgan.turner@demo.net",
+      "bbox": [
+        310,
+        296,
+        506,
+        310
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-50020096",
+      "bbox": [
+        310,
+        339,
+        431,
+        350
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Riley Hayes",
+      "bbox": [
+        310,
+        382,
+        398,
+        396
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "945 Cedar Lane, Greenville, ZZ 71460",
+      "bbox": [
+        310,
+        488,
+        597,
+        501
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-968698",
+      "bbox": [
+        310,
+        531,
+        424,
+        542
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "taylor.reed@demo.net",
+      "bbox": [
+        310,
+        574,
+        477,
+        588
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-9440",
+      "bbox": [
+        310,
+        617,
+        416,
+        628
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}

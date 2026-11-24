@@ -1,0 +1,69 @@
+{
+  "image_id": "train_0154",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "EMAIL",
+      "text": "jordan.rivera94@example.com",
+      "bbox": [
+        66,
+        153,
+        359,
+        171
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-56007520",
+      "bbox": [
+        67,
+        246,
+        251,
+        258
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "09/22/2000",
+      "bbox": [
+        67,
+        333,
+        175,
+        346
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "847 Elm Street, Fairview, ZZ 46595",
+      "bbox": [
+        67,
+        420,
+        434,
+        437
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0187",
+      "bbox": [
+        67,
+        506,
+        197,
+        518
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Jordan Rivera",
+      "bbox": [
+        67,
+        672,
+        207,
+        685
+      ]
+    }
+  ],
+  "synthetic": true
+}

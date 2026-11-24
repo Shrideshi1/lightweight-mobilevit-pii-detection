@@ -1,0 +1,79 @@
+{
+  "image_id": "train_0100",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "03/04/1989",
+      "bbox": [
+        60,
+        215,
+        165,
+        230
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Reese Morgan",
+      "bbox": [
+        450,
+        216,
+        588,
+        234
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-0162",
+      "bbox": [
+        60,
+        391,
+        191,
+        405
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "184 Willow Street, Brookfield, ZZ 89091",
+      "bbox": [
+        450,
+        389,
+        785,
+        405
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-673532",
+      "bbox": [
+        60,
+        566,
+        208,
+        580
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "SYN-ACCT-44136028",
+      "bbox": [
+        450,
+        566,
+        657,
+        580
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "reese.morgan54@example.com",
+      "bbox": [
+        60,
+        740,
+        359,
+        759
+      ]
+    }
+  ],
+  "synthetic": true
+}

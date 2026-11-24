@@ -1,0 +1,120 @@
+{
+  "image_id": "train_dense_tables_0067",
+  "split": "train",
+  "width": 850,
+  "height": 1100,
+  "annotations": [
+    {
+      "category": "DOB",
+      "text": "02/21/1986",
+      "bbox": [
+        310,
+        210,
+        396,
+        222
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-779681",
+      "bbox": [
+        310,
+        253,
+        424,
+        264
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "496 Willow Court, Fairview, ZZ 45603",
+      "bbox": [
+        310,
+        296,
+        591,
+        309
+      ]
+    },
+    {
+      "category": "PERSON",
+      "text": "Casey Bennett",
+      "bbox": [
+        310,
+        339,
+        420,
+        353
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-93360850",
+      "bbox": [
+        310,
+        382,
+        431,
+        393
+      ]
+    },
+    {
+      "category": "EMAIL",
+      "text": "avery.bennett@demo.net",
+      "bbox": [
+        310,
+        518,
+        500,
+        532
+      ]
+    },
+    {
+      "category": "ID_NUMBER",
+      "text": "SYN-ID-694597",
+      "bbox": [
+        310,
+        561,
+        424,
+        572
+      ]
+    },
+    {
+      "category": "ACCOUNT_NUMBER",
+      "text": "ACCT-61362530",
+      "bbox": [
+        310,
+        604,
+        431,
+        615
+      ]
+    },
+    {
+      "category": "PHONE",
+      "text": "202-555-7309",
+      "bbox": [
+        310,
+        647,
+        416,
+        658
+      ]
+    },
+    {
+      "category": "DOB",
+      "text": "03/02/1983",
+      "bbox": [
+        310,
+        690,
+        396,
+        702
+      ]
+    },
+    {
+      "category": "ADDRESS",
+      "text": "274 Maple Drive, Greenville, ZZ 41269",
+      "bbox": [
+        310,
+        733,
+        601,
+        747
+      ]
+    }
+  ],
+  "synthetic": true,
+  "layout_family": "dense_tables"
+}
