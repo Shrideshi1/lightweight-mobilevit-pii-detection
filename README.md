@@ -17,6 +17,78 @@ and localize PII directly from document images without performing OCR.
 I compared both approaches based on detection accuracy, CPU
 inference time, privacy-related performance, and robustness.
 
+## Quick Start
+
+The final trained model and test datasets are included
+in this repository. Retraining and GPU access are not
+required to run the application or reproduce the final
+accuracy results.
+
+### 1. Download the Project
+
+~~~bash
+git clone https://github.com/Shrideshi1/lightweight-mobilevit-pii-detection.git
+cd lightweight-mobilevit-pii-detection
+~~~
+
+If the repository is private, GitHub access is required.
+Alternatively, download and extract the repository ZIP file.
+
+### 2. Install Dependencies
+
+Follow the [Installation](#installation) section below
+to install Tesseract OCR and the required Python packages.
+
+Run the following commands from the repository root
+after activating the Python environment.
+
+### 3. Launch the Interactive Application
+
+~~~bash
+python run.py --mode demo
+~~~
+
+Open the local URL displayed in the terminal,
+typically http://127.0.0.1:7860, in a web browser.
+
+The application includes sample documents for testing.
+Users can compare MobileViT and OCR-based detection,
+view bounding boxes, preview redaction, and compare
+inference times.
+
+Use only synthetic or non-sensitive documents.
+
+### 4. Reproduce the Evaluation Results
+
+| Task | Command |
+|---|---|
+| Quick evaluation | `python run.py --mode evaluate --limit-per-dataset 1` |
+| Full accuracy evaluation | `python run.py --mode evaluate` |
+| Generate tables and figures | `python run.py --mode results` |
+
+The quick evaluation processes three documents using
+all four model configurations.
+
+The full accuracy evaluation processes 195 test
+documents with 780 inference executions. It took
+approximately 11 minutes in the verification CPU
+environment. Actual execution time may vary.
+
+Evaluation outputs are saved in:
+
+- `generated_results/accuracy/`
+
+Generated tables and figures are saved in:
+
+- `generated_results/figures/`
+
+The results mode uses recorded experimental results.
+It does not rerun the CPU benchmark, robustness
+experiments, or statistical bootstrap analysis.
+
+For more details, see
+[Running the Project](#running-the-project).
+
 ## Dataset
 
 I generated three synthetic document datasets with different

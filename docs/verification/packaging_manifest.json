@@ -17875,8 +17875,8 @@
     {
       "path": "README.md",
       "category": "documentation",
-      "size_bytes": 11544,
-      "sha256": "c5f00967f8ea9c5b079c414b3619b9a72f25a4a395dda86471688c88591cac4e"
+      "size_bytes": 13581,
+      "sha256": "394d647e956de0d71eb4ce2821bdd764b3ad109c0034be4229fb81c8eb7c1c02"
     }
   ],
   "copy_completed_at_utc": "2026-11-24T04:21:25.234984+00:00",
