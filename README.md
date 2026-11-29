@@ -55,7 +55,7 @@ The entire project can be run locally on a CPU without paid APIs, cloud subscrip
 | Local evaluation | Free | CPU |
 | Hugging Face live demo | Free within available usage quotas | ZeroGPU for MobileViT; CPU for OCR+NER |
 
-To run the free local version, follow the Quick Start instructions and execute `python run.py demo`.
+To run the free local version, follow the Quick Start instructions and execute `python run.py --mode demo`.
 
 Alternatively, use the hosted Hugging Face demo through the link above. No paid API keys or subscriptions are required for the local version.
 
@@ -469,6 +469,38 @@ in model_config.json preserve historical model selection
 metadata. The source checkpoint is not required for
 inference. Completed test evaluation is documented in
 the separate evaluation and verification reports.
+
+### Clean-Environment Application Verification
+
+The local CPU application was also tested in a newly created
+isolated Python environment using the main entry point:
+
+~~~bash
+python run.py --mode demo
+~~~
+
+The application started successfully, and both MobileViT and
+OCR+NER completed end-to-end document processing, including
+detection tables and redaction previews.
+
+The test used Python 3.13 on Google Colab with CPU-only PyTorch
+and the existing system installation of Tesseract.
+
+#### Google Colab Troubleshooting
+
+If the default virtual environment creation fails, use virtualenv.
+
+If application startup fails because of the inherited Colab
+Matplotlib backend, set the following environment variable
+before launching the application:
+
+~~~bash
+export MPLBACKEND=Agg
+~~~
+
+The application backend was verified successfully. Image rendering
+through the Colab browser proxy was not fully verified.
+Windows and macOS were not independently tested.
 
 ## Limitations
 
