@@ -17,6 +17,34 @@ and localize PII directly from document images without performing OCR.
 I compared both approaches based on detection accuracy, CPU
 inference time, privacy-related performance, and robustness.
 
+## Live Interactive Demo
+
+**[Launch the Document PII Detection Application](https://huggingface.co/spaces/shrideshi/document-pii-detection)**
+
+The interactive application is publicly available on Hugging Face Spaces.
+No local installation is required to use the online demo.
+
+The application supports:
+
+- Single-model analysis and side-by-side comparison
+- Balanced Detection and High Recall configurations
+- Optimized OCR+NER detection
+- Built-in sample documents and document uploads
+- PII bounding boxes and detection tables
+- Redaction previews and processing time comparison
+
+The hosted application uses Hugging Face ZeroGPU for MobileViT
+inference and CPU-based inference for OCR+NER.
+
+The experimental results reported in this project were obtained
+using the original CPU implementation. Online processing times
+may include GPU allocation overhead and are not directly
+comparable to the controlled CPU benchmark.
+
+**Privacy notice:** This application is a research prototype.
+Use only synthetic or non-sensitive documents. Complete PII
+detection and redaction are not guaranteed.
+
 ## Quick Start
 
 The final trained model and test datasets are included
