@@ -80,11 +80,32 @@ Alternatively, download and extract the repository ZIP file.
 
 ### 2. Install Dependencies
 
-Follow the [Installation](#installation) section below
-to install Tesseract OCR and the required Python packages.
+Follow the [Installation](#installation) section below to install
+Tesseract OCR, create a Python virtual environment, and activate it.
 
-Run the following commands from the repository root
-after activating the Python environment.
+Run the following commands from the repository root after
+activating the Python environment.
+
+Install CPU PyTorch:
+
+~~~bash
+python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.6,<3.0"
+~~~
+
+Install the remaining required Python packages:
+
+~~~bash
+python -m pip install -r requirements.txt
+~~~
+
+Verify that all dependencies are installed correctly:
+
+~~~bash
+python -m pip check
+~~~
+
+Ensure all installation commands complete successfully before
+launching the application.
 
 ### 3. Launch the Interactive Application
 
