@@ -87,17 +87,70 @@ Complete the following steps in order.
 
 #### 2.1 Install Tesseract OCR
 
-Install Tesseract OCR with English language support and ensure
-it is available in your system PATH.
+Tesseract OCR is a system-level dependency that must be installed
+separately from the Python packages. Installing `pytesseract`
+through pip does not install the Tesseract OCR engine.
 
-See the [Installation](#installation) section for additional
-installation instructions.
+**Windows (PowerShell):**
 
-Verify the installation:
+Install Tesseract using Windows Package Manager:
+
+~~~powershell
+winget install --id UB-Mannheim.TesseractOCR --exact
+~~~
+
+Keep English language support selected and use the default
+installation directory:
+
+~~~text
+C:\Program Files\Tesseract-OCR
+~~~
+
+If `winget` is unavailable, download the Windows installer from
+the [UB Mannheim Tesseract distribution page](https://github.com/UB-Mannheim/tesseract/wiki).
+
+Add Tesseract to the PATH for the current PowerShell session:
+
+~~~powershell
+$env:Path += ";C:\Program Files\Tesseract-OCR"
+~~~
+
+If using Windows Command Prompt instead of PowerShell:
+
+~~~bat
+set "PATH=%PATH%;C:\Program Files\Tesseract-OCR"
+~~~
+
+These PATH changes apply only to the current terminal session.
+To make the configuration permanent, add
+`C:\Program Files\Tesseract-OCR` to your Windows user PATH
+through Environment Variables and reopen the terminal.
+
+If Tesseract was installed in a different directory, use that
+directory instead.
+
+**Ubuntu/Debian Linux:**
+
+~~~bash
+sudo apt-get update
+sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+~~~
+
+**macOS (using Homebrew):**
+
+~~~bash
+brew install tesseract
+~~~
+
+**Verify the installation (all platforms):**
 
 ~~~bash
 tesseract --version
+tesseract --list-langs
 ~~~
+
+Ensure that the Tesseract version is displayed and `eng` is
+included in the available languages before continuing.
 
 #### 2.2 Create a Python Virtual Environment
 
