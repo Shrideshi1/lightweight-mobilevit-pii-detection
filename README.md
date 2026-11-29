@@ -626,7 +626,7 @@ export MPLBACKEND=Agg
 
 The application backend was verified successfully. Image rendering
 through the Colab browser proxy was not fully verified.
-Windows and macOS were not independently tested.
+The local CPU application was also successfully tested on Windows using Python 3.12, an isolated virtual environment, CPU-only PyTorch, and Tesseract OCR. Both MobileViT configurations, OCR+NER, side-by-side comparison, detection tables, and redaction previews were verified through the browser. macOS was not independently tested.
 
 ## Limitations
 

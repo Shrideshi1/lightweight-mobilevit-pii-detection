@@ -619,6 +619,132 @@ def load_sample(sample_name):
 # Dashboard styling
 # --------------------------------------------------
 
+ICON_BUTTON_JS = """
+() => {
+    function fixIconButtons() {
+
+        // Notification dark theme
+        document.querySelectorAll(
+            '.toast-body[role="status"]'
+        ).forEach(el => {
+            el.style.setProperty(
+                "background", "#202938", "important"
+            );
+            el.style.setProperty(
+                "background-color", "#202938", "important"
+            );
+            el.style.setProperty(
+                "color", "#e2e8f0", "important"
+            );
+            el.style.setProperty(
+                "border-color", "#475569", "important"
+            );
+        });
+
+
+        // Settings and API dialog background
+        document.querySelectorAll(
+            '.api-docs-wrap[role="document"]'
+        ).forEach(el => {
+            el.style.setProperty(
+                "background", "#202938", "important"
+            );
+            el.style.setProperty(
+                "background-color", "#202938", "important"
+            );
+            el.style.setProperty(
+                "color", "#e2e8f0", "important"
+            );
+        });
+
+        // Settings history controls
+        document.querySelectorAll(
+            '.api-docs-wrap[role="document"] a, ' +
+            '.api-docs-wrap[role="document"] button, ' +
+            '.api-docs-wrap[role="document"] [role="button"]'
+        ).forEach(el => {
+            const text = el.textContent.trim();
+
+            if (
+                text.includes("View run history") ||
+                (
+                    el.tagName === "BUTTON" &&
+                    text.includes("This browser")
+                )
+            ) {
+                el.style.setProperty(
+                    "background", "#111827", "important"
+                );
+                el.style.setProperty(
+                    "background-color", "#111827", "important"
+                );
+                el.style.setProperty(
+                    "border-color", "#475569", "important"
+                );
+                el.style.setProperty(
+                    "color",
+                    text.includes("View run history")
+                        ? "#f97316"
+                        : "#e2e8f0",
+                    "important"
+                );
+            }
+        });
+
+        document.querySelectorAll(
+            "button.icon-button"
+        ).forEach(btn => {
+            const parent = btn.parentElement;
+
+            if (parent) {
+                parent.style.setProperty(
+                    "background", "#202938", "important"
+                );
+
+                parent.style.setProperty(
+                    "background-color", "#202938", "important"
+                );
+
+                parent.style.setProperty(
+                    "gap", "0px", "important"
+                );
+            }
+
+            btn.style.setProperty(
+                "margin", "0px", "important"
+            );
+
+            const styles = {
+                "--bg-color": "#202938",
+                "--border-color": "#475569",
+                "background": "#202938",
+                "color": "#cbd5e1"
+            };
+
+            for (const [property, value] of Object.entries(styles)) {
+                if (
+                    btn.style.getPropertyValue(property) !== value ||
+                    btn.style.getPropertyPriority(property) !== "important"
+                ) {
+                    btn.style.setProperty(
+                        property, value, "important"
+                    );
+                }
+            }
+        });
+    }
+
+    fixIconButtons();
+
+    const observer = new MutationObserver(fixIconButtons);
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+}
+"""
+
 CUSTOM_CSS = """
 .gradio-container {
     max-width: 1600px !important;
@@ -835,8 +961,10 @@ def build_demo():
 
                 configuration = gr.Radio(
                     choices=[
-                        "Balanced Detection (0.80)",
-                        "High Recall (0.75)"
+                        ("MobileViT - Balanced Detection (0.80)",
+                         "Balanced Detection (0.80)"),
+                        ("MobileViT - High Recall (0.75)",
+                         "High Recall (0.75)")
                     ],
                     value="Balanced Detection (0.80)",
                     label="MobileViT Configuration"
@@ -973,19 +1101,27 @@ ADDRESS, DOB, ID_NUMBER and ACCOUNT_NUMBER.
         def update_mode(selected_mode):
 
             choices = [
-                "Balanced Detection (0.80)",
-                "High Recall (0.75)"
+                ("MobileViT - Balanced Detection (0.80)",
+                 "Balanced Detection (0.80)"),
+                ("MobileViT - High Recall (0.75)",
+                 "High Recall (0.75)")
             ]
 
             if selected_mode == "Single Model":
 
                 choices.append(
-                    "OCR+NER Optimized (PSM 11)"
+                    ("OCR+NER Optimized (PSM 11)",
+                     "OCR+NER Optimized (PSM 11)")
                 )
 
             return gr.update(
                 choices=choices,
-                value=choices[0]
+                value=choices[0][1],
+                label=(
+                    "Detection Model"
+                    if selected_mode == "Single Model"
+                    else "MobileViT Configuration"
+                )
             )
 
         mode.change(
@@ -1038,7 +1174,14 @@ ADDRESS, DOB, ID_NUMBER and ACCOUNT_NUMBER.
                     summary,
                     "",
                     gr.update(visible=False),
-                    f"### {selected_configuration}"
+                    (
+                        f"### MobileViT — {selected_configuration}"
+                        if selected_configuration in (
+                            "Balanced Detection (0.80)",
+                            "High Recall (0.75)"
+                        )
+                        else f"### {selected_configuration}"
+                    )
                 )
 
             results = compare(
@@ -1062,7 +1205,7 @@ ADDRESS, DOB, ID_NUMBER and ACCOUNT_NUMBER.
                 ),
                 "",
                 gr.update(visible=True),
-                "### MobileViT"
+                f"### MobileViT — {selected_configuration}"
             )
 
         run_button.click(
@@ -1096,5 +1239,6 @@ if __name__ == "__main__":
     demo.launch(
         share=False,
         css=CUSTOM_CSS,
+        js=ICON_BUTTON_JS,
         theme=build_theme()
     )

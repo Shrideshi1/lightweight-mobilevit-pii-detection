@@ -17329,8 +17329,8 @@
     {
       "path": "app/app.py",
       "category": "application",
-      "size_bytes": 28408,
-      "sha256": "b835eeb3601bb0be18a6ed81f8f8326ef0add67c2d1ea880f3c13b3d8c55a3e8"
+      "size_bytes": 32963,
+      "sha256": "6ac0da96c41e5ebb19106a99a886140e1cca952158de843d5a38f5bcb1be2995"
     },
     {
       "path": "app/mobilevit_model.py",
@@ -17875,8 +17875,8 @@
     {
       "path": "README.md",
       "category": "documentation",
-      "size_bytes": 19110,
-      "sha256": "95da0d3b35a9d92d1509d68a3ee7c2ed4e330f58e6ebfec95197499d1e2826fc"
+      "size_bytes": 19393,
+      "sha256": "354c783813d7112bc31d0335aef4ed45525132f38fbdd38a71e788f11a1545ab"
     }
   ],
   "copy_completed_at_utc": "2026-11-24T04:21:25.234984+00:00",
