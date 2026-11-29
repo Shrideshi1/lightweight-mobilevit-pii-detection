@@ -59,7 +59,7 @@ To run the free local version, follow the Quick Start instructions and execute `
 
 Alternatively, use the hosted Hugging Face demo through the link above. No paid API keys or subscriptions are required for the local version.
 
-The hosted application is optional and subject to Hugging Face resource availability and usage limits. The local CPU version remains fully functional independently of the hosted service.
+The hosted application is optional and subject to Hugging Face resource availability and usage limits. Users may need to sign in with a free Hugging Face account if the anonymous guest quota is exhausted. The local CPU version remains fully functional independently of the hosted service.
 
 ## Quick Start
 
