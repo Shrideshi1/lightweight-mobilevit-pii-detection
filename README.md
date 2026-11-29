@@ -45,6 +45,22 @@ comparable to the controlled CPU benchmark.
 Use only synthetic or non-sensitive documents. Complete PII
 detection and redaction are not guaranteed.
 
+## Cost and Execution Options
+
+The entire project can be run locally on a CPU without paid APIs, cloud subscriptions, or GPU hardware. Both MobileViT and OCR+NER support end-to-end document PII detection and redaction using open-source models and libraries.
+
+| Execution option | Cost | Hardware |
+|---|---|---|
+| Local application | Free | CPU |
+| Local evaluation | Free | CPU |
+| Hugging Face live demo | Free within available usage quotas | ZeroGPU for MobileViT; CPU for OCR+NER |
+
+To run the free local version, follow the Quick Start instructions and execute `python run.py demo`.
+
+Alternatively, use the hosted Hugging Face demo through the link above. No paid API keys or subscriptions are required for the local version.
+
+The hosted application is optional and subject to Hugging Face resource availability and usage limits. The local CPU version remains fully functional independently of the hosted service.
+
 ## Quick Start
 
 The final trained model and test datasets are included
