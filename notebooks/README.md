@@ -15,7 +15,8 @@ tables, graphs and document visualizations.
 | [04_lightweight_vit.ipynb](04_lightweight_vit.ipynb) | Initial MobileViT architecture, detection head, loss functions, training and evaluation. |
 | [05_mobilevit_improvement.ipynb](05_mobilevit_improvement.ipynb) | Model improvements, diverse document fine-tuning, table-layout experiments, combined training and final model selection. |
 | [06_robustness_evaluation.ipynb](06_robustness_evaluation.ipynb) | Earlier robustness experiments, image degradation methods and localization diagnostics. |
-| [08_final_comparative_evaluation.ipynb](08_final_comparative_evaluation.ipynb) | Final OCR optimization, comparative evaluation, CPU benchmarking, statistical analysis and robustness evaluation. |
+| [07_interactive_pii_demo.ipynb](07_interactive_pii_demo.ipynb) | Initial Gradio application development, redaction previews, side-by-side comparison and deployment experiments. |
+| [08_final_comparative_evaluation.ipynb](08_final_comparative_evaluation.ipynb) | Final OCR optimization, comparative evaluation, CPU benchmarking, statistical analysis, robustness evaluation, further application improvements and final deployment experiments. |
 
 ## Execution Status and Limitations
 
@@ -39,17 +40,25 @@ the interactive application.
 Refer to the [main project README](../README.md) for installation
 instructions, dependencies and execution commands.
 
-## Excluded Notebook
+## Application Development History
 
-- `07_interactive_pii_demo.ipynb`: Historical application development and deployment notebook, superseded by the final application in `app/`.
+Notebook 07 documents the initial interactive application
+and deployment experiments. Notebook 08 contains further
+application improvements and deployment changes.
+
+The final supported CPU application is provided in `app/`.
+The public Hugging Face Space provides the hosted application.
+
+Two temporary Gradio sharing URLs were removed from the
+saved outputs of Notebook 07.
 
 ## Preservation Summary
 
 | Item | Count |
 |---|---:|
-| Historical research notebooks included | 7 |
-| Saved experimental output entries preserved | 797 |
-| Saved images and visualizations preserved | 76 |
+| Historical research notebooks included | 8 |
+| Saved experimental output entries preserved | 980 |
+| Saved images and visualizations preserved | 83 |
 
 The original research notebooks remain unchanged in the
 research workspace.

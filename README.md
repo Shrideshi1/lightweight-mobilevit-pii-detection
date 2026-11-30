@@ -689,7 +689,7 @@ at the University of North Carolina at Chapel Hill.
 
 ## Historical Research Notebooks
 
-The `notebooks/` directory contains seven historical research
+The `notebooks/` directory contains eight historical research
 notebooks with their original code and saved experimental
 outputs, including tables, graphs, and document visualizations.
 
@@ -704,3 +704,10 @@ Larger notebooks may not render completely in GitHub's browser
 preview. Download and open them in Google Colab or Jupyter
 Notebook to inspect their saved outputs. Rerunning the
 experiments is not required to view those outputs.
+
+
+Notebook 07 documents the initial interactive application
+and deployment experiments. Notebook 08 documents further
+application improvements alongside the final comparative
+evaluation. The final supported application is provided
+in `app/`.
