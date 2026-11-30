@@ -17449,8 +17449,8 @@
     {
       "path": "notebooks/README.md",
       "category": "notebook_documentation",
-      "size_bytes": 2494,
-      "sha256": "5031a956b0f50d5d8d6e94f4c17cb1e438a5d2f0c17b5268e62b1fddaa0324dc"
+      "size_bytes": 3205,
+      "sha256": "2c94815c032171d802afecf53f10f51602dc5da198373e59126aa2aa3940db1b"
     },
     {
       "path": "packages.txt",
