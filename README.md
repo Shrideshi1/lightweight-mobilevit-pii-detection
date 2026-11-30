@@ -686,3 +686,21 @@ MobileViT and OCR could be a useful direction for future work.
 
 Developed as part of the DATA 785 Deep Learning course
 at the University of North Carolina at Chapel Hill.
+
+## Historical Research Notebooks
+
+The `notebooks/` directory contains seven historical research
+notebooks with their original code and saved experimental
+outputs, including tables, graphs, and document visualizations.
+
+These notebooks document the research and development process.
+They may contain Google Colab-specific paths, intermediate
+experiments, and historical execution errors.
+
+For reproducible execution, use the installation instructions
+and the `run.py` entry point described above.
+
+Larger notebooks may not render completely in GitHub's browser
+preview. Download and open them in Google Colab or Jupyter
+Notebook to inspect their saved outputs. Rerunning the
+experiments is not required to view those outputs.
