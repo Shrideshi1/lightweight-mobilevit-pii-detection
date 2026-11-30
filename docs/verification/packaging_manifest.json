@@ -17413,8 +17413,8 @@
     {
       "path": "notebooks/02_synthetic_pii_generation.ipynb",
       "category": "historical_notebooks",
-      "size_bytes": 787717,
-      "sha256": "7542496810744450b5e4ceb1c13035c2fda1190c8d5e214b955677a83b5092da"
+      "size_bytes": 783690,
+      "sha256": "7c11cf77e801d73553495b06e1a7bcf2ef7be1bd57e8d704be68efdbd70aa3ba"
     },
     {
       "path": "notebooks/03_ocr_ner_baseline.ipynb",
@@ -17455,8 +17455,8 @@
     {
       "path": "notebooks/README.md",
       "category": "notebook_documentation",
-      "size_bytes": 3696,
-      "sha256": "63787ff55a999f02b507d1d3371e39d590e8ffa3801e28856f77e22609530cbe"
+      "size_bytes": 3973,
+      "sha256": "47f2cb1c1a4a9e31f7a0f78de12e6b47176b3a0795b698f8c3dd8078cfc5e66f"
     },
     {
       "path": "packages.txt",

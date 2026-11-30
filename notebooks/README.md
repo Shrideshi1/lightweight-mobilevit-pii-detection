@@ -22,7 +22,7 @@ tables, graphs and document visualizations.
 
 - These notebooks are historical research records containing original Python code and saved experimental outputs.
 - Some cells contain only function definitions, class definitions or configuration settings and therefore have no visible outputs.
-- Historical execution errors and intermediate experiments are retained as part of the research process.
+- Historical intermediate experiments and most execution errors are retained as part of the research process.
 - Some cells contain Google Colab-specific paths and dependencies.
 - Historical intermediate checkpoints are not included.
 - Historical directory structures may differ from the final repository.
@@ -57,8 +57,16 @@ saved outputs of Notebook 07.
 | Item | Count |
 |---|---:|
 | Historical research notebooks included | 8 |
-| Saved experimental output entries preserved | 980 |
+| Saved experimental output entries preserved | 979 |
 | Saved images and visualizations preserved | 83 |
 
 The original research notebooks remain unchanged in the
 research workspace.
+
+
+## Historical Output Cleanup
+
+One obsolete Google Colab Drive mounting error was removed
+from the published copy of Notebook 02. All Python code and
+successful experimental outputs remain unchanged. The original
+research notebook retains the complete execution history.
