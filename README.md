@@ -121,7 +121,7 @@ If using Windows Command Prompt instead of PowerShell:
 set "PATH=%PATH%;C:\Program Files\Tesseract-OCR"
 ~~~
 
-These PATH changes apply only to the current terminal session.
+These PATH changes apply only to the current terminal session. Repeat the appropriate PATH command whenever you open a new terminal, unless Tesseract has been added permanently to your PATH.
 To make the configuration permanent, add
 `C:\Program Files\Tesseract-OCR` to your Windows user PATH
 through Environment Variables and reopen the terminal.
@@ -180,6 +180,25 @@ Linux/macOS:
 source .venv/bin/activate
 ~~~
 
+After activation, the terminal prompt should begin with `(.venv)`.
+
+Verify that Python and pip are available:
+
+~~~bash
+python --version
+python -m pip --version
+~~~
+
+If Python reports `No module named pip`, ensure that the virtual
+environment is activated and run:
+
+~~~bash
+python -m ensurepip --upgrade
+python -m pip --version
+~~~
+
+Complete these checks before installing the dependencies.
+
 #### 2.4 Install PyTorch
 
 Install CPU-only PyTorch:
@@ -211,6 +230,11 @@ No broken requirements found.
 
 Ensure all installation commands complete successfully before
 proceeding to Step 3.
+
+Before running the project in a new terminal, activate the
+virtual environment again and verify that Tesseract is available
+using `tesseract --version`. If necessary, repeat the PATH
+configuration in Step 2.1.
 
 ### 3. Launch the Interactive Application
 
@@ -449,11 +473,20 @@ Activate on Linux or macOS:
 source .venv/bin/activate
 ~~~
 
-Activate on Windows:
+Activate on Windows (PowerShell):
 
 ~~~powershell
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 ~~~
+
+Activate on Windows (Command Prompt):
+
+~~~bat
+.venv\Scripts\activate.bat
+~~~
+
+Follow the Python, pip, and Tesseract verification instructions
+in the Quick Start section before installing dependencies.
 
 If venv is unavailable, virtualenv can be used instead.
 
@@ -560,9 +593,11 @@ lightweight-mobilevit-pii-detection/
 |-- README.md
 ~~~
 
-The notebooks directory contains historical research
-references documenting the development process.
-These are not fully executable training notebooks.
+The notebooks directory contains eight historical research
+notebooks with original code and saved experimental outputs.
+They document the development process and may require
+environment-specific setup to rerun. Use the supported `run.py`
+entry point for reproducible application and evaluation execution.
 
 The final trained model is included in the repository.
 Retraining is not required for the final accuracy evaluation.
@@ -627,6 +662,30 @@ export MPLBACKEND=Agg
 The application backend was verified successfully. Image rendering
 through the Colab browser proxy was not fully verified.
 The local CPU application was also successfully tested on Windows using Python 3.12, an isolated virtual environment, CPU-only PyTorch, and Tesseract OCR. Both MobileViT configurations, OCR+NER, side-by-side comparison, detection tables, and redaction previews were verified through the browser. macOS was not independently tested.
+
+#### Fresh GitHub Clone Verification on Windows
+
+I cloned the GitHub repository into a new directory on Windows
+and created a fresh Python 3.12 virtual environment.
+
+The following execution modes were successfully tested:
+
+~~~bash
+python run.py --mode demo
+python run.py --mode evaluate --limit-per-dataset 1
+python run.py --mode results
+~~~
+
+The quick evaluation used three test documents and all four
+model configurations.
+
+The installation instructions were refined based on the Python
+environment and Tesseract PATH issues encountered during testing.
+No changes to the trained model or inference implementation
+were required.
+
+The full numerical accuracy evaluation was previously reproduced
+in the CPU verification environment and was not repeated on Windows.
 
 ## Limitations
 
@@ -709,5 +768,9 @@ experiments is not required to view those outputs.
 Notebook 07 documents the initial interactive application
 and deployment experiments. Notebook 08 documents further
 application improvements alongside the final comparative
-evaluation. The final supported application is provided
-in `app/`.
+evaluation. The final supported application is provided in `app/`.
+
+One obsolete Google Colab Drive mounting error was removed from
+the published copy of Notebook 02. Two temporary Gradio URLs
+were removed from Notebook 07. The original research notebooks
+remain unchanged.

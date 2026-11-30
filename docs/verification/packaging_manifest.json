@@ -31,8 +31,8 @@
     {
       "path": "README.md",
       "category": "documentation",
-      "size_bytes": 20361,
-      "sha256": "8563e2e0bd1046f62ee85fbedbc8b25a2df9364927e4fb05c07c38f97f648b11"
+      "size_bytes": 22438,
+      "sha256": "6ab809edbdf9f03a73b22c2fe45b46d5daf0e121ea4ba4a324b2bf5dc1c40d4f"
     },
     {
       "path": "app/app.py",
